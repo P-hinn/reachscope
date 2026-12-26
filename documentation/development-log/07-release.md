@@ -49,8 +49,8 @@ The maintainer authorized a push of the reviewed source to the existing main
 branch. Public visibility, package publication and deployment remain separate.
 The repository guide now includes a two-line inventory extract, the sample Vue
 dashboard, support routes and citation instructions. Issue forms distinguish
-software defects, corrections to public data, proposals and replication findings. Generated runtime
-archives, databases and private scans stay outside the source tree.
+software defects, corrections to public data, proposals and replication findings.
+Generated runtime archives, databases and private scans stay outside the source tree.
 
 The [first hosted run](https://github.com/P-hinn/reachscope/actions/runs/51982274299)
 passed the tests, build and research comparisons on Linux, macOS and Windows.
@@ -60,3 +60,9 @@ locally. Added an explicit preparation option for missing registry metadata.
 With that cache the preparation run and a subsequent offline run produced
 byte-identical consumer lockfiles. Both extracted kits passed their Node-only
 checks.
+
+The [next run](https://github.com/P-hinn/reachscope/actions/runs/51983071518)
+passed on Linux and macOS. The Windows job populated a store on the checkout
+drive, then failed with `ERR_PNPM_NO_OFFLINE_TARBALL` in the temporary consumer.
+Pass the workspace store explicitly to each isolated install. Keep the
+temporary consumer outside the checkout so it cannot inherit local modules.

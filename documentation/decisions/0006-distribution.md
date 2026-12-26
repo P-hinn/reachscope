@@ -15,6 +15,8 @@ install alone did not populate the mirror used to resolve the temporary
 consumer manifest on clean CI runners. Restrict explicit metadata preparation
 to that resolution step. Check registry integrity values against the workspace
 lock before installing. Keep both installation tests frozen and offline.
+Resolve the workspace store once and pass it to the isolated installs. A
+temporary directory on another drive can otherwise select a different store.
 The Node-only kit contains an already verified production installation.
 The builder retains package notices, omits package-manager state and checks
 the extracted tree without package-manager shims. This separates the build

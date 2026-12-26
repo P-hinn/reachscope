@@ -19,4 +19,5 @@
   support and conduct guidelines, a software citation and GitHub contribution
   templates.
 - Added an explicit registry metadata preparation step for clean build machines.
-  The isolated consumer and production installations remain frozen and offline.
+  The isolated consumer and production installations remain frozen and offline
+  and reuse the workspace store across drives.

@@ -32,6 +32,8 @@ pnpm release:verify --prepare-metadata
 Only the temporary consumer lockfile resolution can request missing registry
 metadata. All ReachScope packages resolve to locally built tarballs. The
 consumer and production installs stay offline, frozen and script-disabled.
+Both reuse the store reported by `pnpm store path` in the workspace, including
+when the temporary directory resides on another drive.
 When the cache is ready, use either command offline.
 
 ```sh

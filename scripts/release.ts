@@ -11,7 +11,7 @@ import {
   writeFileSync,
 } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { basename, join } from 'node:path';
+import { basename, isAbsolute, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from '../packages/shared/dist/index.js';
 import { offlineDistribution } from './offline-distribution.ts';
@@ -46,7 +46,7 @@ const directories = [
   'apps/cli',
 ];
 const manager = z.string().min(1).parse(process.env.npm_execpath);
-function pnpm(cwd: string, ...args: string[]) {
+function runPnpm(cwd: string, ...args: string[]) {
   const script = /\.[cm]?js$/i.test(manager);
   return execFileSync(script ? process.execPath : manager, script ? [manager, ...args] : args, {
     cwd,
@@ -54,6 +54,15 @@ function pnpm(cwd: string, ...args: string[]) {
     maxBuffer: 8 * 1024 * 1024,
     timeout: 120_000,
   });
+}
+
+// On Windows the checkout and the isolated consumer can live on different drives.
+// Resolve the workspace store once so offline installs use the downloaded packages.
+const store = runPnpm(root, 'store', 'path', '--silent').trim();
+assert.ok(isAbsolute(store) && !/[\r\n]/.test(store), 'Expected one absolute pnpm store path');
+function pnpm(cwd: string, ...args: string[]) {
+  if (args[0] === 'install') args.push('--store-dir', store);
+  return runPnpm(cwd, ...args);
 }
 
 const stage = mkdtempSync(join(tmpdir(), 'reachscope-release-'));
