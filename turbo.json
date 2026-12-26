@@ -1,0 +1,62 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["tsconfig.base.json"],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "@reachscope/cli#build": {
+      "dependsOn": ["^build"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/scripts/cli-assets.ts",
+        "$TURBO_ROOT$/data/advisories/v1.json",
+        "$TURBO_ROOT$/data/README.md"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "@reachscope/benchmark#build": {
+      "dependsOn": ["^build"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/scripts/benchmark-assets.ts",
+        "$TURBO_ROOT$/research/benchmarks/v1/cases.json",
+        "$TURBO_ROOT$/research/benchmarks/v1/challenge.json"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "@reachscope/explorer#build": {
+      "dependsOn": ["^build"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/scripts/explorer-data.ts",
+        "$TURBO_ROOT$/scripts/inline-explorer.ts",
+        "$TURBO_ROOT$/examples/**",
+        "$TURBO_ROOT$/LICENSE",
+        "$TURBO_ROOT$/data/README.md",
+        "$TURBO_ROOT$/data/advisories/v1.json",
+        "$TURBO_ROOT$/research/results/v1/**",
+        "$TURBO_ROOT$/research/*.md"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "@reachscope/explorer#typecheck": {
+      "dependsOn": ["^build"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/scripts/explorer-data.ts",
+        "$TURBO_ROOT$/scripts/inline-explorer.ts",
+        "$TURBO_ROOT$/examples/**",
+        "$TURBO_ROOT$/data/advisories/v1.json",
+        "$TURBO_ROOT$/research/results/v1/**",
+        "$TURBO_ROOT$/research/*.md"
+      ],
+      "outputs": []
+    }
+  }
+}

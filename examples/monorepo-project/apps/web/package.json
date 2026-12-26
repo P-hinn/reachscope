@@ -1,0 +1,1 @@
+{"name":"@demo/web","private":true,"dependencies":{"@demo/shared":"workspace:*","minimist":"^1.2.6"}}

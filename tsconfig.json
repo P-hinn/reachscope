@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "rootDir": ".",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"]
+  },
+  "include": [
+    "scripts/**/*.ts",
+    "packages/*/test/**/*.ts",
+    "apps/*/test/**/*.ts",
+    "vitest.config.ts",
+    "apps/explorer/vite.config.ts"
+  ]
+}

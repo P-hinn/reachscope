@@ -1,0 +1,4614 @@
+[
+  {
+    "advisoryId": "GHSA-35jh-r3h4-6jhm",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "4.17.21"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2021-23337"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2021-23337"
+    ],
+    "fixedVersions": [
+      "4.17.21"
+    ],
+    "ghsaIds": [
+      "GHSA-35jh-r3h4-6jhm"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2026-10-17T02:55:38.085813876Z",
+    "osvId": "GHSA-35jh-r3h4-6jhm",
+    "packageName": "lodash",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/1/fixed": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/0/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/0/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/fixedVersions/0": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/0/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/type": {
+        "method": "COPIED",
+        "path": "/references/12/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/url": {
+        "method": "COPIED",
+        "path": "/references/12/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/type": {
+        "method": "COPIED",
+        "path": "/references/13/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/url": {
+        "method": "COPIED",
+        "path": "/references/13/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/type": {
+        "method": "COPIED",
+        "path": "/references/14/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/url": {
+        "method": "COPIED",
+        "path": "/references/14/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/type": {
+        "method": "COPIED",
+        "path": "/references/15/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/url": {
+        "method": "COPIED",
+        "path": "/references/15/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/type": {
+        "method": "COPIED",
+        "path": "/references/16/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/url": {
+        "method": "COPIED",
+        "path": "/references/16/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      }
+    },
+    "published": "2021-05-06T16:05:51Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpuoct2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujul2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujan2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com//security-alerts/cpujul2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JS-LODASH-1040724"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1074929"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBLODASH-1074931"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-1074928"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-1074930"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGFUJIONWEBJARS-1074932"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20210312-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2021-23337.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/blob/ddfd9b11a0126db2302cb70ec9973b66baec0975/lodash.js#L14851"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf"
+      }
+    ],
+    "summary": "Command Injection in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-35jh-r3h4-6jhm",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "4.17.21"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2021-23337"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2021-23337"
+    ],
+    "fixedVersions": [
+      "4.17.21"
+    ],
+    "ghsaIds": [
+      "GHSA-35jh-r3h4-6jhm"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2026-10-17T02:55:38.085813876Z",
+    "osvId": "GHSA-35jh-r3h4-6jhm",
+    "packageName": "lodash-es",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/1",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/1/fixed": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/1/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/1/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/fixedVersions/0": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/1/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/type": {
+        "method": "COPIED",
+        "path": "/references/12/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/url": {
+        "method": "COPIED",
+        "path": "/references/12/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/type": {
+        "method": "COPIED",
+        "path": "/references/13/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/url": {
+        "method": "COPIED",
+        "path": "/references/13/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/type": {
+        "method": "COPIED",
+        "path": "/references/14/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/url": {
+        "method": "COPIED",
+        "path": "/references/14/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/type": {
+        "method": "COPIED",
+        "path": "/references/15/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/url": {
+        "method": "COPIED",
+        "path": "/references/15/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/type": {
+        "method": "COPIED",
+        "path": "/references/16/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/url": {
+        "method": "COPIED",
+        "path": "/references/16/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      }
+    },
+    "published": "2021-05-06T16:05:51Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpuoct2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujul2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujan2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com//security-alerts/cpujul2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JS-LODASH-1040724"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1074929"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBLODASH-1074931"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-1074928"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-1074930"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGFUJIONWEBJARS-1074932"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20210312-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2021-23337.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/blob/ddfd9b11a0126db2302cb70ec9973b66baec0975/lodash.js#L14851"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf"
+      }
+    ],
+    "summary": "Command Injection in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-35jh-r3h4-6jhm",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "last_affected": "4.5.0"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2021-23337"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2021-23337"
+    ],
+    "fixedVersions": "UNKNOWN",
+    "ghsaIds": [
+      "GHSA-35jh-r3h4-6jhm"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2026-10-17T02:55:38.085813876Z",
+    "osvId": "GHSA-35jh-r3h4-6jhm",
+    "packageName": "lodash.template",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/2",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/2/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/1/last_affected": {
+        "method": "COPIED",
+        "path": "/affected/2/ranges/0/events/1/last_affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/2/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/2/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/2/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/fixedVersions": {
+        "method": "MISSING",
+        "path": "/affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/2/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/type": {
+        "method": "COPIED",
+        "path": "/references/12/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/url": {
+        "method": "COPIED",
+        "path": "/references/12/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/type": {
+        "method": "COPIED",
+        "path": "/references/13/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/url": {
+        "method": "COPIED",
+        "path": "/references/13/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/type": {
+        "method": "COPIED",
+        "path": "/references/14/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/url": {
+        "method": "COPIED",
+        "path": "/references/14/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/type": {
+        "method": "COPIED",
+        "path": "/references/15/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/url": {
+        "method": "COPIED",
+        "path": "/references/15/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/type": {
+        "method": "COPIED",
+        "path": "/references/16/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/url": {
+        "method": "COPIED",
+        "path": "/references/16/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      }
+    },
+    "published": "2021-05-06T16:05:51Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpuoct2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujul2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujan2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com//security-alerts/cpujul2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JS-LODASH-1040724"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1074929"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBLODASH-1074931"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-1074928"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-1074930"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGFUJIONWEBJARS-1074932"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20210312-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2021-23337.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/blob/ddfd9b11a0126db2302cb70ec9973b66baec0975/lodash.js#L14851"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf"
+      }
+    ],
+    "summary": "Command Injection in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-35jh-r3h4-6jhm",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "last_affected": "1.0.0"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2021-23337"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2021-23337"
+    ],
+    "fixedVersions": "UNKNOWN",
+    "ghsaIds": [
+      "GHSA-35jh-r3h4-6jhm"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2026-10-17T02:55:38.085813876Z",
+    "osvId": "GHSA-35jh-r3h4-6jhm",
+    "packageName": "lodash-template",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/3",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/3/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/events/1/last_affected": {
+        "method": "COPIED",
+        "path": "/affected/3/ranges/0/events/1/last_affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/3/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/3/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/3/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/fixedVersions": {
+        "method": "MISSING",
+        "path": "/affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/3/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/type": {
+        "method": "COPIED",
+        "path": "/references/12/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/12/url": {
+        "method": "COPIED",
+        "path": "/references/12/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/type": {
+        "method": "COPIED",
+        "path": "/references/13/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/13/url": {
+        "method": "COPIED",
+        "path": "/references/13/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/type": {
+        "method": "COPIED",
+        "path": "/references/14/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/14/url": {
+        "method": "COPIED",
+        "path": "/references/14/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/type": {
+        "method": "COPIED",
+        "path": "/references/15/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/15/url": {
+        "method": "COPIED",
+        "path": "/references/15/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/type": {
+        "method": "COPIED",
+        "path": "/references/16/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/16/url": {
+        "method": "COPIED",
+        "path": "/references/16/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+      }
+    },
+    "published": "2021-05-06T16:05:51Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpuoct2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujul2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com/security-alerts/cpujan2022.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.oracle.com//security-alerts/cpujul2021.html"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JS-LODASH-1040724"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1074929"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBLODASH-1074931"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-1074928"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-1074930"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JAVA-ORGFUJIONWEBJARS-1074932"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20210312-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2021-23337.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/blob/ddfd9b11a0126db2302cb70ec9973b66baec0975/lodash.js#L14851"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf"
+      }
+    ],
+    "summary": "Command Injection in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-952p-6rrq-rcjv",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "4.0.8"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2024-4067"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2024-4067"
+    ],
+    "fixedVersions": [
+      "4.0.8"
+    ],
+    "ghsaIds": [
+      "GHSA-952p-6rrq-rcjv"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2026-09-10T03:50:13.524150483Z",
+    "osvId": "GHSA-952p-6rrq-rcjv",
+    "packageName": "micromatch",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/affected/0/ranges/0/events/1/fixed": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/0/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/0/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/fixedVersions/0": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/0/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-952p-6rrq-rcjv"
+      }
+    },
+    "published": "2024-05-14T18:30:54Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4067"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/micromatch/micromatch/issues/243"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/micromatch/micromatch/pull/247"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/micromatch/micromatch/pull/266"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/micromatch/micromatch/commit/03aa8052171e878897eee5d7bb2ae0ae83ec2ade"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/micromatch/micromatch/commit/500d5d6f42f0e8dfa1cb5464c6cb420b1b6aaaa0"
+      },
+      {
+        "type": "WEB",
+        "url": "https://advisory.checkmarx.net/advisory/CVE-2024-4067"
+      },
+      {
+        "type": "WEB",
+        "url": "https://devhub.checkmarx.com/cve-details/CVE-2024-4067"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/micromatch/micromatch"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/micromatch/micromatch/blob/2c56a8604b68c1099e7bc0f807ce0865a339747a/index.js#L448"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/micromatch/micromatch/releases/tag/4.0.8"
+      }
+    ],
+    "summary": "Regular Expression Denial of Service (ReDoS) in micromatch",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-p6mc-m468-83gw",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "3.7.0"
+              },
+              {
+                "fixed": "4.17.19"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2020-8203"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2020-8203"
+    ],
+    "fixedVersions": [
+      "4.17.19"
+    ],
+    "ghsaIds": [
+      "GHSA-p6mc-m468-83gw"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2025-08-12T21:56:17.174859Z",
+    "osvId": "GHSA-p6mc-m468-83gw",
+    "packageName": "lodash",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/1/fixed": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/0/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/0/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/fixedVersions/0": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/0/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      }
+    },
+    "published": "2020-07-15T19:15:48Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4744"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4874"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/github/advisory-database/pull/2884"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/712065"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/864701"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/wiki/Changelog#v41719"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20200724-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744"
+      }
+    ],
+    "summary": "Prototype Pollution in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-p6mc-m468-83gw",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "3.7.0"
+              },
+              {
+                "fixed": "4.17.20"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2020-8203"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2020-8203"
+    ],
+    "fixedVersions": [
+      "4.17.20"
+    ],
+    "ghsaIds": [
+      "GHSA-p6mc-m468-83gw"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2025-08-12T21:56:17.174859Z",
+    "osvId": "GHSA-p6mc-m468-83gw",
+    "packageName": "lodash-es",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/1",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/1/fixed": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/1/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/1/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/fixedVersions/0": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/1/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      }
+    },
+    "published": "2020-07-15T19:15:48Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4744"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4874"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/github/advisory-database/pull/2884"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/712065"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/864701"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/wiki/Changelog#v41719"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20200724-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744"
+      }
+    ],
+    "summary": "Prototype Pollution in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-p6mc-m468-83gw",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "4.0.0"
+              },
+              {
+                "last_affected": "4.4.0"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2020-8203"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2020-8203"
+    ],
+    "fixedVersions": "UNKNOWN",
+    "ghsaIds": [
+      "GHSA-p6mc-m468-83gw"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2025-08-12T21:56:17.174859Z",
+    "osvId": "GHSA-p6mc-m468-83gw",
+    "packageName": "lodash.pick",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/2",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/2/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/1/last_affected": {
+        "method": "COPIED",
+        "path": "/affected/2/ranges/0/events/1/last_affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/2/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/2/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/2/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/fixedVersions": {
+        "method": "MISSING",
+        "path": "/affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/2/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      }
+    },
+    "published": "2020-07-15T19:15:48Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4744"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4874"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/github/advisory-database/pull/2884"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/712065"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/864701"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/wiki/Changelog#v41719"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20200724-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744"
+      }
+    ],
+    "summary": "Prototype Pollution in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-p6mc-m468-83gw",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "3.7.0"
+              },
+              {
+                "last_affected": "4.3.2"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2020-8203"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2020-8203"
+    ],
+    "fixedVersions": "UNKNOWN",
+    "ghsaIds": [
+      "GHSA-p6mc-m468-83gw"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2025-08-12T21:56:17.174859Z",
+    "osvId": "GHSA-p6mc-m468-83gw",
+    "packageName": "lodash.set",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/3",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/3/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/1/last_affected": {
+        "method": "COPIED",
+        "path": "/affected/3/ranges/0/events/1/last_affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/3/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/3/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/3/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/fixedVersions": {
+        "method": "MISSING",
+        "path": "/affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/3/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      }
+    },
+    "published": "2020-07-15T19:15:48Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4744"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4874"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/github/advisory-database/pull/2884"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/712065"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/864701"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/wiki/Changelog#v41719"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20200724-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744"
+      }
+    ],
+    "summary": "Prototype Pollution in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-p6mc-m468-83gw",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "last_affected": "4.3.2"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2020-8203"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2020-8203"
+    ],
+    "fixedVersions": "UNKNOWN",
+    "ghsaIds": [
+      "GHSA-p6mc-m468-83gw"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2025-08-12T21:56:17.174859Z",
+    "osvId": "GHSA-p6mc-m468-83gw",
+    "packageName": "lodash.setwith",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/4",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/4/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/1/last_affected": {
+        "method": "COPIED",
+        "path": "/affected/4/ranges/0/events/1/last_affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/4/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/4/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/4/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/fixedVersions": {
+        "method": "MISSING",
+        "path": "/affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/4/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      }
+    },
+    "published": "2020-07-15T19:15:48Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4744"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4874"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/github/advisory-database/pull/2884"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/712065"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/864701"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/wiki/Changelog#v41719"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20200724-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744"
+      }
+    ],
+    "summary": "Prototype Pollution in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-p6mc-m468-83gw",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "last_affected": "4.10.2"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2020-8203"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2020-8203"
+    ],
+    "fixedVersions": "UNKNOWN",
+    "ghsaIds": [
+      "GHSA-p6mc-m468-83gw"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2025-08-12T21:56:17.174859Z",
+    "osvId": "GHSA-p6mc-m468-83gw",
+    "packageName": "lodash.update",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/5",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/5/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/1/last_affected": {
+        "method": "COPIED",
+        "path": "/affected/5/ranges/0/events/1/last_affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/5/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/5/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/5/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/fixedVersions": {
+        "method": "MISSING",
+        "path": "/affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/5/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      }
+    },
+    "published": "2020-07-15T19:15:48Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4744"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4874"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/github/advisory-database/pull/2884"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/712065"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/864701"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/wiki/Changelog#v41719"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20200724-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744"
+      }
+    ],
+    "summary": "Prototype Pollution in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-p6mc-m468-83gw",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "last_affected": "4.10.2"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2020-8203"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2020-8203"
+    ],
+    "fixedVersions": "UNKNOWN",
+    "ghsaIds": [
+      "GHSA-p6mc-m468-83gw"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2025-08-12T21:56:17.174859Z",
+    "osvId": "GHSA-p6mc-m468-83gw",
+    "packageName": "lodash.updatewith",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/6",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/6/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/events/1/last_affected": {
+        "method": "COPIED",
+        "path": "/affected/6/ranges/0/events/1/last_affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/6/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/6/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/6/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/fixedVersions": {
+        "method": "MISSING",
+        "path": "/affected",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/6/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-p6mc-m468-83gw"
+      }
+    },
+    "published": "2020-07-15T19:15:48Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4744"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/issues/4874"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/github/advisory-database/pull/2884"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/712065"
+      },
+      {
+        "type": "WEB",
+        "url": "https://hackerone.com/reports/864701"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/lodash/lodash"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/lodash/lodash/wiki/Changelog#v41719"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20200724-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744"
+      }
+    ],
+    "summary": "Prototype Pollution in lodash",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  },
+  {
+    "advisoryId": "GHSA-xvch-5gv4-984h",
+    "affected": [
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "1.0.0"
+              },
+              {
+                "fixed": "1.2.6"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      },
+      {
+        "functions": "UNKNOWN",
+        "ranges": [
+          {
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.2.4"
+              }
+            ],
+            "repo": "UNKNOWN",
+            "type": "SEMVER"
+          }
+        ],
+        "versions": "UNKNOWN"
+      }
+    ],
+    "aliases": [
+      "CVE-2021-44906"
+    ],
+    "attribution": "GitHub Advisory Database contributors via OSV.dev. Normalized by ReachScope. https://github.com/github/advisory-database · https://creativecommons.org/licenses/by/4.0/",
+    "cveIds": [
+      "CVE-2021-44906"
+    ],
+    "fixedVersions": [
+      "1.2.6",
+      "0.2.4"
+    ],
+    "ghsaIds": [
+      "GHSA-xvch-5gv4-984h"
+    ],
+    "license": "CC-BY-4.0",
+    "modified": "2026-03-13T22:11:59.523514Z",
+    "osvId": "GHSA-xvch-5gv4-984h",
+    "packageName": "minimist",
+    "provenance": {
+      "/advisoryId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/0/functions": {
+        "method": "MISSING",
+        "path": "/affected/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/0/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/0/ranges/0/events/1/fixed": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/0/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/0/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/0/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/0/versions": {
+        "method": "MISSING",
+        "path": "/affected/0/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/1/functions": {
+        "method": "MISSING",
+        "path": "/affected/1",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/1/ranges/0/events/0/introduced": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/0/introduced",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/1/ranges/0/events/1/fixed": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/1/ranges/0/repo": {
+        "method": "MISSING",
+        "path": "/affected/1/ranges/0/repo",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/1/ranges/0/type": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/affected/1/versions": {
+        "method": "MISSING",
+        "path": "/affected/1/versions",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/aliases/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/attribution": {
+        "method": "SUPPLIED",
+        "path": "input/attribution",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/cveIds/0": {
+        "method": "COPIED",
+        "path": "/aliases/0",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/fixedVersions/0": {
+        "method": "COPIED",
+        "path": "/affected/0/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/fixedVersions/1": {
+        "method": "COPIED",
+        "path": "/affected/1/ranges/0/events/1/fixed",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/ghsaIds/0": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/license": {
+        "method": "SUPPLIED",
+        "path": "input/license",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/modified": {
+        "method": "COPIED",
+        "path": "/modified",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/osvId": {
+        "method": "COPIED",
+        "path": "/id",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/packageName": {
+        "method": "COPIED",
+        "path": "/affected/0/package/name",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/published": {
+        "method": "COPIED",
+        "path": "/published",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/quality": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/quality",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/schemaVersion": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/schemaVersion",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/0/type": {
+        "method": "COPIED",
+        "path": "/references/0/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/0/url": {
+        "method": "COPIED",
+        "path": "/references/0/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/1/type": {
+        "method": "COPIED",
+        "path": "/references/1/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/1/url": {
+        "method": "COPIED",
+        "path": "/references/1/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/10/type": {
+        "method": "COPIED",
+        "path": "/references/10/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/10/url": {
+        "method": "COPIED",
+        "path": "/references/10/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/11/type": {
+        "method": "COPIED",
+        "path": "/references/11/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/11/url": {
+        "method": "COPIED",
+        "path": "/references/11/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/12/type": {
+        "method": "COPIED",
+        "path": "/references/12/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/12/url": {
+        "method": "COPIED",
+        "path": "/references/12/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/13/type": {
+        "method": "COPIED",
+        "path": "/references/13/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/13/url": {
+        "method": "COPIED",
+        "path": "/references/13/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/14/type": {
+        "method": "COPIED",
+        "path": "/references/14/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/14/url": {
+        "method": "COPIED",
+        "path": "/references/14/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/2/type": {
+        "method": "COPIED",
+        "path": "/references/2/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/2/url": {
+        "method": "COPIED",
+        "path": "/references/2/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/3/type": {
+        "method": "COPIED",
+        "path": "/references/3/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/3/url": {
+        "method": "COPIED",
+        "path": "/references/3/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/4/type": {
+        "method": "COPIED",
+        "path": "/references/4/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/4/url": {
+        "method": "COPIED",
+        "path": "/references/4/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/5/type": {
+        "method": "COPIED",
+        "path": "/references/5/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/5/url": {
+        "method": "COPIED",
+        "path": "/references/5/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/6/type": {
+        "method": "COPIED",
+        "path": "/references/6/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/6/url": {
+        "method": "COPIED",
+        "path": "/references/6/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/7/type": {
+        "method": "COPIED",
+        "path": "/references/7/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/7/url": {
+        "method": "COPIED",
+        "path": "/references/7/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/8/type": {
+        "method": "COPIED",
+        "path": "/references/8/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/8/url": {
+        "method": "COPIED",
+        "path": "/references/8/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/9/type": {
+        "method": "COPIED",
+        "path": "/references/9/type",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/sources/9/url": {
+        "method": "COPIED",
+        "path": "/references/9/url",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/summary": {
+        "method": "COPIED",
+        "path": "/summary",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/verification": {
+        "method": "DERIVED",
+        "path": "reachscope/v1/verification",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      },
+      "/withdrawn": {
+        "method": "MISSING",
+        "path": "/withdrawn",
+        "source": "https://api.osv.dev/v1/vulns/GHSA-xvch-5gv4-984h"
+      }
+    },
+    "published": "2022-03-18T00:01:09Z",
+    "quality": "NO_FUNCTIONS",
+    "schemaVersion": 1,
+    "sources": [
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44906"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/minimistjs/minimist/issues/11"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/substack/minimist/issues/164"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/minimistjs/minimist/pull/24"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/minimistjs/minimist/commit/34e20b8461118608703d6485326abbb8e35e1703"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/minimistjs/minimist/commit/bc8ecee43875261f4f17eb20b1243d3ed15e70eb"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/minimistjs/minimist/commit/c2b981977fa834b223b408cfb860f933c9811e4d"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/minimistjs/minimist/commit/ef9153fc52b6cea0744b2239921c5dcae4697f11"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/Marynk/JavaScript-vulnerability-detection/blob/main/minimist%20PoC.zip"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/minimistjs/minimist/commits/v0.2.4"
+      },
+      {
+        "type": "PACKAGE",
+        "url": "https://github.com/substack/minimist"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/substack/minimist/blob/master/index.js#L69"
+      },
+      {
+        "type": "WEB",
+        "url": "https://security.netapp.com/advisory/ntap-20240621-0006"
+      },
+      {
+        "type": "WEB",
+        "url": "https://snyk.io/vuln/SNYK-JS-MINIMIST-559764"
+      },
+      {
+        "type": "WEB",
+        "url": "https://stackoverflow.com/questions/8588563/adding-custom-properties-to-a-function/20278068#20278068"
+      }
+    ],
+    "summary": "Prototype Pollution in minimist",
+    "verification": "UNVERIFIED",
+    "withdrawn": "UNKNOWN"
+  }
+]

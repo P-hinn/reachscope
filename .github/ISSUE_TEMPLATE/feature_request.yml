@@ -1,0 +1,28 @@
+name: Feature or research proposal
+description: Suggest a workflow improvement, supported language feature or reproducible experiment.
+title: '[Proposal] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [roadmap](https://github.com/P-hinn/reachscope/blob/main/ROADMAP.md) and existing issues first.
+        Share only examples you are authorized to make public.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe your workflow or an unanswered research question.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Include a small example and explain how uncertainty, offline use and data provenance should be handled where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: How could we evaluate it?
+      description: Describe a test, a comparison or an observable result. Identify assumptions and limitations.

@@ -1,0 +1,14 @@
+**/dist
+**/.vitepress/cache
+**/.turbo
+pnpm-lock.yaml
+data/schemas
+data/advisories
+data/fixtures
+research/results
+research/benchmarks
+examples
+artifacts
+.reachscope
+
+**/.generated

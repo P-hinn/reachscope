@@ -1,0 +1,24 @@
+# Roadmap
+
+The release is local and experimental. See [the implementation plan](PLAN.md) for phase gates.
+
+- [x] 1 · Foundation and pre-measurement protocol
+- [x] 2 · OSV data and SQLite revisions
+- [x] 3 · TypeScript inventory and CLI
+- [x] 4 · Vue source mapping
+- [x] 5 · Experimental evaluation
+- [x] 6 · Reports, explorer, docs and CI
+- [x] 7 · Release preparation
+
+Publication requires a separate maintainer decision.
+
+## Next investigations
+
+- Test whole-program inventories on permissioned projects with independent
+  site-level annotation and a locked evaluation split.
+- Measure dynamic callback propagation and conservative nested destructuring
+  in a new analyzer version while retaining the current baselines.
+- Evaluate publisher-specific metadata adapters on licensed samples. Keep
+  unassigned and contradictory records visible.
+- Review results from the platform matrix and broaden browser and assistive
+  technology checks before a wider release.

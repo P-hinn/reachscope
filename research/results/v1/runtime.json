@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "controls": [
+    {
+      "name": "declared",
+      "states": [
+        "DEPENDENCY_DECLARED",
+        "NOT_OBSERVED"
+      ],
+      "staticCalls": 0,
+      "runtimeCalls": 0,
+      "values": []
+    },
+    {
+      "name": "imported",
+      "states": [
+        "IMPORTED",
+        "DEPENDENCY_DECLARED",
+        "NOT_OBSERVED"
+      ],
+      "staticCalls": 0,
+      "runtimeCalls": 0,
+      "values": []
+    },
+    {
+      "name": "referenced",
+      "states": [
+        "IMPORTED",
+        "REFERENCED",
+        "DEPENDENCY_DECLARED"
+      ],
+      "staticCalls": 0,
+      "runtimeCalls": 0,
+      "values": []
+    },
+    {
+      "name": "dead",
+      "states": [
+        "IMPORTED",
+        "STATIC_CALL_OBSERVED",
+        "DEPENDENCY_DECLARED"
+      ],
+      "staticCalls": 1,
+      "runtimeCalls": 0,
+      "values": []
+    },
+    {
+      "name": "direct",
+      "states": [
+        "IMPORTED",
+        "STATIC_CALL_OBSERVED",
+        "DEPENDENCY_DECLARED"
+      ],
+      "staticCalls": 1,
+      "runtimeCalls": 1,
+      "values": [
+        "blue"
+      ]
+    },
+    {
+      "name": "callback",
+      "states": [
+        "IMPORTED",
+        "REFERENCED",
+        "DEPENDENCY_DECLARED"
+      ],
+      "staticCalls": 0,
+      "runtimeCalls": 2,
+      "values": [
+        "blue",
+        "red"
+      ]
+    },
+    {
+      "name": "computed",
+      "states": [
+        "IMPORTED",
+        "UNKNOWN",
+        "DEPENDENCY_DECLARED"
+      ],
+      "staticCalls": 0,
+      "runtimeCalls": 1,
+      "values": [
+        "blue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "measuredAt": "2026-12-26T16:25:51.585Z",
+  "corpusSha256": "a9215b673c5fa61070ee252eb1749d83caa5101f7648daccea5d69b92b814077",
+  "environment": {
+    "node": "v26.15.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M4 Pro",
+    "lockfileSha256": "9883b3d721fadb5974533b4760efa1c35a985e47cdad0f2038b65f785c3b402b"
+  },
+  "repetitions": 5,
+  "samples": [
+    {
+      "iteration": 1,
+      "method": "text",
+      "elapsedMs": 0.48845699999992576,
+      "sampledPeakHeapBytes": 29047120,
+      "heapIncreaseBytes": 505744,
+      "sampledPeakRssBytes": 179437568,
+      "rssIncreaseBytes": 49152
+    },
+    {
+      "iteration": 1,
+      "method": "ast",
+      "elapsedMs": 24.83046400000015,
+      "sampledPeakHeapBytes": 36200672,
+      "heapIncreaseBytes": 7662112,
+      "sampledPeakRssBytes": 183713792,
+      "rssIncreaseBytes": 3096576
+    },
+    {
+      "iteration": 1,
+      "method": "semantic",
+      "elapsedMs": 104.76012199999948,
+      "sampledPeakHeapBytes": 79161448,
+      "heapIncreaseBytes": 50621304,
+      "sampledPeakRssBytes": 251953152,
+      "rssIncreaseBytes": 73400320
+    },
+    {
+      "iteration": 2,
+      "method": "ast",
+      "elapsedMs": 25.212171000000154,
+      "sampledPeakHeapBytes": 36273256,
+      "heapIncreaseBytes": 7734016,
+      "sampledPeakRssBytes": 184664064,
+      "rssIncreaseBytes": 3768320
+    },
+    {
+      "iteration": 2,
+      "method": "semantic",
+      "elapsedMs": 171.38662399999998,
+      "sampledPeakHeapBytes": 79352752,
+      "heapIncreaseBytes": 50829888,
+      "sampledPeakRssBytes": 233013248,
+      "rssIncreaseBytes": 52264960
+    },
+    {
+      "iteration": 2,
+      "method": "text",
+      "elapsedMs": 1.0647849999994037,
+      "sampledPeakHeapBytes": 28825768,
+      "heapIncreaseBytes": 285352,
+      "sampledPeakRssBytes": 168050688,
+      "rssIncreaseBytes": 65536
+    },
+    {
+      "iteration": 3,
+      "method": "semantic",
+      "elapsedMs": 136.30525299999982,
+      "sampledPeakHeapBytes": 78584816,
+      "heapIncreaseBytes": 49981024,
+      "sampledPeakRssBytes": 239632384,
+      "rssIncreaseBytes": 57933824
+    },
+    {
+      "iteration": 3,
+      "method": "text",
+      "elapsedMs": 0.49125199999951974,
+      "sampledPeakHeapBytes": 28885376,
+      "heapIncreaseBytes": 346888,
+      "sampledPeakRssBytes": 182616064,
+      "rssIncreaseBytes": 49152
+    },
+    {
+      "iteration": 3,
+      "method": "ast",
+      "elapsedMs": 26.227914,
+      "sampledPeakHeapBytes": 36044768,
+      "heapIncreaseBytes": 7505416,
+      "sampledPeakRssBytes": 182501376,
+      "rssIncreaseBytes": 3653632
+    },
+    {
+      "iteration": 4,
+      "method": "text",
+      "elapsedMs": 0.6345069999998998,
+      "sampledPeakHeapBytes": 28782856,
+      "heapIncreaseBytes": 242640,
+      "sampledPeakRssBytes": 178274304,
+      "rssIncreaseBytes": 49152
+    },
+    {
+      "iteration": 4,
+      "method": "ast",
+      "elapsedMs": 28.57759100000078,
+      "sampledPeakHeapBytes": 35949216,
+      "heapIncreaseBytes": 7409880,
+      "sampledPeakRssBytes": 184745984,
+      "rssIncreaseBytes": 3129344
+    },
+    {
+      "iteration": 4,
+      "method": "semantic",
+      "elapsedMs": 118.35958400000015,
+      "sampledPeakHeapBytes": 78859752,
+      "heapIncreaseBytes": 50141984,
+      "sampledPeakRssBytes": 253886464,
+      "rssIncreaseBytes": 72138752
+    },
+    {
+      "iteration": 5,
+      "method": "ast",
+      "elapsedMs": 28.307505000000276,
+      "sampledPeakHeapBytes": 36035440,
+      "heapIncreaseBytes": 7496144,
+      "sampledPeakRssBytes": 185729024,
+      "rssIncreaseBytes": 3702784
+    },
+    {
+      "iteration": 5,
+      "method": "semantic",
+      "elapsedMs": 172.81325200000032,
+      "sampledPeakHeapBytes": 78841864,
+      "heapIncreaseBytes": 50301144,
+      "sampledPeakRssBytes": 252968960,
+      "rssIncreaseBytes": 73809920
+    },
+    {
+      "iteration": 5,
+      "method": "text",
+      "elapsedMs": 0.6179980000000285,
+      "sampledPeakHeapBytes": 28804072,
+      "heapIncreaseBytes": 263672,
+      "sampledPeakRssBytes": 180289536,
+      "rssIncreaseBytes": 65536
+    }
+  ],
+  "medians": [
+    {
+      "method": "text",
+      "elapsedMs": 0.6179980000000285,
+      "sampledPeakHeapBytes": 28825768,
+      "sampledPeakRssBytes": 179437568,
+      "heapIncreaseBytes": 285352
+    },
+    {
+      "method": "ast",
+      "elapsedMs": 26.227914,
+      "sampledPeakHeapBytes": 36044768,
+      "sampledPeakRssBytes": 184664064,
+      "heapIncreaseBytes": 7505416
+    },
+    {
+      "method": "semantic",
+      "elapsedMs": 136.30525299999982,
+      "sampledPeakHeapBytes": 78859752,
+      "sampledPeakRssBytes": 251953152,
+      "heapIncreaseBytes": 50301144
+    }
+  ]
+}

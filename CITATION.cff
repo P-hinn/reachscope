@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: 'If you use ReachScope in research, cite this software and identify the commit and corpus version used. Cite the upstream advisory data separately.'
+type: software
+title: ReachScope
+authors:
+  - name: ReachScope contributors
+version: '0.1.0'
+repository-code: 'https://github.com/P-hinn/reachscope'
+license: Apache-2.0
+abstract: >-
+  ReachScope inventories static npm library use in TypeScript and Vue 3
+  projects and connects source observations to published advisory metadata.
+  It includes local SQLite storage, reproducible synthetic benchmarks and
+  separately measured runtime controls.
+keywords:
+  - TypeScript
+  - Vue
+  - npm
+  - static analysis
+  - software supply chain security

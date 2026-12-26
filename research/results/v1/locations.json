@@ -1,0 +1,1274 @@
+{
+  "schemaVersion": 1,
+  "corpusVersion": "locations-v1",
+  "corpusSha256": "aa7cf41202a60b6657dd1066cba3d73c0be8d5c0e2686a9c7c9799d4ca413cb8",
+  "analyzerSourcesSha256": "166590ed5132bba08a6152567c37e80ff4e2adda07363b0cbb1d7ee236f7b925",
+  "method": "semantic",
+  "metrics": {
+    "projects": 24,
+    "expectedSites": 53,
+    "observedSites": 50,
+    "tp": 50,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1,
+    "recall": 0.9433962264150944,
+    "f1": 0.970873786407767,
+    "exactProjects": 21,
+    "matchingExports": 23,
+    "hiddenByPresence": 2,
+    "unknownEntries": 2,
+    "diagnostics": 0
+  },
+  "groups": {
+    "direct": {
+      "projects": 6,
+      "expectedSites": 15,
+      "observedSites": 15,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "exactProjects": 6,
+      "matchingExports": 6,
+      "hiddenByPresence": 0,
+      "unknownEntries": 0,
+      "diagnostics": 0
+    },
+    "modules": {
+      "projects": 6,
+      "expectedSites": 14,
+      "observedSites": 14,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "exactProjects": 6,
+      "matchingExports": 6,
+      "hiddenByPresence": 0,
+      "unknownEntries": 0,
+      "diagnostics": 0
+    },
+    "values": {
+      "projects": 6,
+      "expectedSites": 10,
+      "observedSites": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1,
+      "recall": 0.7,
+      "f1": 0.8235294117647058,
+      "exactProjects": 3,
+      "matchingExports": 5,
+      "hiddenByPresence": 2,
+      "unknownEntries": 2,
+      "diagnostics": 0
+    },
+    "vue": {
+      "projects": 6,
+      "expectedSites": 14,
+      "observedSites": 14,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "exactProjects": 6,
+      "matchingExports": 6,
+      "hiddenByPresence": 0,
+      "unknownEntries": 0,
+      "diagnostics": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "POS-01",
+      "group": "direct",
+      "description": "Two packages share an export in a nested expression",
+      "expected": [
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 7,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 7,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-02",
+      "group": "direct",
+      "description": "CRLF, a supplementary character and two calls in a template string",
+      "expected": [
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 3,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 3,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-03",
+      "group": "direct",
+      "description": "Constructor and default export nested in an optional call",
+      "expected": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 15,
+          "packageName": "@reach-lab/ink",
+          "symbol": "Brush"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 21,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 29,
+          "packageName": "@reach-lab/ink",
+          "symbol": "default"
+        }
+      ],
+      "actual": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 15,
+          "packageName": "@reach-lab/ink",
+          "symbol": "Brush"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 21,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 29,
+          "packageName": "@reach-lab/ink",
+          "symbol": "default"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-04",
+      "group": "direct",
+      "description": "Qualified property and a quoted element access",
+      "expected": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 23,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 23,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-05",
+      "group": "direct",
+      "description": "Local callback parameter shadows the named export",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-06",
+      "group": "direct",
+      "description": "Static calls in both branches of a conditional with type arguments",
+      "expected": [
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 44,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 49,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "actual": [
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 44,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 49,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-07",
+      "group": "modules",
+      "description": "Nested barrels and a namespace re-export",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 44,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 44,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-08",
+      "group": "modules",
+      "description": "Inherited tsconfig paths and two consumers",
+      "expected": [
+        {
+          "file": "src/a.ts",
+          "line": 1,
+          "column": 32,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 47,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "actual": [
+        {
+          "file": "src/a.ts",
+          "line": 1,
+          "column": 32,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 47,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-09",
+      "group": "modules",
+      "description": "Workspace package with a source entry and an npm alias",
+      "expected": [
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 59,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 65,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 59,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 65,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-10",
+      "group": "modules",
+      "description": "Two modules loaded using CommonJS with nested destructuring",
+      "expected": [
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 6,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 6,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-11",
+      "group": "modules",
+      "description": "Await a namespace in a different module from its creation",
+      "expected": [
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 31,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 31,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-12",
+      "group": "modules",
+      "description": "A local definition takes priority over an external star",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 55,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 55,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-13",
+      "group": "values",
+      "description": "Direct call and immutable alias in a frozen nested object",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 75,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 75,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-14",
+      "group": "values",
+      "description": "Two immutable bindings recovered by tuple destructuring",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-15",
+      "group": "values",
+      "description": "Two constant property names that select the same function",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 51,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 65,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 51,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 65,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "extra": [],
+      "exact": false,
+      "sameExports": true,
+      "hiddenByPresence": true,
+      "status": "MISMATCH",
+      "unknown": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 65,
+          "packageName": "@reach-lab/ink",
+          "symbol": "UNKNOWN",
+          "state": "UNKNOWN",
+          "kind": "dynamic",
+          "method": "typescript-checker",
+          "confidence": "UNKNOWN",
+          "reason": "Computed property cannot be resolved to a single export.",
+          "limitations": [
+            "Computed property cannot be resolved to a single export."
+          ],
+          "specifier": "@reach-lab/ink"
+        }
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-16",
+      "group": "values",
+      "description": "A nested destructured alias alongside a direct call",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 30,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 30,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "missing": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "extra": [],
+      "exact": false,
+      "sameExports": true,
+      "hiddenByPresence": true,
+      "status": "MISMATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-17",
+      "group": "values",
+      "description": "A local spread followed by an explicit override",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 70,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 82,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 82,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 70,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        }
+      ],
+      "extra": [],
+      "exact": false,
+      "sameExports": false,
+      "hiddenByPresence": false,
+      "status": "MISMATCH",
+      "unknown": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 70,
+          "packageName": "@reach-lab/paper",
+          "symbol": "UNKNOWN",
+          "state": "UNKNOWN",
+          "kind": "dynamic",
+          "method": "typescript-checker",
+          "confidence": "UNKNOWN",
+          "reason": "A collection may have been modified or passed to another scope.",
+          "limitations": [
+            "A collection may have been modified or passed to another scope."
+          ],
+          "specifier": "@reach-lab/paper"
+        }
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-18",
+      "group": "values",
+      "description": "Ordinary callback values in an array without direct invocation",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-19",
+      "group": "vue",
+      "description": "Setup expressions after an HTML character reference and a literal emoji",
+      "expected": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 50,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 50,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-20",
+      "group": "vue",
+      "description": "Loop scope shadowing and a sibling interpolation",
+      "expected": [
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 71,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 71,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-21",
+      "group": "vue",
+      "description": "Options API methods and a computed getter in the same component",
+      "expected": [
+        {
+          "file": "Options.vue",
+          "line": 3,
+          "column": 66,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "Options.vue",
+          "line": 5,
+          "column": 18,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Options.vue",
+          "line": 3,
+          "column": 66,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "Options.vue",
+          "line": 5,
+          "column": 18,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-22",
+      "group": "vue",
+      "description": "Local re-export, typed props, computed setup and a template event",
+      "expected": [
+        {
+          "file": "Panel.vue",
+          "line": 3,
+          "column": 73,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "Panel.vue",
+          "line": 5,
+          "column": 27,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Panel.vue",
+          "line": 3,
+          "column": 73,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "Panel.vue",
+          "line": 5,
+          "column": 27,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-23",
+      "group": "vue",
+      "description": "Multiple expressions in one handler and a slot alias",
+      "expected": [
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 72,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 86,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 119,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 72,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 86,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 119,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    },
+    {
+      "id": "POS-24",
+      "group": "vue",
+      "description": "Setup return renames an imported namespace and a helper",
+      "expected": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 17,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 32,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 64,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 17,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 32,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 64,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false,
+      "status": "MATCH",
+      "unknown": [],
+      "diagnostics": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Package interfaces
+
+The Node packages use ESM and ship TypeScript declarations. Workspace examples
+below assume the named packages are linked or installed.
+
+```ts
+import { analyzeFiles, assess } from '@reachscope/core';
+import { AdvisoryDatabase } from '@reachscope/database';
+import { importRecords } from '@reachscope/advisory-importer';
+import { renderHtml } from '@reachscope/reporter';
+
+export function review(source: string, records: unknown) {
+  using db = new AdvisoryDatabase();
+  db.import(importRecords(records));
+  const inventory = analyzeFiles({ 'src/main.ts': source });
+  return renderHtml(assess(inventory, db.current()));
+}
+```
+
+| Package under @reachscope | Public entry points                                                    |
+| ------------------------- | ---------------------------------------------------------------------- |
+| shared                    | `advisorySchema`, `inventorySchema`, `canonicalJson`, `leafPaths`      |
+| advisory-importer         | `importOsv`, `importRecords`, explicit `fetchOsv`                      |
+| database                  | `AdvisoryDatabase`, `buildDatabase`, `currentRecords`, `statistics`    |
+| typescript-analyzer       | `analyzeProject`, `analyzeFiles`, optional projection contract         |
+| vue-analyzer              | `projectVue`, `analyzeVue`                                             |
+| core                      | `analyzeProject` and `analyzeFiles` with Vue, `compareRange`, `assess` |
+| reporter                  | `renderTerminal`, `renderHtml`, `renderBenchmark`, `renderSummary`     |
+| benchmark                 | `loadCases`, `runBenchmark`, `summarize`, `measure`                    |
+| cli                       | `createCli`, `run` and the reachscope executable                       |
+
+Browser consumers can import `@reachscope/core/contracts`,
+`@reachscope/benchmark/contracts` and `@reachscope/database/snapshot` directly.
+Validate imported JSON before displaying it. The CLI reports one-based lines and
+UTF-16 columns. All paths in inventory entries are relative to the project root.

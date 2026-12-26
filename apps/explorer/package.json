@@ -1,0 +1,30 @@
+{
+  "name": "@reachscope/explorer",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "prepare:data": "node ../../scripts/explorer-data.ts",
+    "build": "pnpm run prepare:data && vite build && node ../../scripts/inline-explorer.ts",
+    "dev": "pnpm run prepare:data && vite --host 127.0.0.1",
+    "typecheck": "pnpm run prepare:data && vue-tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@reachscope/shared": "workspace:*",
+    "@reachscope/benchmark": "workspace:*",
+    "@reachscope/core": "workspace:*",
+    "@reachscope/database": "workspace:*",
+    "@fontsource-variable/geist": "6.0.0",
+    "@fontsource-variable/geist-mono": "6.0.0",
+    "@lucide/vue": "1.96.0",
+    "vue": "3.5.48"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "@vitejs/plugin-vue": "6.1.2",
+    "vite": "8.4.6",
+    "vue-tsc": "3.4.4",
+    "typescript": "6.0.3"
+  }
+}

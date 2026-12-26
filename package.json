@@ -1,0 +1,50 @@
+{
+  "name": "reachscope-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=26.0.0 <27"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "build:code": "turbo run build --filter=\"./packages/*\" --filter=\"./apps/cli\"",
+    "test": "pnpm run build:code && vitest run",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "turbo run typecheck && tsc -p tsconfig.json",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "schema": "pnpm --filter @reachscope/shared run build && node scripts/schema.ts",
+    "check": "pnpm test && pnpm run typecheck && pnpm run lint && pnpm run format:check",
+    "seed": "pnpm run build:code && node scripts/seed.ts",
+    "reachscope": "node apps/cli/dist/bin.js",
+    "research:run": "pnpm run build:code && node scripts/experiment.ts",
+    "research:verify": "pnpm run build:code && node scripts/experiment.ts --verify",
+    "docs:dev": "pnpm --filter @reachscope/docs dev",
+    "explorer:dev": "pnpm run build:code && pnpm --filter @reachscope/explorer dev",
+    "explorer:build": "turbo run build --filter=@reachscope/explorer",
+    "test:explorer": "turbo run build --filter=@reachscope/explorer --filter=@reachscope/cli && node scripts/test-explorer.ts",
+    "docs:build": "turbo run build --filter=@reachscope/docs",
+    "release:pack": "pnpm run build && node scripts/release.ts",
+    "release:verify": "pnpm run build && node scripts/release.ts --verify"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.12",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "turbo": "2.11.17",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2",
+    "playwright": "1.66.1",
+    "axe-core": "4.14.1",
+    "eslint-plugin-vue": "10.14.0",
+    "vue-eslint-parser": "10.5.1"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "@reachscope/benchmark",
+  "version": "0.1.0",
+  "description": "Reproducible text, syntax and semantic comparisons on synthetic library usage.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P-hinn/reachscope.git",
+    "directory": "packages/benchmark"
+  },
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=26.0.0 <27"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./contracts": {
+      "types": "./dist/contracts.d.ts",
+      "import": "./dist/contracts.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node ../../scripts/benchmark-assets.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@reachscope/shared": "workspace:*",
+    "@reachscope/core": "workspace:*",
+    "@reachscope/vue-analyzer": "workspace:*",
+    "typescript": "6.0.3",
+    "@vue/compiler-sfc": "3.5.48"
+  }
+}

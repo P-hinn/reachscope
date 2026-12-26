@@ -1,0 +1,33 @@
+{
+  "name": "@reachscope/shared",
+  "version": "0.1.0",
+  "description": "Versioned data contracts for ReachScope inventories and advisory metadata.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P-hinn/reachscope.git",
+    "directory": "packages/shared"
+  },
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=26.0.0 <27"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

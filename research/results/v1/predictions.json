@@ -1,0 +1,5995 @@
+{
+  "schemaVersion": 1,
+  "corpusVersion": "v1",
+  "corpusSha256": "a9215b673c5fa61070ee252eb1749d83caa5101f7648daccea5d69b92b814077",
+  "methods": [
+    "text",
+    "ast",
+    "semantic"
+  ],
+  "metrics": {
+    "text": {
+      "total": 158,
+      "resolvable": 140,
+      "unresolvable": 18,
+      "tp": 57,
+      "fp": 25,
+      "tn": 19,
+      "fn": 39,
+      "unknown": 0,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 0,
+      "precision": 0.6951219512195121,
+      "recall": 0.59375,
+      "f1": 0.6404494382022472,
+      "unknownRate": 0,
+      "unknownRecognition": 0
+    },
+    "ast": {
+      "total": 158,
+      "resolvable": 140,
+      "unresolvable": 18,
+      "tp": 59,
+      "fp": 10,
+      "tn": 34,
+      "fn": 37,
+      "unknown": 5,
+      "positiveAbstentions": 1,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 4,
+      "precision": 0.855072463768116,
+      "recall": 0.6145833333333334,
+      "f1": 0.7151515151515152,
+      "unknownRate": 0.03164556962025317,
+      "unknownRecognition": 0.2222222222222222
+    },
+    "semantic": {
+      "total": 158,
+      "resolvable": 140,
+      "unresolvable": 18,
+      "tp": 96,
+      "fp": 0,
+      "tn": 43,
+      "fn": 0,
+      "unknown": 19,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 1,
+      "recognizedUnknown": 18,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "unknownRate": 0.12025316455696203,
+      "unknownRecognition": 1
+    }
+  },
+  "groups": {
+    "shadowing": {
+      "text": {
+        "total": 13,
+        "resolvable": 13,
+        "unresolvable": 0,
+        "tp": 3,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0.23076923076923078,
+        "recall": 1,
+        "f1": 0.375,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 13,
+        "resolvable": 13,
+        "unresolvable": 0,
+        "tp": 3,
+        "fp": 9,
+        "tn": 1,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0.25,
+        "recall": 1,
+        "f1": 0.4,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 13,
+        "resolvable": 13,
+        "unresolvable": 0,
+        "tp": 3,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      }
+    },
+    "templateOnly": {
+      "text": {
+        "total": 20,
+        "resolvable": 20,
+        "unresolvable": 0,
+        "tp": 14,
+        "fp": 0,
+        "tn": 0,
+        "fn": 6,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 0.7,
+        "f1": 0.8235294117647058,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 20,
+        "resolvable": 20,
+        "unresolvable": 0,
+        "tp": 16,
+        "fp": 0,
+        "tn": 0,
+        "fn": 4,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 20,
+        "resolvable": 20,
+        "unresolvable": 0,
+        "tp": 20,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      }
+    },
+    "basic": {
+      "text": {
+        "total": 56,
+        "resolvable": 56,
+        "unresolvable": 0,
+        "tp": 26,
+        "fp": 5,
+        "tn": 15,
+        "fn": 10,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0.8387096774193549,
+        "recall": 0.7222222222222222,
+        "f1": 0.7761194029850746,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 56,
+        "resolvable": 56,
+        "unresolvable": 0,
+        "tp": 36,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 56,
+        "resolvable": 56,
+        "unresolvable": 0,
+        "tp": 36,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      }
+    },
+    "intermediate": {
+      "text": {
+        "total": 60,
+        "resolvable": 60,
+        "unresolvable": 0,
+        "tp": 31,
+        "fp": 0,
+        "tn": 0,
+        "fn": 29,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 0.5166666666666667,
+        "f1": 0.6813186813186813,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 60,
+        "resolvable": 60,
+        "unresolvable": 0,
+        "tp": 23,
+        "fp": 0,
+        "tn": 0,
+        "fn": 37,
+        "unknown": 1,
+        "positiveAbstentions": 1,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 0.38333333333333336,
+        "f1": 0.5542168674698795,
+        "unknownRate": 0.016666666666666666,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 60,
+        "resolvable": 60,
+        "unresolvable": 0,
+        "tp": 60,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0,
+        "unknownRecognition": null
+      }
+    },
+    "advanced": {
+      "text": {
+        "total": 42,
+        "resolvable": 24,
+        "unresolvable": 18,
+        "tp": 0,
+        "fp": 20,
+        "tn": 4,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 42,
+        "resolvable": 24,
+        "unresolvable": 18,
+        "tp": 0,
+        "fp": 10,
+        "tn": 14,
+        "fn": 0,
+        "unknown": 4,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 4,
+        "precision": 0,
+        "recall": null,
+        "f1": 0,
+        "unknownRate": 0.09523809523809523,
+        "unknownRecognition": 0.2222222222222222
+      },
+      "semantic": {
+        "total": 42,
+        "resolvable": 24,
+        "unresolvable": 18,
+        "tp": 0,
+        "fp": 0,
+        "tn": 23,
+        "fn": 0,
+        "unknown": 19,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 1,
+        "recognizedUnknown": 18,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": 0.4523809523809524,
+        "unknownRecognition": 1
+      }
+    }
+  },
+  "scriptControl": {
+    "metrics": {
+      "total": 20,
+      "resolvable": 20,
+      "unresolvable": 0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 20,
+      "unknown": 0,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "unknownRate": 0,
+      "unknownRecognition": null
+    },
+    "cases": [
+      {
+        "id": "VUE-001",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-002",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-003",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-004",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-005",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-006",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-007",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-008",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-009",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-010",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-011",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-012",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-013",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-014",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-015",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-016",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-017",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-018",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-019",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      },
+      {
+        "id": "VUE-020",
+        "expected": "CALL",
+        "actual": "NO_CALL",
+        "reason": "No matching static call in the inventory.",
+        "status": "MISMATCH"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "TS-001",
+      "description": "Call a named export",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "named-import",
+        "direct-call"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-002",
+      "description": "Use an import alias",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "import-alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-003",
+      "description": "Call a namespace member",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "namespace",
+        "method"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:5 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-004",
+      "description": "Invoke a default export",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "default-import"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "default"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-005",
+      "description": "Use an explicitly renamed default",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "renamed-default"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "default"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:49 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-006",
+      "description": "Call a second library with an identical export",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "package-identity"
+      ],
+      "target": {
+        "packageName": "@reach-lab/paper",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:41 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-007",
+      "description": "Resolve a subpath specifier",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "subpath",
+        "scoped-package"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:45 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-008",
+      "description": "Read a constant string property",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "element-access"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:5 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-009",
+      "description": "Use a no-substitution template key",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "element-access",
+        "template-string"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:5 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-010",
+      "description": "Use an optional function call",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "optional-call"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-011",
+      "description": "Use an optional namespace call",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "optional-chain"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:6 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-012",
+      "description": "Construct an imported class",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "constructor"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "Brush"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to Brush in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:45 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-013",
+      "description": "Call a method of a named object export",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "method",
+        "object-export"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "palette.mix"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to mix in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:51 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-014",
+      "description": "Call a nested namespace method",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "method",
+        "namespace",
+        "nested"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "palette.mix"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to mix in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:13 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-015",
+      "description": "Pass the result to another library",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "nested-call"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:45 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-016",
+      "description": "A call appears after a comment",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "comment"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-017",
+      "description": "A line break separates callee and arguments",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "multiline"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-018",
+      "description": "Call inside an arrow body",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "arrow"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:38 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-019",
+      "description": "Call in an unused function",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "unexecuted",
+        "function"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:30 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-020",
+      "description": "Call in a statically dead branch",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "dead-branch"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:14 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-021",
+      "description": "Call under a logical guard",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "short-circuit"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:41 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-022",
+      "description": "Call in an array mapper",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "callback",
+        "arrow"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:22 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-023",
+      "description": "Call inside a class method",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "class"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:40 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-024",
+      "description": "Call in a lazy getter",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "getter"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:37 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-025",
+      "description": "Call in a default parameter",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "default-parameter"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:21 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-026",
+      "description": "Call inside a string interpolation",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "template-string"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:24 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-027",
+      "description": "Call from a TSX expression",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "tsx"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.tsx",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.tsx",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.tsx:2:28 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-028",
+      "description": "Observe JavaScript using ES modules",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "javascript",
+        "mjs",
+        "import-alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in index.mjs",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.mjs:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-029",
+      "description": "Call through a parenthesized expression",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "parentheses"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:2 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-030",
+      "description": "Initialize two bindings from the same package",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "multiple-bindings"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:47 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-031",
+      "description": "Call a generic helper explicitly",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "typescript",
+        "generics"
+      ],
+      "target": {
+        "packageName": "@reach-lab/paper",
+        "symbol": "echo"
+      },
+      "limitations": [
+        "The query concerns an explicit call site, regardless of runtime control flow."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:42 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-032",
+      "description": "Copy an imported binding once",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "const-alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:18 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-033",
+      "description": "Copy a binding through two constants",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "alias-chain"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:39 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-034",
+      "description": "Destructure a namespace with a new name",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "destructuring"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:25 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-035",
+      "description": "Resolve a computed literal constant",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "constant-key"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "UNKNOWN",
+          "reason": "Computed member of an imported binding.",
+          "status": "ABSTAINED"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:23 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-036",
+      "description": "Use a type assertion",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "assertion"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:2 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-037",
+      "description": "Use a satisfies expression",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "satisfies"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:2 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-038",
+      "description": "Use a non-null assertion",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "non-null"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:1 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-039",
+      "description": "Assign a namespace property to a constant",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "namespace",
+        "alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:24 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-040",
+      "description": "Use a shorthand selection from a namespace",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "destructuring"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:20 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-041",
+      "description": "Call outside a shadowing block",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "shadowing",
+        "block"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:46 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-042",
+      "description": "Call with a second aliased library in scope",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "shadowing",
+        "package-identity"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:54 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-043",
+      "description": "Use a computed constant after two namespace aliases",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "alias-chain",
+        "constant-key"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:43 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-044",
+      "description": "Call through a transparent conditional",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "conditional"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:30 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-045",
+      "description": "Call via a typed generic wrapper argument",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "generics",
+        "nested-call"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:46 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-046",
+      "description": "Call a method on a newly constructed class as the target constructor",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "constructor",
+        "import-alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "Brush"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:50 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-047",
+      "description": "Resolve a named function stored as a simple object member",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "object-literal",
+        "member"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The object is never mutated. The checker may not trace heap assignments."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:35 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-048",
+      "description": "Resolve object shorthand and call its member",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "object-literal",
+        "shorthand"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "No object mutation occurs. Variable-to-member propagation is evaluated."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:32 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "TS-049",
+      "description": "Use a nested destructured namespace export",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "typescript",
+        "nested-destructuring"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "palette.mix"
+      },
+      "limitations": [
+        "The target is the original export. Local names are part of the resolution task."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:33 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-001",
+      "description": "A package is only declared",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "manifest"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-002",
+      "description": "An import is unused",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "unused-import"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-003",
+      "description": "Side-effect import only",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "side-effect"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-004",
+      "description": "Store the imported binding without invoking it",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "reference"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-005",
+      "description": "Pass the function as a callback",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "callback"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An array mapper may invoke it at runtime. There is no explicit call to the target in this source."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-006",
+      "description": "Return the function instead of its result",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "return"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-007",
+      "description": "Expose a property shorthand",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "shorthand"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-008",
+      "description": "Use a type query",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "type-query"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-009",
+      "description": "Only use a type-only class import",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "type-only"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "Brush"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-010",
+      "description": "A namespace appears in a type position",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "namespace",
+        "type-only"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "Brush"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-011",
+      "description": "Re-export a value without calling it",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "re-export"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-012",
+      "description": "A comment contains a call",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "comment"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-013",
+      "description": "A string literal looks like a call",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "string"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-014",
+      "description": "A template literal contains a call as text",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "template-string"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-015",
+      "description": "A local function has the target name",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "same-name"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-016",
+      "description": "A different package exports the target spelling",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "package-identity"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-017",
+      "description": "Call a different export in the same package",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "namespace",
+        "other-symbol"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-018",
+      "description": "A longer identifier contains the same characters",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "word-boundary"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-019",
+      "description": "Read an optional property without a call",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "optional-reference"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-020",
+      "description": "A JSX element passes a handler",
+      "expected": "NO_CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "negative",
+        "tsx",
+        "handler"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Only calls to the specified export count. A function value is a reference."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-021",
+      "description": "Shadow the import with a function parameter",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "shadowing",
+        "parameter"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-022",
+      "description": "Shadow a namespace in an arrow",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "shadowing",
+        "arrow"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-023",
+      "description": "Shadow the callee in a nested block",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "shadowing",
+        "block"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-024",
+      "description": "Shadow the name in a catch clause",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "shadowing",
+        "catch"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-025",
+      "description": "Shadow a destructured parameter",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "shadowing",
+        "destructuring"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-026",
+      "description": "Use a local object with the same method",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "method",
+        "same-name"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-027",
+      "description": "Call a local namespace despite an aliased import",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "import-alias",
+        "receiver"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-028",
+      "description": "A method is declared in an unrelated class",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "class",
+        "method"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-029",
+      "description": "Shadow the CommonJS loader",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "commonjs",
+        "shadowing"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-030",
+      "description": "Use the other binding with identical spelling",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "package-identity",
+        "import-alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-031",
+      "description": "A default import shares the target name",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "default-import",
+        "same-name"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "NEG-032",
+      "description": "The target name is part of a deeper member",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "negative",
+        "namespace",
+        "nested"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "A lexical scope or different receiver prevents attribution to the requested export."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-001",
+      "description": "Call a CommonJS namespace",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "commonjs"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:44 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-002",
+      "description": "Use a CommonJS member directly",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "commonjs",
+        "direct-call"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:27 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-003",
+      "description": "Destructure a CommonJS export",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "commonjs",
+        "destructuring"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:42 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-004",
+      "description": "Rename a CommonJS property",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "commonjs",
+        "destructuring",
+        "alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:47 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-005",
+      "description": "Call through an import assignment",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "import-equals"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:42 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-006",
+      "description": "Use await with a literal dynamic import",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "dynamic-import",
+        "literal"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in index.mts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.mts:1:46 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-007",
+      "description": "Destructure a literal dynamic import",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "dynamic-import",
+        "destructuring"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.mts:1:51 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-008",
+      "description": "Use a constant module specifier",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "commonjs",
+        "const-specifier"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:53 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-009",
+      "description": "Read a require property in a CJS file",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "commonjs",
+        "literal-key"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.cjs:1:48 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-010",
+      "description": "Follow a named re-export",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "named-export"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:32 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-011",
+      "description": "Follow an alias chain across two modules",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "import-alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:39 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-012",
+      "description": "Follow a wildcard export",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "star"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:34 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-013",
+      "description": "Resolve a local default export assignment",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "default-assignment"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:27 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-014",
+      "description": "Access a local namespace",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "namespace"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:35 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-015",
+      "description": "Forward through a namespace re-export",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "namespace-export"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:36 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-016",
+      "description": "Use a .js extension pointing at TypeScript",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "extension"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:37 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-017",
+      "description": "Resolve an index file in a directory",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "directory"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:40 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-018",
+      "description": "Resolve tsconfig paths",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "paths",
+        "barrel"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:29 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-019",
+      "description": "Trace across two re-export layers",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "barrel",
+        "multi-file"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:26 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-020",
+      "description": "Trace a workspace dependency",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "monorepo",
+        "barrel"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "app/main.ts:1:35 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-021",
+      "description": "Read a manifest npm alias",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "manifest",
+        "npm-alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:32 · typescript-checker",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "MOD-022",
+      "description": "Resolve a relative ESM helper from a Vue script",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "modules",
+        "vue",
+        "script-setup",
+        "barrel"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "Module resolution uses only the supplied files and static module names."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:1:43 · vue-script",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-001",
+      "description": "Interpolate a named export",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "interpolation"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:6 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-002",
+      "description": "Interpolate an aliased export",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:6 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-003",
+      "description": "Call a namespace in an attribute",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "bind",
+        "namespace"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:21 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-004",
+      "description": "Call in an inline event handler",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "event"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:19 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-005",
+      "description": "Call in a multi-statement handler",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "event",
+        "statements"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:28 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-006",
+      "description": "Call in a template arrow",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "event",
+        "arrow"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:25 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-007",
+      "description": "Call inside v-if",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "v-if"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:12 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-008",
+      "description": "Call inside v-show",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "v-show"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:14 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-009",
+      "description": "Call in a loop source",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "v-for"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:26 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-010",
+      "description": "Call in a keyed item",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "v-for",
+        "bind"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:38 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-011",
+      "description": "Call after an encoded operator",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "entity"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:33 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-012",
+      "description": "Call through a bracket property in a template",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "namespace",
+        "element-access"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:10 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-013",
+      "description": "Call in a slot body",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "slot"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:34 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-014",
+      "description": "Resolve a method alias in component options",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "options-api"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:6 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-015",
+      "description": "Use a setup return alias",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "composition-api"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:19 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-016",
+      "description": "Use a local constant in a setup return",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "composition-api",
+        "alias"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:6 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-017",
+      "description": "Follow an import across a Vue barrel",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "barrel"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:5 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-018",
+      "description": "Resolve v-if before a loop alias",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "v-for",
+        "shadowing"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:13 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-019",
+      "description": "Call inside v-bind object syntax",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "bind",
+        "object"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:22 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-020",
+      "description": "Call with a typed event parameter",
+      "expected": "CALL",
+      "difficulty": "intermediate",
+      "constructs": [
+        "template-only",
+        "vue",
+        "event",
+        "typed"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The library call appears only in the template. The script-only control receives the same imports."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:5:38 · vue-template",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-021",
+      "description": "Use an import in script setup",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "vue",
+        "script-setup"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is in a script block. Template exposure alone does not count."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:2:52 · vue-script",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-022",
+      "description": "Use an import inside a computed property",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "vue",
+        "computed",
+        "composition-api"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is in a script block. Template exposure alone does not count."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:2:94 · vue-script",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-023",
+      "description": "Call a composable from setup",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "vue",
+        "composable"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "useColor"
+      },
+      "limitations": [
+        "The target is in a script block. Template exposure alone does not count."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to useColor in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:2:53 · vue-script",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-024",
+      "description": "Call in a classic options method",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "vue",
+        "options-api",
+        "method"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is in a script block. Template exposure alone does not count."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:2:80 · vue-script",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-025",
+      "description": "Call in an options computed getter",
+      "expected": "CALL",
+      "difficulty": "basic",
+      "constructs": [
+        "vue",
+        "options-api",
+        "computed"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The target is in a script block. Template exposure alone does not count."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:2:81 · vue-script",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-026",
+      "description": "Pass an event callback by reference",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "event",
+        "reference"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-027",
+      "description": "Reference a component imported from the library",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "component",
+        "import"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "InkCard"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-028",
+      "description": "Refer to an imported function as a prop",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "bind",
+        "reference"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-029",
+      "description": "Use an unbound name in an ordinary script template",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "options-api",
+        "hidden-binding"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Module binding is not exposed by component options.",
+          "status": "ABSTAINED"
+        }
+      }
+    },
+    {
+      "id": "VUE-030",
+      "description": "Shadow the import in v-for",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "v-for",
+        "shadowing"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-031",
+      "description": "Shadow the import in a slot",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "slot",
+        "shadowing"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-032",
+      "description": "Shadow the import in an inline handler",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "event",
+        "shadowing"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-033",
+      "description": "Inert template content under v-pre",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "v-pre"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-034",
+      "description": "Template text resembles code",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "text"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-035",
+      "description": "A commented interpolation is inert",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "comment"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-036",
+      "description": "An unrelated options method shadows a module binding",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "options-api",
+        "shadowing"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "VUE-037",
+      "description": "Assign a local method by name without invoking it",
+      "expected": "NO_CALL",
+      "difficulty": "advanced",
+      "constructs": [
+        "vue",
+        "options-api",
+        "reference"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-001",
+      "description": "Unbound property selection",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "computed-key"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "UNKNOWN",
+          "reason": "Computed member of an imported binding.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Computed property cannot be resolved to a single export.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-002",
+      "description": "Runtime module name in require",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "commonjs",
+        "dynamic-module"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Non-literal module specifier.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-003",
+      "description": "Runtime module name in an import expression",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "dynamic-import",
+        "dynamic-module"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.mts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Non-literal module specifier.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-004",
+      "description": "Conditional between two named exports",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "conditional"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A conditional expression chooses between different values.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-005",
+      "description": "Runtime replacement of a mutable local",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "mutable",
+        "reassign"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A mutable binding may be reassigned.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-006",
+      "description": "Unknown string composition",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "computed-key",
+        "concatenation"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "UNKNOWN",
+          "reason": "Computed member of an imported binding.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Computed property cannot be resolved to a single export.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-007",
+      "description": "Namespace access through an environment field",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "computed-key",
+        "object"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "UNKNOWN",
+          "reason": "Computed member of an imported binding.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Computed property cannot be resolved to a single export.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-008",
+      "description": "Destructure using a runtime key",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "destructuring",
+        "computed-key"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Computed property cannot be resolved to a single export.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-009",
+      "description": "An unresolved module alias may point to a re-export",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "paths",
+        "missing-source"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "UNRESOLVED_MODULE · No local source for @utils",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-010",
+      "description": "An unknown callback may select an imported function",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "callback",
+        "higher-order"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A returned value may wrap or replace an imported argument.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-011",
+      "description": "Choose a function through an unobserved table index",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "array",
+        "computed-key"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A runtime index selects from a local collection.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-012",
+      "description": "An injected proxy can replace a binding",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "proxy"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A returned value may wrap or replace an imported argument.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-013",
+      "description": "Access a template namespace through a prop",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "vue",
+        "computed-key"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "UNKNOWN",
+          "reason": "Computed member of an imported binding.",
+          "status": "MATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Computed property cannot be resolved to a single export.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-014",
+      "description": "An unresolved Vue global method may be a library alias",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "vue",
+        "global"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "No verified binding in the component scope.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-015",
+      "description": "An unavailable mixin determines the method implementation",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "vue",
+        "mixin"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "No verified binding in the component scope.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-016",
+      "description": "A runtime argument selects one of two packages",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "conditional",
+        "package-identity"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling.",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A conditional expression chooses between different values.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-017",
+      "description": "Runtime selection over a dynamic import template",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "dynamic-import",
+        "template-string"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.mts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Non-literal module specifier.",
+          "status": "MATCH"
+        }
+      }
+    },
+    {
+      "id": "DYN-018",
+      "description": "A dynamically returned library object exposes a method",
+      "expected": "UNKNOWN",
+      "difficulty": "advanced",
+      "constructs": [
+        "dynamic",
+        "factory"
+      ],
+      "target": {
+        "packageName": "@reach-lab/ink",
+        "symbol": "paint"
+      },
+      "limitations": [
+        "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+      ],
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts",
+          "status": "MISMATCH"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file.",
+          "status": "MISMATCH"
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A factory result may expose different methods from the imported API.",
+          "status": "MATCH"
+        }
+      }
+    }
+  ]
+}

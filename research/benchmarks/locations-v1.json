@@ -1,0 +1,206 @@
+[
+  {
+    "id": "POS-01",
+    "group": "direct",
+    "description": "Two packages share an export in a nested expression",
+    "files": {
+      "app.ts": "import {paint as color} from '@reach-lab/ink'; import {paint} from '@reach-lab/paper';\n«ink:paint»color(«paper:paint»paint(' A ')); «ink:paint»color(' B ');"
+    }
+  },
+  {
+    "id": "POS-02",
+    "group": "direct",
+    "description": "CRLF, a supplementary character and two calls in a template string",
+    "files": {
+      "src/labels.mts": "import {paint,erase} from '@reach-lab/ink';\r\nconst label=`🌈 ${«ink:paint»paint('red')} ${«ink:erase»erase('blue')}`;\r\n«ink:paint»paint(label);"
+    }
+  },
+  {
+    "id": "POS-03",
+    "group": "direct",
+    "description": "Constructor and default export nested in an optional call",
+    "files": {
+      "tools.ts": "import brush, {Brush,paint} from '@reach-lab/ink';\nconst b = new «ink:Brush»Brush(«ink:paint»paint?.(«ink:default»brush('A')));"
+    }
+  },
+  {
+    "id": "POS-04",
+    "group": "direct",
+    "description": "Qualified property and a quoted element access",
+    "files": {
+      "tools.ts": "import * as p from '@reach-lab/ink/colors';\np.palette.«ink:palette.mix»mix('A'); p[«ink:erase»'erase']('B'); p.palette.«ink:palette.paint»paint('B');"
+    }
+  },
+  {
+    "id": "POS-05",
+    "group": "direct",
+    "description": "Local callback parameter shadows the named export",
+    "files": {
+      "read.ts": "import {paint} from '@reach-lab/ink';\nfunction log(paint:(s:string)=>string){return paint('local')}; log(paint); ['X'].map(paint);"
+    }
+  },
+  {
+    "id": "POS-06",
+    "group": "direct",
+    "description": "Static calls in both branches of a conditional with type arguments",
+    "files": {
+      "read.ts": "import {echo,wrap} from '@reach-lab/paper';\nconst label = true ? «paper:echo»echo<string>('red') : «paper:wrap»wrap(«paper:echo»echo('blue'));"
+    }
+  },
+  {
+    "id": "POS-07",
+    "group": "modules",
+    "description": "Nested barrels and a namespace re-export",
+    "files": {
+      "lib/leaf.ts": "export {paint as fill} from '@reach-lab/ink';",
+      "lib/index.ts": "export * as tools from './leaf.js'; export {wrap as box} from '@reach-lab/paper';",
+      "main.ts": "import {tools,box} from './lib'; «paper:wrap»box(tools.«ink:paint»fill('X')); tools.«ink:paint»fill('Y');"
+    }
+  },
+  {
+    "id": "POS-08",
+    "group": "modules",
+    "description": "Inherited tsconfig paths and two consumers",
+    "files": {
+      "tsconfig.base.json": "{\"compilerOptions\":{\"paths\":{\"#helpers\":[\"./lib/paper.ts\"]}}}",
+      "tsconfig.json": "{\"extends\":\"./tsconfig.base.json\",\"include\":[\"src/**/*.ts\"]}",
+      "lib/paper.ts": "export {echo,wrap} from '@reach-lab/paper';",
+      "src/a.ts": "import {echo} from '#helpers'; «paper:echo»echo(2);",
+      "src/b.ts": "import * as p from '#helpers'; p.«paper:wrap»wrap('b'); p.«paper:echo»echo(1);"
+    }
+  },
+  {
+    "id": "POS-09",
+    "group": "modules",
+    "description": "Workspace package with a source entry and an npm alias",
+    "files": {
+      "packages/kit/package.json": "{\"name\":\"@ui/kit\",\"source\":\"src/kit.ts\"}",
+      "packages/kit/src/kit.ts": "export {useColor as theme} from '@reach-lab/ink';",
+      "app/package.json": "{\"dependencies\":{\"pad\":\"npm:@reach-lab/paper@1.0.0\",\"@ui/kit\":\"workspace:*\"}}",
+      "app/main.ts": "import {theme} from '@ui/kit'; import {paint} from 'pad'; «ink:useColor»theme(«paper:paint»paint('b'));"
+    }
+  },
+  {
+    "id": "POS-10",
+    "group": "modules",
+    "description": "Two modules loaded using CommonJS with nested destructuring",
+    "files": {
+      "main.cjs": "const {palette:{mix:combine},paint} = require('@reach-lab/ink');\nconst page = require('@reach-lab/paper');\npage.«paper:wrap»wrap(«ink:palette.mix»combine(«ink:paint»paint('O')));"
+    }
+  },
+  {
+    "id": "POS-11",
+    "group": "modules",
+    "description": "Await a namespace in a different module from its creation",
+    "files": {
+      "deferred.mts": "export const pending = import('@reach-lab/paper');",
+      "main.mts": "import {pending} from './deferred.mjs';\nconst {wrap} = await pending; «paper:wrap»wrap('1'); (await pending).«paper:wrap»wrap('2');"
+    }
+  },
+  {
+    "id": "POS-12",
+    "group": "modules",
+    "description": "A local definition takes priority over an external star",
+    "files": {
+      "barrel.ts": "export * from '@reach-lab/ink'; export const paint=(s:string)=>s;",
+      "main.ts": "import {paint,erase} from './barrel'; paint('local'); «ink:erase»erase('remote');"
+    }
+  },
+  {
+    "id": "POS-13",
+    "group": "values",
+    "description": "Direct call and immutable alias in a frozen nested object",
+    "files": {
+      "main.ts": "import {erase} from '@reach-lab/ink';\nconst tools=Object.freeze({edit:{cut:erase}}); «ink:erase»erase('first'); tools.edit.«ink:erase»cut('second');"
+    }
+  },
+  {
+    "id": "POS-14",
+    "group": "values",
+    "description": "Two immutable bindings recovered by tuple destructuring",
+    "files": {
+      "main.ts": "import {paint} from '@reach-lab/ink';import {wrap} from '@reach-lab/paper';\nconst pair=[paint,wrap] as const;const [color,box]=pair; «paper:wrap»box(«ink:paint»color('B'));"
+    }
+  },
+  {
+    "id": "POS-15",
+    "group": "values",
+    "description": "Two constant property names that select the same function",
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst op = 'paint' as const; const stem='pa'; ink[«ink:paint»op]('A'); ink[«ink:paint»stem+'int']('B');"
+    }
+  },
+  {
+    "id": "POS-16",
+    "group": "values",
+    "description": "A nested destructured alias alongside a direct call",
+    "files": {
+      "main.ts": "import {useColor} from '@reach-lab/ink';const tools={panel:{style:useColor}};\nconst {panel:{style}}=tools; «ink:useColor»useColor('X'); «ink:useColor»style('Y');"
+    }
+  },
+  {
+    "id": "POS-17",
+    "group": "values",
+    "description": "A local spread followed by an explicit override",
+    "files": {
+      "main.ts": "import {paint} from '@reach-lab/ink'; import {paint as paper} from '@reach-lab/paper';\nconst defaults = {paint}; const page={...defaults,paint:paper}; page.«paper:paint»paint('X'); «ink:paint»paint('B');"
+    }
+  },
+  {
+    "id": "POS-18",
+    "group": "values",
+    "description": "Ordinary callback values in an array without direct invocation",
+    "files": {
+      "main.ts": "import {paint,erase} from '@reach-lab/ink'; const actions = [paint,erase];\nconst show=(text:string)=>text; actions.map(showAction=>show(showAction.name));"
+    }
+  },
+  {
+    "id": "POS-19",
+    "group": "vue",
+    "description": "Setup expressions after an HTML character reference and a literal emoji",
+    "files": {
+      "Preview.vue": "<script setup lang=\"ts\">\r\nimport {paint,erase} from '@reach-lab/ink';\r\n</script>\r\n<template>\r\n  <button @click=\"'🌈' &amp;&amp; «ink:paint»paint('B')\">{{ «ink:erase»erase('B') }}</button>\r\n</template>"
+    }
+  },
+  {
+    "id": "POS-20",
+    "group": "vue",
+    "description": "Loop scope shadowing and a sibling interpolation",
+    "files": {
+      "Loop.vue": "<script setup lang=\"ts\">import {paint,erase} from '@reach-lab/ink'; const rows=[(s:string)=>s];</script>\n<template><p v-for=\"paint in rows\">{{ paint(«ink:erase»erase('row')) }}</p><p>{{ «ink:paint»paint('end') }}</p></template>"
+    }
+  },
+  {
+    "id": "POS-21",
+    "group": "vue",
+    "description": "Options API methods and a computed getter in the same component",
+    "files": {
+      "Options.vue": "<script lang=\"ts\">\nimport {paint} from '@reach-lab/ink'; import {wrap} from '@reach-lab/paper';\nexport default {methods:{color:paint},computed:{heading(){return «paper:wrap»wrap('Title')}}};\n</script>\n<template><h1>{{ «ink:paint»color(heading) }}</h1><button @click=\"color\">Go</button></template>"
+    }
+  },
+  {
+    "id": "POS-22",
+    "group": "vue",
+    "description": "Local re-export, typed props, computed setup and a template event",
+    "files": {
+      "bridge.ts": "export {useColor as theme} from '@reach-lab/ink';",
+      "Panel.vue": "<script setup lang=\"ts\">\nimport {computed} from 'vue'; import {theme} from './bridge';\nconst {active}=defineProps<{active:string}>(); const value=computed(()=>«ink:useColor»theme(active));\n</script>\n<template><button @click=\"«ink:useColor»theme(value)\">{{ value }}</button></template>"
+    }
+  },
+  {
+    "id": "POS-23",
+    "group": "vue",
+    "description": "Multiple expressions in one handler and a slot alias",
+    "files": {
+      "Card.vue": "<script setup>\nimport {InkCard,paint,erase} from '@reach-lab/ink';\n</script>\n<template><ink-card v-slot=\"{ paint }\"><button @click=\"paint('local'); «ink:erase»erase('one'); «ink:erase»erase('two')\" /></ink-card><p>{{ «ink:paint»paint('out') }}</p></template>"
+    }
+  },
+  {
+    "id": "POS-24",
+    "group": "vue",
+    "description": "Setup return renames an imported namespace and a helper",
+    "files": {
+      "Preview.vue": "<script lang=\"ts\">\nimport * as ink from '@reach-lab/ink'; import {echo} from '@reach-lab/paper';\nexport default {setup(){return {tools:ink, identity:echo}}};\n</script>\n<template><p>{{ «paper:echo»identity(tools.«ink:paint»paint('sky')) }}</p><p>{{ tools.«ink:erase»erase('ivy') }}</p></template>"
+    }
+  }
+]

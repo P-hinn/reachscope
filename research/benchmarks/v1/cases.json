@@ -1,0 +1,3292 @@
+[
+  {
+    "id": "TS-001",
+    "description": "Call a named export",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "named-import",
+      "direct-call"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\npaint('blue');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-002",
+    "description": "Use an import alias",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "import-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint as draw } from '@reach-lab/ink';\ndraw('blue');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-003",
+    "description": "Call a namespace member",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "namespace",
+      "method"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nink.paint('red');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-004",
+    "description": "Invoke a default export",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "default-import"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "default"
+    },
+    "files": {
+      "main.ts": "import brush from '@reach-lab/ink';\nbrush('cyan');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-005",
+    "description": "Use an explicitly renamed default",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "renamed-default"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "default"
+    },
+    "files": {
+      "main.ts": "import {default as line} from '@reach-lab/ink'; line('cyan');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-006",
+    "description": "Call a second library with an identical export",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "package-identity"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint} from '@reach-lab/paper'; paint('cyan');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-007",
+    "description": "Resolve a subpath specifier",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "subpath",
+      "scoped-package"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint} from '@reach-lab/ink/colors';paint('gold');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-008",
+    "description": "Read a constant string property",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "element-access"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nink['paint']('green');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-009",
+    "description": "Use a no-substitution template key",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "element-access",
+      "template-string"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nink[`paint`]('pink');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-010",
+    "description": "Use an optional function call",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "optional-call"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\npaint?.('lime');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-011",
+    "description": "Use an optional namespace call",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "optional-chain"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nink?.paint?.('tan');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-012",
+    "description": "Construct an imported class",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "constructor"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "Brush"
+    },
+    "files": {
+      "main.ts": "import { Brush } from '@reach-lab/ink'; new Brush('cyan');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-013",
+    "description": "Call a method of a named object export",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "method",
+      "object-export"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "palette.mix"
+    },
+    "files": {
+      "main.ts": "import { palette } from '@reach-lab/ink'; palette.mix('blue');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-014",
+    "description": "Call a nested namespace method",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "method",
+      "namespace",
+      "nested"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "palette.mix"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nink.palette.mix('gold');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-015",
+    "description": "Pass the result to another library",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "nested-call"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nimport {wrap} from '@reach-lab/paper'; wrap(paint('rose'));"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-016",
+    "description": "A call appears after a comment",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "comment"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\npaint /* primary */ ('red');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-017",
+    "description": "A line break separates callee and arguments",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "multiline"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\npaint\n  ('olive');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-018",
+    "description": "Call inside an arrow body",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "arrow"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nexport const make = (name:string) => paint(name);"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-019",
+    "description": "Call in an unused function",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "unexecuted",
+      "function"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nfunction neverRun() { return paint('plum'); }"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-020",
+    "description": "Call in a statically dead branch",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "dead-branch"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nif (false) { paint('red'); }"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-021",
+    "description": "Call under a logical guard",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "short-circuit"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\ndeclare const active:boolean; active && paint('red');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-022",
+    "description": "Call in an array mapper",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "callback",
+      "arrow"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n['red'].map(value => paint(value));"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-023",
+    "description": "Call inside a class method",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "class"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nexport class Preview { color() {return paint('cyan')} }"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-024",
+    "description": "Call in a lazy getter",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "getter"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst preview = {get color(){return paint('cyan')}};"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-025",
+    "description": "Call in a default parameter",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "default-parameter"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nfunction show(color=paint('pink')){return color}"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-026",
+    "description": "Call inside a string interpolation",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "template-string"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst label = `Color ${paint('pink')}`;"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-027",
+    "description": "Call from a TSX expression",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "tsx"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.tsx": "import { paint } from '@reach-lab/ink';\nexport const card = <span>{paint('pink')}</span>;"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-028",
+    "description": "Observe JavaScript using ES modules",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "javascript",
+      "mjs",
+      "import-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "index.mjs": "import { paint as draw } from '@reach-lab/ink';\ndraw('plum');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-029",
+    "description": "Call through a parenthesized expression",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "parentheses"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n(paint)('amber');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-030",
+    "description": "Initialize two bindings from the same package",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "multiple-bindings"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nimport {paint as copy} from '@reach-lab/ink'; copy('white');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-031",
+    "description": "Call a generic helper explicitly",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "typescript",
+      "generics"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "echo"
+    },
+    "files": {
+      "main.ts": "import { echo } from '@reach-lab/paper'; echo<string>('cyan');"
+    },
+    "limitations": [
+      "The query concerns an explicit call site, regardless of runtime control flow."
+    ]
+  },
+  {
+    "id": "TS-032",
+    "description": "Copy an imported binding once",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "const-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst draw=paint;draw('amber');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-033",
+    "description": "Copy a binding through two constants",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "alias-chain"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint as draw } from '@reach-lab/ink';\nconst first=draw; const second=first; second('pink');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-034",
+    "description": "Destructure a namespace with a new name",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst {paint: draw}=ink;draw('red');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-035",
+    "description": "Resolve a computed literal constant",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "constant-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst key='paint';ink[key]('indigo');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-036",
+    "description": "Use a type assertion",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "assertion"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n(paint as (value:string)=>string)('red');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-037",
+    "description": "Use a satisfies expression",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "satisfies"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n(paint satisfies (name:string)=>string)('gold');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-038",
+    "description": "Use a non-null assertion",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "non-null"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\npaint!('lime');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-039",
+    "description": "Assign a namespace property to a constant",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "namespace",
+      "alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst apply=ink.paint; apply('rose');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-040",
+    "description": "Use a shorthand selection from a namespace",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst {paint}=ink; paint('slate');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-041",
+    "description": "Call outside a shadowing block",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "shadowing",
+      "block"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n{ const paint=(x:string)=>x; paint('red'); } paint('pink');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-042",
+    "description": "Call with a second aliased library in scope",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "shadowing",
+      "package-identity"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint as draw } from '@reach-lab/ink';\nimport {paint} from '@reach-lab/paper'; paint('red');draw('blue');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-043",
+    "description": "Use a computed constant after two namespace aliases",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "alias-chain",
+      "constant-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst a=ink;const b=a;const key='paint';b[key]('gold');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-044",
+    "description": "Call through a transparent conditional",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "conditional"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\ndeclare const flag:boolean; (flag ? paint : paint)('red');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-045",
+    "description": "Call via a typed generic wrapper argument",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "generics",
+      "nested-call"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nfunction wrap<T>(x:T){return x};wrap<string>(paint('gold'));"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-046",
+    "description": "Call a method on a newly constructed class as the target constructor",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "constructor",
+      "import-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "Brush"
+    },
+    "files": {
+      "main.ts": "import {Brush as Tool} from '@reach-lab/ink';new Tool('red').sample();"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "TS-047",
+    "description": "Resolve a named function stored as a simple object member",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "object-literal",
+      "member"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst actions={run:paint};actions.run('green');"
+    },
+    "limitations": [
+      "The object is never mutated. The checker may not trace heap assignments."
+    ]
+  },
+  {
+    "id": "TS-048",
+    "description": "Resolve object shorthand and call its member",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "object-literal",
+      "shorthand"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst actions={paint}; actions.paint('teal');"
+    },
+    "limitations": [
+      "No object mutation occurs. Variable-to-member propagation is evaluated."
+    ]
+  },
+  {
+    "id": "TS-049",
+    "description": "Use a nested destructured namespace export",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "typescript",
+      "nested-destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "palette.mix"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst {palette:{mix:blend}}=ink;blend('gold');"
+    },
+    "limitations": [
+      "The target is the original export. Local names are part of the resolution task."
+    ]
+  },
+  {
+    "id": "NEG-001",
+    "description": "A package is only declared",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "manifest"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "package.json": "{\"dependencies\":{\"@reach-lab/ink\":\"1.0.0\"}}",
+      "main.ts": "export const color=\"blue\";"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-002",
+    "description": "An import is unused",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "unused-import"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-003",
+    "description": "Side-effect import only",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "side-effect"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import '@reach-lab/ink';"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-004",
+    "description": "Store the imported binding without invoking it",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "reference"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst callback=paint;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-005",
+    "description": "Pass the function as a callback",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "callback"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n['blue'].map(paint);"
+    },
+    "limitations": [
+      "An array mapper may invoke it at runtime. There is no explicit call to the target in this source."
+    ]
+  },
+  {
+    "id": "NEG-006",
+    "description": "Return the function instead of its result",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "return"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nexport function choose(){return paint}"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-007",
+    "description": "Expose a property shorthand",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "shorthand"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nexport const api={paint};"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-008",
+    "description": "Use a type query",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "type-query"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nexport type Paint = typeof paint;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-009",
+    "description": "Only use a type-only class import",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "type-only"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "Brush"
+    },
+    "files": {
+      "main.ts": "import type {Brush} from '@reach-lab/ink'; export type Tool=Brush;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-010",
+    "description": "A namespace appears in a type position",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "namespace",
+      "type-only"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "Brush"
+    },
+    "files": {
+      "main.ts": "import type * as ink from '@reach-lab/ink'; type A=ink.Brush;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-011",
+    "description": "Re-export a value without calling it",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "re-export"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "export {paint} from '@reach-lab/ink';"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-012",
+    "description": "A comment contains a call",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "comment"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n// paint('red')\nexport const empty=true;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-013",
+    "description": "A string literal looks like a call",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "string"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst message=\"paint(red)\";"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-014",
+    "description": "A template literal contains a call as text",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "template-string"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst sample = `paint('cyan')`;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-015",
+    "description": "A local function has the target name",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "same-name"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "function paint(value:string){return value} paint('red');"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-016",
+    "description": "A different package exports the target spelling",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "package-identity"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint} from '@reach-lab/paper';paint('red');"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-017",
+    "description": "Call a different export in the same package",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "namespace",
+      "other-symbol"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nink.erase('blue');"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-018",
+    "description": "A longer identifier contains the same characters",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "word-boundary"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "function repaint(){} repaint();"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-019",
+    "description": "Read an optional property without a call",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "optional-reference"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst callback=ink?.paint;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-020",
+    "description": "A JSX element passes a handler",
+    "expected": "NO_CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "negative",
+      "tsx",
+      "handler"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.tsx": "import { paint } from '@reach-lab/ink';\nexport const view=<button onClick={paint}/>;"
+    },
+    "limitations": [
+      "Only calls to the specified export count. A function value is a reference."
+    ]
+  },
+  {
+    "id": "NEG-021",
+    "description": "Shadow the import with a function parameter",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "shadowing",
+      "parameter"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nexport function run(paint:(s:string)=>string){return paint('pink')}"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-022",
+    "description": "Shadow a namespace in an arrow",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "shadowing",
+      "arrow"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nconst call=(ink:{paint():string})=>ink.paint();"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-023",
+    "description": "Shadow the callee in a nested block",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "shadowing",
+      "block"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\n{ const paint=()=>1; paint(); }"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-024",
+    "description": "Shadow the name in a catch clause",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "shadowing",
+      "catch"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\ntry{throw ()=>0}catch(paint){if(typeof paint==='function')paint()}"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-025",
+    "description": "Shadow a destructured parameter",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "shadowing",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nfunction run({paint}:{paint:()=>void}){paint()}"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-026",
+    "description": "Use a local object with the same method",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "method",
+      "same-name"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nconst other={paint(){return 1}};other.paint();"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-027",
+    "description": "Call a local namespace despite an aliased import",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "import-alias",
+      "receiver"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint as draw } from '@reach-lab/ink';\nconst ink={paint:()=>0};ink.paint();"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-028",
+    "description": "A method is declared in an unrelated class",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "class",
+      "method"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';\nclass Local{paint(){return 0}}new Local().paint();"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-029",
+    "description": "Shadow the CommonJS loader",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "commonjs",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "function use(require:(name:string)=>{paint():void}){require('@reach-lab/ink').paint()}"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-030",
+    "description": "Use the other binding with identical spelling",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "package-identity",
+      "import-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint as draw } from '@reach-lab/ink';\nimport {paint} from '@reach-lab/paper';paint('gold');"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-031",
+    "description": "A default import shares the target name",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "default-import",
+      "same-name"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import paint from '@reach-lab/ink'; paint('gold');"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "NEG-032",
+    "description": "The target name is part of a deeper member",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "negative",
+      "namespace",
+      "nested"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';\nink.palette.paint('red');"
+    },
+    "limitations": [
+      "A lexical scope or different receiver prevents attribution to the requested export."
+    ]
+  },
+  {
+    "id": "MOD-001",
+    "description": "Call a CommonJS namespace",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "commonjs"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "const ink = require('@reach-lab/ink'); ink.paint('cyan');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-002",
+    "description": "Use a CommonJS member directly",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "commonjs",
+      "direct-call"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "require('@reach-lab/ink').paint('red');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-003",
+    "description": "Destructure a CommonJS export",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "commonjs",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "const {paint}=require('@reach-lab/ink'); paint('red');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-004",
+    "description": "Rename a CommonJS property",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "commonjs",
+      "destructuring",
+      "alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "const {paint:draw}=require('@reach-lab/ink'); draw('cyan');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-005",
+    "description": "Call through an import assignment",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "import-equals"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import ink=require('@reach-lab/ink');ink.paint('red');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-006",
+    "description": "Use await with a literal dynamic import",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "dynamic-import",
+      "literal"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "index.mts": "const ink=await import('@reach-lab/ink');ink.paint('plum');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-007",
+    "description": "Destructure a literal dynamic import",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "dynamic-import",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "index.mts": "const {paint:draw}=await import('@reach-lab/ink');draw('red');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-008",
+    "description": "Use a constant module specifier",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "commonjs",
+      "const-specifier"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "const id='@reach-lab/ink';const ink=require(id);ink.paint('red');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-009",
+    "description": "Read a require property in a CJS file",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "commonjs",
+      "literal-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "index.cjs": "const apply=require('@reach-lab/ink')['paint'];apply('green');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-010",
+    "description": "Follow a named re-export",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "named-export"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "index.ts": "export {paint} from '@reach-lab/ink';",
+      "main.ts": "import {paint} from './index'; paint('blue');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-011",
+    "description": "Follow an alias chain across two modules",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "import-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "index.ts": "export {paint as apply} from '@reach-lab/ink';",
+      "main.ts": "import {apply as draw} from './index';draw('red');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-012",
+    "description": "Follow a wildcard export",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "star"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "library.ts": "export * from '@reach-lab/ink';",
+      "main.ts": "import {paint} from './library'; paint('cyan');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-013",
+    "description": "Resolve a local default export assignment",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "default-assignment"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "lib.ts": "import { paint } from '@reach-lab/ink';\nexport default paint;",
+      "main.ts": "import draw from './lib'; draw('blue');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-014",
+    "description": "Access a local namespace",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "namespace"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "lib.ts": "export {paint} from '@reach-lab/ink';",
+      "main.ts": "import * as api from './lib'; api.paint('blue');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-015",
+    "description": "Forward through a namespace re-export",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "namespace-export"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "lib.ts": "export * as tools from '@reach-lab/ink';",
+      "main.ts": "import {tools} from './lib'; tools.paint('blue');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-016",
+    "description": "Use a .js extension pointing at TypeScript",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "extension"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "helpers.ts": "import { paint } from '@reach-lab/ink';\nexport {paint as apply};",
+      "main.ts": "import {apply} from './helpers.js'; apply('blue');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-017",
+    "description": "Resolve an index file in a directory",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "directory"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "tools/index.ts": "export {paint} from '@reach-lab/ink';",
+      "main.ts": "import {paint as draw} from './tools'; draw('blue');"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-018",
+    "description": "Resolve tsconfig paths",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "paths",
+      "barrel"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "tsconfig.json": "{\"compilerOptions\":{\"paths\":{\"@/*\":[\"src/*\"]}}}",
+      "src/tools.ts": "export {paint as hue} from '@reach-lab/ink';",
+      "main.ts": "import {hue} from '@/tools';hue('blue')"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-019",
+    "description": "Trace across two re-export layers",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "barrel",
+      "multi-file"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "lib.ts": "import { paint } from '@reach-lab/ink';\nexport {paint};",
+      "src/index.ts": "export {paint as go} from '../lib';",
+      "main.ts": "import {go} from './src';go('red')"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-020",
+    "description": "Trace a workspace dependency",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "monorepo",
+      "barrel"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "lib/package.json": "{\"name\":\"@app/shared\",\"source\":\"src/index.ts\"}",
+      "lib/src/index.ts": "export {paint as apply} from '@reach-lab/ink';",
+      "app/main.ts": "import {apply} from '@app/shared';apply('red')"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-021",
+    "description": "Read a manifest npm alias",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "manifest",
+      "npm-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "package.json": "{\"dependencies\":{\"new-name\":\"npm:@reach-lab/ink@1.0.0\"}}",
+      "main.ts": "import {paint} from 'new-name';paint('red')"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "MOD-022",
+    "description": "Resolve a relative ESM helper from a Vue script",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "modules",
+      "vue",
+      "script-setup",
+      "barrel"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "lib.ts": "export * from '@reach-lab/ink';",
+      "App.vue": "<script setup>import {paint} from './lib';paint('lime');</script>"
+    },
+    "limitations": [
+      "Module resolution uses only the supplied files and static module names."
+    ]
+  },
+  {
+    "id": "VUE-001",
+    "description": "Interpolate a named export",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "interpolation"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  {{ paint('blue') }}\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-002",
+    "description": "Interpolate an aliased export",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport {paint as draw} from '@reach-lab/ink';\n</script>\n<template>\n  {{ draw('gold') }}\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-003",
+    "description": "Call a namespace in an attribute",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "bind",
+      "namespace"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport * as ink from '@reach-lab/ink';\n</script>\n<template>\n  <span :title=\"ink.paint('blue')\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-004",
+    "description": "Call in an inline event handler",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "event"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <button @click=\"paint('red')\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-005",
+    "description": "Call in a multi-statement handler",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "event",
+      "statements"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';let count=0;\n</script>\n<template>\n  <button @click=\"count++; paint('red')\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-006",
+    "description": "Call in a template arrow",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "event",
+      "arrow"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <button @click=\"() => paint('red')\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-007",
+    "description": "Call inside v-if",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "v-if"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <p v-if=\"paint('red')\">Hello</p>\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-008",
+    "description": "Call inside v-show",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "v-show"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <p v-show=\"paint('red')\">Hello</p>\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-009",
+    "description": "Call in a loop source",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "v-for"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <span v-for=\"letter in paint('red')\">{{ letter }}</span>\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-010",
+    "description": "Call in a keyed item",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "v-for",
+      "bind"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <li v-for=\"color in ['red']\" :key=\"paint(color)\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-011",
+    "description": "Call after an encoded operator",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "entity"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <span :title=\"true &amp;&amp; paint('green')\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-012",
+    "description": "Call through a bracket property in a template",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "namespace",
+      "element-access"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport * as ink from '@reach-lab/ink';\n</script>\n<template>\n  {{ ink['paint']('blue') }}\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-013",
+    "description": "Call in a slot body",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "slot"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <template #default=\"{color}\">{{paint(color)}}</template>\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-014",
+    "description": "Resolve a method alias in component options",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "options-api"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {methods:{apply:paint}}\n</script>\n<template>\n  {{ apply('red') }}\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-015",
+    "description": "Use a setup return alias",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "composition-api"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {setup(){return {apply:paint}}}\n</script>\n<template>\n  <button @click=\"apply('gold')\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-016",
+    "description": "Use a local constant in a setup return",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "composition-api",
+      "alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {setup(){const local=paint;return {apply:local}}}\n</script>\n<template>\n  {{ apply('gold') }}\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-017",
+    "description": "Follow an import across a Vue barrel",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "barrel"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "bridge.ts": "export {paint as useColor} from '@reach-lab/ink';",
+      "App.vue": "<script setup lang=\"ts\">\nimport {useColor} from './bridge';\n</script>\n<template>\n  {{useColor('red')}}\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-018",
+    "description": "Resolve v-if before a loop alias",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "v-for",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <li v-if=\"paint('red')\" v-for=\"paint in [1,2]\">{{ paint }}</li>\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-019",
+    "description": "Call inside v-bind object syntax",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "bind",
+      "object"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <p v-bind=\"{title: paint('red')}\"></p>\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-020",
+    "description": "Call with a typed event parameter",
+    "expected": "CALL",
+    "difficulty": "intermediate",
+    "constructs": [
+      "template-only",
+      "vue",
+      "event",
+      "typed"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <button @click=\"(e: MouseEvent) => paint(e.type)\" />\n</template>"
+    },
+    "limitations": [
+      "The library call appears only in the template. The script-only control receives the same imports."
+    ]
+  },
+  {
+    "id": "VUE-021",
+    "description": "Use an import in script setup",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "vue",
+      "script-setup"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';const label=paint('rose');\n</script>\n<template>\n  {{ label }}\n</template>"
+    },
+    "limitations": [
+      "The target is in a script block. Template exposure alone does not count."
+    ]
+  },
+  {
+    "id": "VUE-022",
+    "description": "Use an import inside a computed property",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "vue",
+      "computed",
+      "composition-api"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';import {computed} from 'vue';const label=computed(()=>paint('rose'));\n</script>\n<template>\n  {{ label }}\n</template>"
+    },
+    "limitations": [
+      "The target is in a script block. Template exposure alone does not count."
+    ]
+  },
+  {
+    "id": "VUE-023",
+    "description": "Call a composable from setup",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "vue",
+      "composable"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "useColor"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport {useColor} from '@reach-lab/ink';const label=useColor('blue');\n</script>\n<template>\n  {{ label }}\n</template>"
+    },
+    "limitations": [
+      "The target is in a script block. Template exposure alone does not count."
+    ]
+  },
+  {
+    "id": "VUE-024",
+    "description": "Call in a classic options method",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "vue",
+      "options-api",
+      "method"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {methods:{apply(){return paint('pink')}}}\n</script>\n<template>\n  <button @click=\"apply\"/>\n</template>"
+    },
+    "limitations": [
+      "The target is in a script block. Template exposure alone does not count."
+    ]
+  },
+  {
+    "id": "VUE-025",
+    "description": "Call in an options computed getter",
+    "expected": "CALL",
+    "difficulty": "basic",
+    "constructs": [
+      "vue",
+      "options-api",
+      "computed"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {computed:{label(){return paint('pink')}}}\n</script>\n<template>\n  {{ label }}\n</template>"
+    },
+    "limitations": [
+      "The target is in a script block. Template exposure alone does not count."
+    ]
+  },
+  {
+    "id": "VUE-026",
+    "description": "Pass an event callback by reference",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "event",
+      "reference"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <button @click=\"paint\"/>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-027",
+    "description": "Reference a component imported from the library",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "component",
+      "import"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "InkCard"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport {InkCard} from '@reach-lab/ink';\n</script>\n<template>\n  <ink-card/>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-028",
+    "description": "Refer to an imported function as a prop",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "bind",
+      "reference"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <button :onClick=\"paint\"/>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-029",
+    "description": "Use an unbound name in an ordinary script template",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "options-api",
+      "hidden-binding"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {}\n</script>\n<template>\n  {{paint('cyan')}}\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-030",
+    "description": "Shadow the import in v-for",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "v-for",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';const callbacks=[()=>0];\n</script>\n<template>\n  <div v-for=\"paint in callbacks\">{{ paint() }}</div>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-031",
+    "description": "Shadow the import in a slot",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "slot",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <template #default=\"{paint}\">{{ paint() }}</template>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-032",
+    "description": "Shadow the import in an inline handler",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "event",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <button @click=\"(paint) => paint()\" />\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-033",
+    "description": "Inert template content under v-pre",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "v-pre"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <p v-pre>{{ paint('red') }}</p>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-034",
+    "description": "Template text resembles code",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "text"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <p>paint(red)</p>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-035",
+    "description": "A commented interpolation is inert",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "comment"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport { paint } from '@reach-lab/ink';\n</script>\n<template>\n  <!-- {{paint('cyan')}} --><p/>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-036",
+    "description": "An unrelated options method shadows a module binding",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "options-api",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {methods:{paint(){return 'blue'}}}\n</script>\n<template>\n  {{ paint() }}\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "VUE-037",
+    "description": "Assign a local method by name without invoking it",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "vue",
+      "options-api",
+      "reference"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport { paint } from '@reach-lab/ink';export default {methods:{apply:paint}}\n</script>\n<template>\n  <button @click=\"apply\"/>\n</template>"
+    },
+    "limitations": [
+      "The template refers to a local binding, a value or inert text. No direct library invocation is present."
+    ]
+  },
+  {
+    "id": "DYN-001",
+    "description": "Unbound property selection",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "computed-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const key:string; ink[key]('pink');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-002",
+    "description": "Runtime module name in require",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "commonjs",
+      "dynamic-module"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "declare const id:string;const ink=require(id);ink.paint('blue');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-003",
+    "description": "Runtime module name in an import expression",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "dynamic-import",
+      "dynamic-module"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.mts": "declare const id:string;const ink=await import(id);ink.paint('red');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-004",
+    "description": "Conditional between two named exports",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "conditional"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const flag:boolean;const apply=flag?ink.paint:ink.erase;apply('plum');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-005",
+    "description": "Runtime replacement of a mutable local",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "mutable",
+      "reassign"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';declare const choose:boolean;let apply=paint;if(choose)apply=s=>s;apply('red');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-006",
+    "description": "Unknown string composition",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "computed-key",
+      "concatenation"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const suffix:string;ink['pa'+suffix]('green');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-007",
+    "description": "Namespace access through an environment field",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "computed-key",
+      "object"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const runtime:{action:string};ink[runtime.action]('blue');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-008",
+    "description": "Destructure using a runtime key",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "destructuring",
+      "computed-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const key:string;const {[key]:apply}=ink;apply('red');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-009",
+    "description": "An unresolved module alias may point to a re-export",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "paths",
+      "missing-source"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "tsconfig.json": "{\"compilerOptions\":{\"paths\":{\"@utils\":[\"./missing\"]}}}",
+      "main.ts": "import {paint} from '@utils';paint('red');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-010",
+    "description": "An unknown callback may select an imported function",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "callback",
+      "higher-order"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';declare function dispatch(x:typeof paint):typeof paint;dispatch(paint)('gold');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-011",
+    "description": "Choose a function through an unobserved table index",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "array",
+      "computed-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const index:number;const draws=[ink.paint,ink.erase];draws[index]('red');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-012",
+    "description": "An injected proxy can replace a binding",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "proxy"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const handlers:ProxyHandler<typeof ink>; const proxy=new Proxy(ink,handlers);proxy.paint('red');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-013",
+    "description": "Access a template namespace through a prop",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "vue",
+      "computed-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">\nimport * as ink from '@reach-lab/ink';defineProps<{key:string}>();\n</script>\n<template>\n  {{ ink[key]('blue') }}\n</template>"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-014",
+    "description": "An unresolved Vue global method may be a library alias",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "vue",
+      "global"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nexport default {}\n</script>\n<template>\n  {{ paint('green') }}\n</template>"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-015",
+    "description": "An unavailable mixin determines the method implementation",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "vue",
+      "mixin"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">\nimport mix from './mixin';export default {mixins:[mix]}\n</script>\n<template>\n  {{paint('red')}}\n</template>"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-016",
+    "description": "A runtime argument selects one of two packages",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "conditional",
+      "package-identity"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import { paint } from '@reach-lab/ink';import {paint as second} from '@reach-lab/paper';declare const choose:boolean;const apply=choose?paint:second;apply('red');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-017",
+    "description": "Runtime selection over a dynamic import template",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "dynamic-import",
+      "template-string"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.mts": "declare const name:string;const lib=await import(`@reach-lab/${name}`);lib.paint('plum');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  },
+  {
+    "id": "DYN-018",
+    "description": "A dynamically returned library object exposes a method",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "dynamic",
+      "factory"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {makeTools} from '@reach-lab/ink';declare const choice:boolean;const tools=makeTools(choice);tools.paint('plum');"
+    },
+    "limitations": [
+      "An input or runtime binding is intentionally missing, so the selected API cannot be determined from the fixture."
+    ]
+  }
+]

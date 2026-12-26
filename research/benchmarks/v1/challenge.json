@@ -1,0 +1,677 @@
+[
+  {
+    "id": "EXT-001",
+    "description": "A frozen table contains a callable alias",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "object",
+      "freeze"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nconst actions=Object.freeze({format:wrap});actions.format('tea');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-002",
+    "description": "Two levels of object properties forward a function",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "nested-object"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint as color} from '@reach-lab/ink';\nconst box={brush:{color}};box.brush.color('pink');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-003",
+    "description": "A local tuple is destructured",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "array",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nconst [show] = [wrap] as const;show('tea');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-004",
+    "description": "An object is destructured after initialization",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "object",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint as color} from '@reach-lab/ink';\nconst box={action:color};const {action:run}=box;run('green');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-005",
+    "description": "A constant key comes from a concatenation",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "constant-folding"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import * as p from '@reach-lab/paper';const name='wr'+'ap';p[name]('cyan');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-006",
+    "description": "A non-mutating array element is called by index",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "array",
+      "index"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nconst choices=[wrap, String]; choices[0]('cyan');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-007",
+    "description": "Select the final operand of a comma expression",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "sequence-expression"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint as color} from '@reach-lab/ink';\n(0,color)('black');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-008",
+    "description": "A local object uses a computed literal property",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "object",
+      "computed-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint as color} from '@reach-lab/ink';\nconst api={['apply']:color}; api.apply('red');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-009",
+    "description": "A local barrel exports a constant alias",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "barrel",
+      "const-alias"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "bridge.ts": "import {wrap} from '@reach-lab/paper';\nexport const format=wrap;",
+      "index.ts": "import {format} from './bridge';format('blue');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-010",
+    "description": "Destructure two levels of a CommonJS loader",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "commonjs",
+      "nested-destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "palette.mix"
+    },
+    "files": {
+      "main.ts": "const {palette:{mix:apply}}=require('@reach-lab/ink');apply('tan');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-011",
+    "description": "Forward a default as a named export",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "barrel",
+      "default-import"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "default"
+    },
+    "files": {
+      "forward.ts": "export {default as brush} from '@reach-lab/ink';",
+      "entry.ts": "import {brush} from './forward';brush('gold');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-012",
+    "description": "Access a function via the value of a readonly declaration",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "object",
+      "constant-key"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nconst key='view' as const;const actions={view:wrap};actions[key]('blue');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-013",
+    "description": "Nested conditional template expression in a slot",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "vue",
+      "slot",
+      "conditional"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "App.vue": "<script setup lang=\"ts\">import {wrap} from '@reach-lab/paper';\nconst ready=true</script><template><template #item=\"{label}\">{{ ready ? wrap(label) : label }}</template></template>"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-014",
+    "description": "A Vue method is renamed by setup destructuring",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "vue",
+      "options-api",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script lang=\"ts\">import * as ink from '@reach-lab/ink';export default {setup(){const {paint:pick}=ink;return {pick}}}</script><template>{{pick('red')}}</template>"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-015",
+    "description": "A semantically local imported object contains an API",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "object",
+      "barrel"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "lib.ts": "import {wrap} from '@reach-lab/paper';\nexport const tools = {wrap};",
+      "file.ts": "import {tools} from './lib';tools.wrap('lime');"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-016",
+    "description": "Template binds an event through a namespace",
+    "expected": "CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "vue",
+      "event",
+      "namespace"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "App.vue": "<script setup>import * as paper from '@reach-lab/paper'</script><template><div @click.stop=\"paper.wrap('light')\"/></template>"
+    },
+    "limitations": [
+      "The literal bindings in this stress case have no additional writes. Semantics outside the displayed sources are excluded."
+    ]
+  },
+  {
+    "id": "EXT-017",
+    "description": "Assign a replacement function before invoking the member",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "mutation"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nconst state={wrap};state.wrap=(s:string)=>s;state.wrap('gold');"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-018",
+    "description": "Use a destructured argument with a colliding alias",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "shadowing",
+      "destructuring"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint as color} from '@reach-lab/ink';\nexport const f=({color}:{color:(x:string)=>string})=>color('pink');"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-019",
+    "description": "A loop binding shadows an imported function",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "shadowing",
+      "loop"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nfor(const wrap of [String]) wrap('purple');"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-020",
+    "description": "A filtered function reference is never called",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "reference",
+      "array"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint as color} from '@reach-lab/ink';\nconst names=[color].filter(Boolean);"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-021",
+    "description": "A getter reads an alias without invoking it",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "getter",
+      "reference"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nconst table={get render(){return wrap}}; const selected=table.render;"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-022",
+    "description": "Template event has a locally named arrow parameter",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "vue",
+      "event",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<script setup>import {paint as color} from '@reach-lab/ink';\n</script><template><p @click=\"({ color }) => color()\"/></template>"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-023",
+    "description": "One package supplies a same-spelled nested property",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "namespace",
+      "nested"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';ink.palette.paint('pink');"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-024",
+    "description": "Local declaration hides a wildcard re-export",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "barrel",
+      "shadowing"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "bridge.ts": "export * from '@reach-lab/paper';export function wrap(s:string){return s}",
+      "main.ts": "import {wrap} from './bridge';wrap('blue');"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-025",
+    "description": "A package namespace is only stringified",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "reference",
+      "namespace"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink'; JSON.stringify(ink);"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-026",
+    "description": "A property on an unrelated instance shares the method name",
+    "expected": "NO_CALL",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "class",
+      "method"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\nclass Device {wrap(){return true}} const device=new Device();device.wrap();"
+    },
+    "limitations": [
+      "No direct call to the target export occurs. The selected function or the lexical owner differs."
+    ]
+  },
+  {
+    "id": "EXT-027",
+    "description": "An external store can replace a local member",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "escape",
+      "object"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import {paint as color} from '@reach-lab/ink';\ndeclare function register(api:object):void;const api={color};register(api);api.color('green');"
+    },
+    "limitations": [
+      "The selected implementation is determined outside these sources. A precise library identity cannot be asserted."
+    ]
+  },
+  {
+    "id": "EXT-028",
+    "description": "Computed object dispatch through a Map",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "map",
+      "dynamic"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\ndeclare const key:string;const ops=new Map([['x',wrap],['y',String]]);ops.get(key)?.('lime');"
+    },
+    "limitations": [
+      "The selected implementation is determined outside these sources. A precise library identity cannot be asserted."
+    ]
+  },
+  {
+    "id": "EXT-029",
+    "description": "Access through the Reflect API",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "reflection"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "import * as ink from '@reach-lab/ink';declare const key:string;Reflect.get(ink,key)('pink');"
+    },
+    "limitations": [
+      "The selected implementation is determined outside these sources. A precise library identity cannot be asserted."
+    ]
+  },
+  {
+    "id": "EXT-030",
+    "description": "Choose between imports in two branches",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "assignment",
+      "flow"
+    ],
+    "target": {
+      "packageName": "@reach-lab/paper",
+      "symbol": "wrap"
+    },
+    "files": {
+      "main.ts": "import {wrap} from '@reach-lab/paper';\ndeclare const pick:boolean;let handler:(s:string)=>string; if(pick)handler=wrap;else handler=String;handler('plum');"
+    },
+    "limitations": [
+      "The selected implementation is determined outside these sources. A precise library identity cannot be asserted."
+    ]
+  },
+  {
+    "id": "EXT-031",
+    "description": "Invoke a plugin-injected template binding",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "vue",
+      "injection"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "App.vue": "<template>{{ $palette.paint('lime') }}</template>"
+    },
+    "limitations": [
+      "The selected implementation is determined outside these sources. A precise library identity cannot be asserted."
+    ]
+  },
+  {
+    "id": "EXT-032",
+    "description": "Use a package loaded by an opaque bundler helper",
+    "expected": "UNKNOWN",
+    "difficulty": "advanced",
+    "constructs": [
+      "challenge",
+      "injection",
+      "factory"
+    ],
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "files": {
+      "main.ts": "declare function resolvePlugin():{paint:(s:string)=>string};resolvePlugin().paint('red');"
+    },
+    "limitations": [
+      "The selected implementation is determined outside these sources. A precise library identity cannot be asserted."
+    ]
+  }
+]

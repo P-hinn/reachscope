@@ -1,0 +1,33 @@
+{
+  "name": "@reachscope/advisory-importer",
+  "version": "0.1.0",
+  "description": "Normalize structured npm advisory fields from OSV with per-field provenance.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P-hinn/reachscope.git",
+    "directory": "packages/advisory-importer"
+  },
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=26.0.0 <27"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@reachscope/shared": "workspace:*"
+  }
+}

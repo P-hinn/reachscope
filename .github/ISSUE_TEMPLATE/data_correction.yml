@@ -1,0 +1,36 @@
+name: Advisory data correction
+description: Point out an error in the normalization, provenance or license of a published advisory.
+title: '[Data] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only reference information that has already been published.
+        Please omit private reports, source patches, exploit details and speculative function names.
+        Follow [SECURITY.md](https://github.com/P-hinn/reachscope/blob/main/SECURITY.md) for a security defect in ReachScope.
+  - type: input
+    id: record
+    attributes:
+      label: Public advisory ID and npm package
+      description: Include the OSV, GHSA or CVE identifier and package name if known.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Published source
+      description: Link the original structured record or its license and include the revision when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: What differs from the original record?
+      description: Identify the affected field or JSON Pointer, observed value and source value. Describe any conflicting sources.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Reuse and attribution
+      description: Give the data license, author or publisher and attribution link if available. Use UNKNOWN for missing information.
