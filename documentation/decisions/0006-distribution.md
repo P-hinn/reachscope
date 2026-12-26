@@ -10,8 +10,12 @@ resulting installer files so a reviewer can reproduce the setup without a
 registry entry for ReachScope.
 
 An empty metadata cache caused the package manager to reject an offline
-install despite all package files being available locally. Keep this policy
-intact. The Node-only kit contains an already verified production installation.
+install despite all package files being available locally. A frozen workspace
+install alone did not populate the mirror used to resolve the temporary
+consumer manifest on clean CI runners. Restrict explicit metadata preparation
+to that resolution step. Check registry integrity values against the workspace
+lock before installing. Keep both installation tests frozen and offline.
+The Node-only kit contains an already verified production installation.
 The builder retains package notices, omits package-manager state and checks
 the extracted tree without package-manager shims. This separates the build
 machine's cache requirements from offline use.

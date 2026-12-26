@@ -170,6 +170,8 @@ for the English VitePress site on loopback.
 Run `pnpm check` and `pnpm build` before contributing. `pnpm release:verify`
 checks all nine tarballs, tests an isolated consumer and verifies a Node-only
 offline archive under `artifacts/release/0.1.0`. No files are published.
+On a new build machine, use `pnpm release:verify --prepare-metadata` once
+to let pnpm fetch any missing registry metadata for the test installation.
 
 ## License
 

@@ -21,6 +21,19 @@ target Node 26. The workspace root, explorer and docs remain private packages.
 
 ## Build and inspect
 
+A frozen workspace installation can leave pnpm's registry metadata cache
+incomplete. On a new build machine, run the following command once with
+registry access. CI uses this mode on a clean runner.
+
+```sh
+pnpm release:verify --prepare-metadata
+```
+
+Only the temporary consumer lockfile resolution can request missing registry
+metadata. All ReachScope packages resolve to locally built tarballs. The
+consumer and production installs stay offline, frozen and script-disabled.
+When the cache is ready, use either command offline.
+
 ```sh
 pnpm release:pack
 pnpm release:verify
@@ -33,16 +46,14 @@ README and license files. Only expected modules, data and notices may appear.
 Remove stale build products in a disposable checkout if the file list differs.
 
 The script prepares a separate consumer manifest and local tarball overrides.
-It seeds resolution from the workspace lockfile, resolves the temporary consumer
-lock offline and checks registry integrity values against the workspace. It then
-uses a frozen offline install with dependency scripts disabled for verification.
+It seeds resolution from the workspace lockfile, checks registry integrity
+values against the workspace and rejects unresolved workspace links.
 The check imports all nine packages, type checks the consumer in strict mode,
 runs the executable, builds a SQLite file, processes the Vue example and compares
 both benchmark reports to the archive. It never installs example dependencies.
-Building a kit requires both package files and cached registry metadata.
-An empty metadata cache can produce ERR_PNPM_NO_OFFLINE_META even with all
-packages available locally. Run the normal frozen workspace install on the
-build machine to populate the caches. Leave package-manager policies enabled.
+If pnpm reports `ERR_PNPM_NO_OFFLINE_META`, repeat the preparation step on a
+connected build machine. Leave package-manager policies enabled. Using the
+finished offline kit requires no registry metadata.
 
 `artifacts/release/<version>` contains nine tarballs, a consumer manifest with a
 lockfile and workspace overrides, the standalone explorer, code and data licenses,

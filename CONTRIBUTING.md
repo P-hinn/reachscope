@@ -36,7 +36,8 @@ and scripts, runs ESLint and checks Prettier output. `pnpm build` also produces
 the local documentation and standalone explorer. For UI work, install the
 Playwright browser once using `pnpm exec playwright install chromium` and run
 `pnpm test:explorer`. The browser test uses a local file with networking disabled.
-Use `pnpm release:verify` to check distribution artifacts.
+Use `pnpm release:verify` to check distribution artifacts. On a fresh machine
+follow the [cache preparation instructions](documentation/release/README.md#build-and-inspect).
 
 ## Make a focused change
 
@@ -65,6 +66,8 @@ Do not rewrite expected outcomes to fit predictions. Compare initial and revised
 runs separately, including failures and abstentions. Review the
 [methodology](research/METHODOLOGY.md) before preparing new measurements.
 Tests and UI improvements alone are ordinary engineering work.
+For a mismatch, open a [reproducibility report](https://github.com/P-hinn/reachscope/issues/new?template=research_reproduction.md)
+with the relevant case ID, commit and a minimal comparison.
 
 ## Submit for review
 

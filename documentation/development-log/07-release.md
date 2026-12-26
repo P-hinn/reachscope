@@ -23,7 +23,7 @@ workflow is local. No tag, upload or deployment was created.
 - A fresh source copy in a path containing a space built from a frozen offline
   install with populated pnpm caches. A second test cleared only the temporary
   metadata cache. Offline pnpm resolution failed despite available package files.
-  A normal frozen install repopulated it. Added a preinstalled local kit for
+  A normal frozen install appeared to repopulate it locally. Added a preinstalled local kit for
   completely offline users and tested the extracted CLI with Node alone.
 - VitePress warned about an inherited ES2024 emit target. ES2022 produced the
   same bytes for all 28 compiled Node modules while avoiding that warning.
@@ -40,9 +40,8 @@ packages with license files. Offline Chromium exercised nine views at five
 widths, both themes, local CLI output, keyboard interactions and automated
 accessibility checks. No external browser requests were observed.
 
-Linux and Windows runs remain unverified. A configured CI matrix and automated
-accessibility checks do not establish complete platform or accessibility coverage.
-Publication is a separate decision.
+These results cover the local macOS environment. Automated accessibility
+checks do not establish complete accessibility coverage.
 
 ## Repository handoff
 
@@ -50,5 +49,14 @@ The maintainer authorized a push of the reviewed source to the existing main
 branch. Public visibility, package publication and deployment remain separate.
 The repository guide now includes a two-line inventory extract, the sample Vue
 dashboard, support routes and citation instructions. Issue forms distinguish
-software defects, corrections to public data and proposals. Generated runtime
+software defects, corrections to public data, proposals and replication findings. Generated runtime
 archives, databases and private scans stay outside the source tree.
+
+The [first hosted run](https://github.com/P-hinn/reachscope/actions/runs/51982274299)
+passed the tests, build and research comparisons on Linux, macOS and Windows.
+All three runners then failed with `ERR_PNPM_NO_OFFLINE_META` while resolving
+the temporary consumer lock. An isolated empty cache reproduced the failure
+locally. Added an explicit preparation option for missing registry metadata.
+With that cache the preparation run and a subsequent offline run produced
+byte-identical consumer lockfiles. Both extracted kits passed their Node-only
+checks.

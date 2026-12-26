@@ -18,3 +18,5 @@
 - Added a first-scan walkthrough with actual output, a sample explorer view,
   support and conduct guidelines, a software citation and GitHub contribution
   templates.
+- Added an explicit registry metadata preparation step for clean build machines.
+  The isolated consumer and production installations remain frozen and offline.

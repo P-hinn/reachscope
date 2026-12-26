@@ -20,5 +20,5 @@ Publication requires a separate maintainer decision.
   in a new analyzer version while retaining the current baselines.
 - Evaluate publisher-specific metadata adapters on licensed samples. Keep
   unassigned and contradictory records visible.
-- Review results from the platform matrix and broaden browser and assistive
-  technology checks before a wider release.
+- Keep validating packaged installations on fresh Linux, macOS and Windows
+  runners. Broaden browser and assistive technology checks before a wider release.

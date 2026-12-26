@@ -12,7 +12,10 @@ interface Verification {
 }
 
 /** All package inputs are built here. The example tree is only read by the CLI. */
-export function prepareConsumer({ root, stage, archives, workspace, pnpm }: Verification) {
+export function prepareConsumer(
+  { root, stage, archives, workspace, pnpm }: Verification,
+  prepareMetadata: boolean,
+) {
   const local = Object.fromEntries(
     Object.entries(archives).map(([name, file]) => [name, 'file:./' + file]),
   );
@@ -43,7 +46,15 @@ export function prepareConsumer({ root, stage, archives, workspace, pnpm }: Veri
   // Start with the workspace lock so cached third-party versions are preferred.
   const sourceLock = readFileSync(join(root, 'pnpm-lock.yaml'), 'utf8');
   save('pnpm-lock.yaml', sourceLock);
-  pnpmHere('install', '--offline', '--lockfile-only', '--ignore-scripts', '--no-frozen-lockfile');
+  // A frozen workspace install can leave the registry mirror empty on a new runner.
+  // Only resolution of this temporary manifest may request missing package metadata.
+  pnpmHere(
+    'install',
+    prepareMetadata ? '--prefer-offline' : '--offline',
+    '--lockfile-only',
+    '--ignore-scripts',
+    '--no-frozen-lockfile',
+  );
   const resolved = readFileSync(join(stage, 'pnpm-lock.yaml'), 'utf8');
   const localOrPinned = /integrity: (sha512-[A-Za-z0-9+/=]+)(, tarball: file:reachscope-[^}]+)?/g;
   for (const [, integrity, localFile] of resolved.matchAll(localOrPinned)) {

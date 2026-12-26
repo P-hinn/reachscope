@@ -99,7 +99,10 @@ try {
     archives[info.name] = basename(info.filename);
     console.log('Checked', info.name, '·', files.size, 'files');
   }
-  prepareConsumer({ root, stage, archives, workspace, pnpm });
+  prepareConsumer(
+    { root, stage, archives, workspace, pnpm },
+    process.argv.includes('--prepare-metadata'),
+  );
   if (process.argv.includes('--verify')) {
     verifyConsumer({ root, stage, archives, workspace, pnpm });
   }
