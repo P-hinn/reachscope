@@ -2,12 +2,12 @@
 layout: home
 hero:
   name: ReachScope
-  text: Trace library usage in TypeScript and Vue.
-  tagline: Connect npm advisories with source locations, explicit evidence and known gaps. Work entirely on your machine.
+  text: Trace API changes to their callers.
+  tagline: Analyze TypeScript, JavaScript and component templates locally. Compare declarations and inspect the evidence behind each decision.
   actions:
     - theme: brand
-      text: Run the first scan
-      link: /guide/start
+      text: Review an upgrade
+      link: /reference/semantic
     - theme: alt
       text: Inspect the experiments
       link: /research
@@ -19,7 +19,7 @@ features:
     details: Inspect original OSV fields, licenses, conflicts and unknown function metadata. Matching records remain available for review.
     link: /reference/data
   - title: Test the method
-    details: Reproduce three approaches on 158 controlled cases and a separate set of 32 stress cases. Inspect the misses as well as the matches.
+    details: Compare five methods on synthetic inputs, inspect transfer cases and replay the historical benchmarks.
     link: /research
 ---
 

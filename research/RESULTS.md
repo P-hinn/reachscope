@@ -94,3 +94,12 @@ Ladezeit und Prozessstart liegen außerhalb der Zeitmessung. Speicherwerte
 umfassen den gesamten Prozess. Die Messung erlaubt keine Extrapolation auf
 die Dauer eines Projekt-Scans. Die [frühere Messreihe](results/v1/profiles-initial.json)
 vor der Erweiterung der Werkzeugabhängigkeiten bleibt separat erhalten.
+
+## 27.12.2026 · Zweite Methodenreihe
+
+[Protokoll und Messwerte R1–R6](experiments/04-semantik.md). Bei D auf
+bekannten Aufgaben 16/16 positive, 6/6 unbestimmbare Belastungsfälle und
+53/53 Quellpositionen. Die nachgelagerte Transferprobe ergibt 3/8 positive
+und 4/4 unbestimmbare Fälle. Keine Bestätigung eines allgemeinen Recalls von
+97 %. An 15 weiteren externen Quellpositionen kein Unterschied zwischen C, D
+und E. Die vorherigen Ergebnisse bleiben die historische Vergleichsreihe.

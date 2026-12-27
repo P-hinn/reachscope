@@ -1,0 +1,1831 @@
+{
+  "schemaVersion": 2,
+  "method": "b2b00780e6a0f28947a1c96ca2c338775d7dfe96b90fa1c6b19bc47bac2fdc7e",
+  "count": 32,
+  "sha256": "1216e59eaa0630b61fc07410870262c60b505680bbb7ea74902333527d34c609",
+  "metrics": {
+    "text": {
+      "total": 32,
+      "resolvable": 26,
+      "unresolvable": 6,
+      "tp": 3,
+      "fp": 5,
+      "tn": 5,
+      "fn": 13,
+      "unknown": 0,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 0,
+      "precision": 0.375,
+      "recall": 0.1875,
+      "f1": 0.25,
+      "unknownRate": 0,
+      "unknownRecognition": 0
+    },
+    "ast": {
+      "total": 32,
+      "resolvable": 26,
+      "unresolvable": 6,
+      "tp": 2,
+      "fp": 3,
+      "tn": 7,
+      "fn": 14,
+      "unknown": 1,
+      "positiveAbstentions": 1,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 0,
+      "precision": 0.4,
+      "recall": 0.125,
+      "f1": 0.19047619047619047,
+      "unknownRate": 0.03125,
+      "unknownRecognition": 0
+    },
+    "semantic": {
+      "total": 32,
+      "resolvable": 26,
+      "unresolvable": 6,
+      "tp": 15,
+      "fp": 0,
+      "tn": 9,
+      "fn": 1,
+      "unknown": 4,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 1,
+      "recognizedUnknown": 3,
+      "precision": 1,
+      "recall": 0.9375,
+      "f1": 0.967741935483871,
+      "unknownRate": 0.125,
+      "unknownRecognition": 0.5
+    },
+    "crossFramework": {
+      "total": 32,
+      "resolvable": 26,
+      "unresolvable": 6,
+      "tp": 16,
+      "fp": 0,
+      "tn": 9,
+      "fn": 0,
+      "unknown": 7,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 1,
+      "recognizedUnknown": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "unknownRate": 0.21875,
+      "unknownRecognition": 1
+    },
+    "incremental": {
+      "total": 32,
+      "resolvable": 26,
+      "unresolvable": 6,
+      "tp": 16,
+      "fp": 0,
+      "tn": 9,
+      "fn": 0,
+      "unknown": 7,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 1,
+      "recognizedUnknown": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "unknownRate": 0.21875,
+      "unknownRecognition": 1
+    }
+  },
+  "calibration": {
+    "CONFIRMED_STATIC": {
+      "count": 16,
+      "correct": 16,
+      "labels": {
+        "CALL": 16
+      }
+    },
+    "NOT_OBSERVED": {
+      "count": 9,
+      "correct": 9,
+      "labels": {
+        "NO_CALL": 9
+      }
+    },
+    "UNKNOWN": {
+      "count": 7,
+      "correct": 6,
+      "labels": {
+        "NO_CALL": 1,
+        "UNKNOWN": 6
+      }
+    }
+  },
+  "equal": 32,
+  "partial": 21,
+  "groups": {
+    "typescript": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "javascript": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "react": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "vue": {
+      "text": {
+        "total": 5,
+        "resolvable": 4,
+        "unresolvable": 1,
+        "tp": 2,
+        "fp": 0,
+        "tn": 1,
+        "fn": 1,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 1,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 5,
+        "resolvable": 4,
+        "unresolvable": 1,
+        "tp": 2,
+        "fp": 1,
+        "tn": 0,
+        "fn": 1,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "semantic": {
+        "total": 5,
+        "resolvable": 4,
+        "unresolvable": 1,
+        "tp": 3,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0,
+        "unknown": 1,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.2,
+        "unknownRecognition": 1
+      },
+      "crossFramework": {
+        "total": 5,
+        "resolvable": 4,
+        "unresolvable": 1,
+        "tp": 3,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0,
+        "unknown": 1,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.2,
+        "unknownRecognition": 1
+      },
+      "incremental": {
+        "total": 5,
+        "resolvable": 4,
+        "unresolvable": 1,
+        "tp": 3,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0,
+        "unknown": 1,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.2,
+        "unknownRecognition": 1
+      }
+    },
+    "nuxt": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "svelte": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "EXT-001",
+      "constructs": [
+        "challenge",
+        "object",
+        "freeze"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:52 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-002",
+      "constructs": [
+        "challenge",
+        "nested-object"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:37 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-003",
+      "constructs": [
+        "challenge",
+        "array",
+        "destructuring"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:32 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-004",
+      "constructs": [
+        "challenge",
+        "object",
+        "destructuring"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:49 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-005",
+      "constructs": [
+        "challenge",
+        "constant-folding"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "UNKNOWN",
+          "reason": "Computed member of an imported binding."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:62 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-006",
+      "constructs": [
+        "challenge",
+        "array",
+        "index"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:39 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-007",
+      "constructs": [
+        "challenge",
+        "sequence-expression"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:2 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-008",
+      "constructs": [
+        "challenge",
+        "object",
+        "computed-key"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:34 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-009",
+      "constructs": [
+        "challenge",
+        "barrel",
+        "const-alias"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:1:33 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-010",
+      "constructs": [
+        "challenge",
+        "commonjs",
+        "nested-destructuring"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:1:55 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-011",
+      "constructs": [
+        "challenge",
+        "barrel",
+        "default-import"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "entry.ts:1:33 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-012",
+      "constructs": [
+        "challenge",
+        "object",
+        "constant-key"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "main.ts:2:61 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-013",
+      "constructs": [
+        "challenge",
+        "vue",
+        "slot",
+        "conditional"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to wrap in App.vue"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:2:73 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-014",
+      "constructs": [
+        "challenge",
+        "vue",
+        "options-api",
+        "destructuring"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:1:140 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-015",
+      "constructs": [
+        "challenge",
+        "object",
+        "barrel"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to wrap in file.ts"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "VALUE_ORIGIN"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "VALUE_ORIGIN"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-016",
+      "constructs": [
+        "challenge",
+        "vue",
+        "event",
+        "namespace"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to wrap in App.vue"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue"
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "App.vue:1:99 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-017",
+      "constructs": [
+        "challenge",
+        "mutation"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to wrap in main.ts"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A collection may have been modified or passed to another scope."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-018",
+      "constructs": [
+        "challenge",
+        "shadowing",
+        "destructuring"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-019",
+      "constructs": [
+        "challenge",
+        "shadowing",
+        "loop"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to wrap in main.ts"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in main.ts"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-020",
+      "constructs": [
+        "challenge",
+        "reference",
+        "array"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-021",
+      "constructs": [
+        "challenge",
+        "getter",
+        "reference"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-022",
+      "constructs": [
+        "challenge",
+        "vue",
+        "event",
+        "shadowing"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in App.vue"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-023",
+      "constructs": [
+        "challenge",
+        "namespace",
+        "nested"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-024",
+      "constructs": [
+        "challenge",
+        "barrel",
+        "shadowing"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to wrap in bridge.ts"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-025",
+      "constructs": [
+        "challenge",
+        "reference",
+        "namespace"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-026",
+      "constructs": [
+        "challenge",
+        "class",
+        "method"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to wrap in main.ts"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "EXT-027",
+      "constructs": [
+        "challenge",
+        "escape",
+        "object"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A collection may have been modified or passed to another scope."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "WRITE_OR_ESCAPE"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "WRITE_OR_ESCAPE"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-028",
+      "constructs": [
+        "challenge",
+        "map",
+        "dynamic"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "INDIRECT_RESULT"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "INDIRECT_RESULT"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-029",
+      "constructs": [
+        "challenge",
+        "reflection"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A returned value may wrap or replace an imported argument."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-030",
+      "constructs": [
+        "challenge",
+        "assignment",
+        "flow"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "MUTABLE_CALLEE"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "MUTABLE_CALLEE"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-031",
+      "constructs": [
+        "challenge",
+        "vue",
+        "injection"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in App.vue"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "No verified binding in the component scope."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "EXT-032",
+      "constructs": [
+        "challenge",
+        "injection",
+        "factory"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in main.ts"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "INDIRECT_RESULT"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "INDIRECT_RESULT"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    }
+  ]
+}

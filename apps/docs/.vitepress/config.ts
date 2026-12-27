@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress';
 
 export default defineConfig({
   title: 'ReachScope',
-  description: 'Local npm advisory context and static library usage for TypeScript and Vue.',
+  description: 'Local semantic analysis and API change impact for TypeScript and JavaScript.',
   lang: 'en-US',
   outDir: './dist',
   cleanUrls: false,
@@ -28,6 +28,7 @@ export default defineConfig({
       {
         text: 'Reference',
         items: [
+          { text: 'Usage and change impact', link: '/reference/semantic' },
           { text: 'CLI and settings', link: '/reference/cli' },
           { text: 'Advisory data', link: '/reference/data' },
           { text: 'Analysis limits', link: '/reference/analysis' },

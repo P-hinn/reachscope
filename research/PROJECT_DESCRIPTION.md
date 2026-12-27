@@ -10,3 +10,9 @@ Die erste Untersuchungseinheit ist ein synthetisches Programm mit einer festgele
 Paket- und Symbolabfrage. Bibliotheken und Beispiele sind bewusst harmlos. Die
 Ergebnisse lassen zunächst nur Aussagen über diesen Korpus zu. Produktentwicklung,
 Oberfläche, Veröffentlichung und Verwaltung werden getrennt dokumentiert.
+
+## Erweiterung 27.12.2026
+
+Die zweite Reihe untersucht die Identität externer Symbole, lokale API-Änderungen
+und die Wiederverwendung semantischer Teilergebnisse. Die Advisory-Verknüpfung
+bleibt ein optionaler Anwendungsfall. [Arbeitsprogramm R1–R6](WORK_PACKAGES.md).

@@ -46,3 +46,15 @@ describe('public contracts', () => {
     ).toBe(false);
   });
 });
+
+it('keeps the separate semantic v2 contract reproducible', async () => {
+  const { semanticSchema } = await import('../src/v2/index.js');
+  const stored = JSON.parse(
+    readFileSync(new URL('../../../data/schemas/semantic.v2.json', import.meta.url), 'utf8'),
+  );
+  expect(stored).toEqual(z.toJSONSchema(semanticSchema, { target: 'draft-2020-12' }));
+  expect(
+    semanticSchema.safeParse({ schemaVersion: 2, sites: [{ code: 'unverified' }], diagnostics: [] })
+      .success,
+  ).toBe(false);
+});

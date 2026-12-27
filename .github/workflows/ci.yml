@@ -30,6 +30,7 @@ jobs:
       - run: pnpm check
       - run: pnpm build
       - run: pnpm research:verify
+      - run: pnpm research:v2:verify
       - run: pnpm release:verify --prepare-metadata
       - name: Check generated data
         run: |

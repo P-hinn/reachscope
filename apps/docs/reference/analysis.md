@@ -45,3 +45,7 @@ Type-only exports remain type evidence across barrels. Promise methods on an
 unawaited dynamic import cannot be classified as library methods. Computed keys
 with non-literal operands, nested destructuring and object spreads can hide
 additional uses even when the same export is recognized elsewhere.
+
+For the opt-in v2 pass see [semantic analysis](./semantic). It adds bounded
+value tracing and reports additional candidates. The original inventory
+continues to use the rules described above.

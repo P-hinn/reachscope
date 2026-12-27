@@ -140,3 +140,17 @@ export function renderBenchmark(data: {
   <details><summary>Case-level decisions</summary><pre>${e(JSON.stringify(data.cases, null, 2))}</pre></details>`,
   );
 }
+
+export function semanticHtml(title: string, columns: string[], rows: string[][], notes: string[]) {
+  return shell(
+    title,
+    notes.map((n) => '<p>' + e(n) + '</p>').join('') +
+      table(
+        columns,
+        rows.map((row) => row.map(e)),
+      ) +
+      '<aside>' +
+      e(staticCaveat) +
+      '</aside>',
+  ).replace('Local report · v1', 'Local report · v2');
+}

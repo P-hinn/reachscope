@@ -21,3 +21,10 @@
 - Added an explicit registry metadata preparation step for clean build machines.
   The isolated consumer and production installations remain frozen and offline
   and reuse the workspace store across drives.
+- Added opt-in semantic usage, declaration comparison, migration and module
+  impact reports in JSON, terminal and standalone HTML. The original CLI
+  and advisory contracts remain available.
+- Added JSX references, limited Nuxt and Svelte projections, categorical
+  evidence, an in-memory incremental session and versioned A–E experiments.
+- Added 1,152 generated inputs, a 16-case transfer set and selected external
+  source controls. Kept the inspected and revised measurements separate.

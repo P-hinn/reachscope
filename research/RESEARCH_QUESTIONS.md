@@ -14,3 +14,10 @@
    Entscheidung gleichzeitig sichtbar?
 7. In welchen Fällen verdeckt die Übereinstimmung der verwendeten Exporte
    einzelne übersehene oder falsch lokalisierte Aufrufe?
+
+## Erweiterung der Prüffragen
+
+Wie zuverlässig bleibt die Symbolidentität über Framework-Projektionen hinweg?
+Welche Unsicherheitskategorien korrespondieren mit den Sollwerten? Lassen sich
+Änderungen lokaler Deklarationen bis zum Verbraucher verfolgen und kann die
+Neuberechnung beschränkt werden? [Operationalisierung](experiments/04-semantik.md).

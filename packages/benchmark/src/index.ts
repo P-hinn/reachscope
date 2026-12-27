@@ -137,3 +137,5 @@ export function measure(method: Method, cases = loadCases()) {
     predictions,
   };
 }
+export { validation, synthetic, evaluate, predict } from './validation.js';
+export { transfer } from './transfer.js';

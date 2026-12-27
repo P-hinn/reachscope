@@ -22,3 +22,14 @@ Publication requires a separate maintainer decision.
   unassigned and contradictory records visible.
 - Keep validating packaged installations on fresh Linux, macOS and Windows
   runners. Broaden browser and assistive technology checks before a wider release.
+
+## Semantic analysis track
+
+- [x] Add opt-in usage, declaration diff, migration and module impact commands.
+- [x] Compare five procedures, archive initial misses and measure local reuse.
+- [ ] Evaluate callback overloads, promise chains and implicit framework scopes
+      on new samples with independent reviewers.
+- [ ] Compare component-level invalidation with TypeScript builder programs
+      on larger edits, including tsconfig changes.
+- [ ] Establish a shared oracle before any quantitative comparison with Jelly
+      or Vue Language Tools.

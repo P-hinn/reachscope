@@ -36,3 +36,17 @@ platform checks honestly. A configured CI job is not evidence that it passed.
 - Use English for source and public materials, German for internal research records.
   Separate scientific work from engineering, UI and administration. Keep hypothesis
   thresholds distinct from observed results and report negative findings.
+
+## Semantic analysis v2 · 2026-12-27
+
+1. Preserve the v1 source tree and six archived comparisons. Add opt-in subpath
+   exports for a second analysis using the same read-only compiler host.
+2. R1/R3: write regression controls first. Trace literal paths, escapes and callback
+   arguments. Attach categorical reasons to original offsets, keeping uncertainty visible.
+3. R4: compare local declaration surfaces and map public changes and internal imports
+   to consumers. Test removal, overloads, aliases and type-only changes.
+4. R2/R5: project component bindings into the same representation. Reuse unchanged
+   isolated inputs and compare incremental reports to clean runs after edits.
+5. R6: freeze distinct synthetic partitions, rerun the original challenge and position
+   oracle, and check independently authored open-source files. Record failures.
+6. Verify all CLI formats, packages, docs, explorer and historical digests locally.

@@ -11,3 +11,8 @@ for (const [name, contract] of Object.entries({
     JSON.stringify(schema, null, 2) + '\n',
   );
 }
+import { semanticSchema } from '../packages/shared/dist/v2/index.js';
+writeFileSync(
+  new URL('../data/schemas/semantic.v2.json', import.meta.url),
+  JSON.stringify(z.toJSONSchema(semanticSchema, { target: 'draft-2020-12' }), null, 2) + '\n',
+);

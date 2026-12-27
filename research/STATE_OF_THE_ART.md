@@ -60,3 +60,10 @@ Entwarnungen und entfernt keine Meldungen aus einem Paketvergleich.
 Die hier untersuchte Kombination aus belegter Feldherkunft, SFC-Positionen und
 Vergleich kontrollierter Verfahren ist eine konkrete Fragestellung. Aus dieser
 Quellenauswahl folgt kein Nachweis weltweiter Neuartigkeit.
+
+## Methodischer Vergleich R1–R6
+
+[Protokoll 04](experiments/04-semantik.md) trennt den experimentellen Vergleich
+mit der TypeScript Compiler API von der fachlichen Einordnung von Jelly und Vue
+Language Tools. Eine gemeinsame, unabhängig annotierte Referenz für Aufrufgraph,
+Sprachdienst und lokale Exportverwendung bleibt offen.

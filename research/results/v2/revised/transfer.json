@@ -1,0 +1,1239 @@
+{
+  "schemaVersion": 2,
+  "method": "29a0cb5508c2518d0834afdb8d211416c005ccf1eeb7b257dfcf1dfed5d528d5",
+  "count": 16,
+  "sha256": "a09f819ad5dd68ece840de5cbe899287b9b5e4d36a88334d0fff241b0dded7c2",
+  "metrics": {
+    "text": {
+      "total": 16,
+      "resolvable": 12,
+      "unresolvable": 4,
+      "tp": 3,
+      "fp": 1,
+      "tn": 3,
+      "fn": 5,
+      "unknown": 0,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 0,
+      "precision": 0.75,
+      "recall": 0.375,
+      "f1": 0.5,
+      "unknownRate": 0,
+      "unknownRecognition": 0
+    },
+    "ast": {
+      "total": 16,
+      "resolvable": 12,
+      "unresolvable": 4,
+      "tp": 0,
+      "fp": 1,
+      "tn": 3,
+      "fn": 8,
+      "unknown": 1,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 1,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "unknownRate": 0.0625,
+      "unknownRecognition": 0.25
+    },
+    "semantic": {
+      "total": 16,
+      "resolvable": 12,
+      "unresolvable": 4,
+      "tp": 2,
+      "fp": 0,
+      "tn": 4,
+      "fn": 6,
+      "unknown": 4,
+      "positiveAbstentions": 1,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 3,
+      "precision": 1,
+      "recall": 0.25,
+      "f1": 0.4,
+      "unknownRate": 0.25,
+      "unknownRecognition": 0.75
+    },
+    "crossFramework": {
+      "total": 16,
+      "resolvable": 12,
+      "unresolvable": 4,
+      "tp": 3,
+      "fp": 0,
+      "tn": 4,
+      "fn": 5,
+      "unknown": 8,
+      "positiveAbstentions": 4,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 4,
+      "precision": 1,
+      "recall": 0.375,
+      "f1": 0.5454545454545454,
+      "unknownRate": 0.5,
+      "unknownRecognition": 1
+    },
+    "incremental": {
+      "total": 16,
+      "resolvable": 12,
+      "unresolvable": 4,
+      "tp": 3,
+      "fp": 0,
+      "tn": 4,
+      "fn": 5,
+      "unknown": 8,
+      "positiveAbstentions": 4,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 4,
+      "precision": 1,
+      "recall": 0.375,
+      "f1": 0.5454545454545454,
+      "unknownRate": 0.5,
+      "unknownRecognition": 1
+    }
+  },
+  "calibration": {
+    "CONFIRMED_STATIC": {
+      "count": 3,
+      "correct": 3,
+      "labels": {
+        "CALL": 3
+      }
+    },
+    "NOT_OBSERVED": {
+      "count": 5,
+      "correct": 4,
+      "labels": {
+        "CALL": 1,
+        "NO_CALL": 4
+      }
+    },
+    "POSSIBLE": {
+      "count": 1,
+      "correct": 1,
+      "labels": {
+        "UNKNOWN": 1
+      }
+    },
+    "PROBABLE": {
+      "count": 2,
+      "correct": 0,
+      "labels": {
+        "CALL": 2
+      }
+    },
+    "UNKNOWN": {
+      "count": 5,
+      "correct": 3,
+      "labels": {
+        "CALL": 2,
+        "UNKNOWN": 3
+      }
+    }
+  },
+  "equal": 16,
+  "partial": 10,
+  "groups": {
+    "typescript": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "javascript": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "react": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "vue": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "nuxt": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    },
+    "svelte": {
+      "text": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "ast": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "semantic": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "crossFramework": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      },
+      "incremental": {
+        "total": 0,
+        "resolvable": 0,
+        "unresolvable": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "unknownRate": null,
+        "unknownRecognition": null
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "transfer-injected-single",
+      "constructs": [
+        "injected-single"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "PROBABLE",
+          "reason": "OBSERVED_ARGUMENT"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "PROBABLE",
+          "reason": "OBSERVED_ARGUMENT"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-injected-dual",
+      "constructs": [
+        "injected-dual"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "POSSIBLE",
+          "reason": "MULTIPLE_ARGUMENTS"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "POSSIBLE",
+          "reason": "MULTIPLE_ARGUMENTS"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-injected-record",
+      "constructs": [
+        "injected-record"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "PROBABLE",
+          "reason": "OBSERVED_ARGUMENT"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "PROBABLE",
+          "reason": "OBSERVED_ARGUMENT"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-overloaded-callback",
+      "constructs": [
+        "overloaded-callback"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-then-import",
+      "constructs": [
+        "then-import"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in app.ts"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Dynamic import returns a Promise. The namespace has not been awaited."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "transfer-async-import",
+      "constructs": [
+        "async-import"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "app.ts:1:74 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "transfer-key-list",
+      "constructs": [
+        "key-list"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "UNKNOWN",
+          "reason": "Computed member of an imported binding."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "Computed property cannot be resolved to a single export."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_BINDING"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-namespace-in-array",
+      "constructs": [
+        "namespace-in-array"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in app.tsx"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "app.tsx:1:90 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-shadow-in-handler",
+      "constructs": [
+        "shadow-in-handler"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in app.tsx"
+        },
+        "ast": {
+          "actual": "CALL",
+          "reason": "Import spelling and callee shape agree in app.tsx"
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-component-value",
+      "constructs": [
+        "component-value"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-bare-handler",
+      "constructs": [
+        "bare-handler"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "transfer-template-destructure",
+      "constructs": [
+        "template-destructure"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "VALUE_ORIGIN"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "VALUE_ORIGIN"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "transfer-svelte-block",
+      "constructs": [
+        "svelte-block"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in app.svelte"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "SVELTE_SCOPE"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "SVELTE_SCOPE"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "transfer-virtual-module",
+      "constructs": [
+        "virtual-module"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "CALL",
+          "reason": "Text resembles a call to paint in pages/Paint.vue"
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "UNRESOLVED_MODULE · No local source for #imports"
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_MODULE"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_MODULE"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "transfer-type-erasure",
+      "constructs": [
+        "type-erasure"
+      ],
+      "expected": "NO_CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        },
+        "incremental": {
+          "actual": "NO_CALL",
+          "quality": "NOT_OBSERVED",
+          "reason": "NO_MATCHING_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "transfer-reflect-bind",
+      "constructs": [
+        "reflect-bind"
+      ],
+      "expected": "UNKNOWN",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "UNKNOWN",
+          "reason": "A returned value may wrap or replace an imported argument."
+        },
+        "crossFramework": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_RECEIVER"
+        },
+        "incremental": {
+          "actual": "UNKNOWN",
+          "quality": "UNKNOWN",
+          "reason": "UNRESOLVED_RECEIVER"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    }
+  ]
+}

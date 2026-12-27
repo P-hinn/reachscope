@@ -4,6 +4,11 @@ After building from source, prefix each command below with `pnpm`. For a local
 installation of the packaged CLI, use `reachscope` directly.
 
 ```text
+reachscope usage <package> [directory]
+reachscope impact <module> [directory] [--symbol <name>]
+reachscope breaking-changes [directory] --before <file> --after <file> [--package <name>]
+reachscope migration [directory] --before <file> --after <file> --package <name>
+reachscope benchmark --validation | --framework | --incremental
 reachscope init
 reachscope doctor
 reachscope inventory [directory]
@@ -16,6 +21,8 @@ reachscope db history [id]
 reachscope db export
 reachscope benchmark [--challenge] [--baseline]
 ```
+
+See [usage and change impact](./semantic) for declaration requirements and examples.
 
 ## Common options
 
@@ -50,8 +57,7 @@ takes precedence. Backslashes in JSON paths require escaping.
 ## Exit codes
 
 0 indicates command completion, including reports with advisories. 1 indicates an
-invalid command, data error or I/O failure. 2 is reserved for explicitly requested
-diagnostic failure. The number of matching advisories never determines the exit code.
+invalid command, data error or I/O failure. 2 indicates explicitly requested diagnostic failure or a divergent incremental comparison. The number of matching advisories never determines the exit code.
 
 ## Troubleshooting
 

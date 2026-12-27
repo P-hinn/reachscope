@@ -83,6 +83,10 @@ export function verifyConsumer({ root, stage, archives, workspace, pnpm }: Verif
     'consumer.ts',
     [
       ...Object.keys(archives).map((name) => "import '" + name + "';"),
+      "import {Session,compareApi} from '@reachscope/core/semantic';",
+      "import {semanticSchema} from '@reachscope/shared/semantic';",
+      "semanticSchema.parse(new Session().update({'example.ts':'export {}'}).report);",
+      "if(compareApi('export const f:string;', 'export {};').length!==1)throw new Error('Missing API comparison');",
       "import {analyzeFiles,assess} from '@reachscope/core';",
       "import {renderHtml} from '@reachscope/reporter';",
       "import {inventorySchema} from '@reachscope/shared';",

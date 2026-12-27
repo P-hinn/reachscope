@@ -1,0 +1,362 @@
+--- a/packages/benchmark/src/validation.ts
++++ b/packages/benchmark/src/validation.ts
+@@ -1,4 +1,3 @@
+-import { transfer } from './transfer.js';
+ import { canonicalJson } from '@reachscope/shared';
+ import { Session, analyzeUsage, type Analysis } from '@reachscope/core/semantic';
+ import { procedures } from './methods.js';
+@@ -116,15 +115,14 @@
+ const keys = ['text', 'ast', 'semantic', 'crossFramework', 'incremental'] as const;
+ export function evaluate(cases: TestCase[]) {
+   const rows = cases.map(({ id, files, target, expected, constructs }) => {
++    const q = { files, target };
+     const session = new Session();
+     const support = { 'unchanged.ts': 'export const stable=1;' };
+     const complete = { ...files, ...support };
+-    const first = Object.keys(files).find((f) => !f.endsWith('.json'));
+-    if (!first) throw new Error('Expected at least one source file');
++    const first = Object.keys(files).find((f) => !f.endsWith('.json'))!;
+     session.update({ ...complete, [first]: 'export const beforeEdit=1;' });
+     const update = session.update(complete);
+     const full = analyzeUsage(complete);
+-    const q = { files: complete, target };
+     const outcomes = {
+       text: procedures.text(q),
+       ast: procedures.ast(q),
+@@ -182,7 +180,7 @@
+ export function validation(mode: 'validation' | 'framework' | 'incremental') {
+   const cases =
+     mode === 'validation'
+-      ? [...synthetic('validation'), ...transfer()]
++      ? synthetic('validation')
+       : mode === 'framework'
+         ? [...synthetic('development'), ...synthetic('regression')]
+         : [...synthetic('regression'), ...loadCases('challenge')];
+--- a/packages/core/src/v2/index.ts
++++ b/packages/core/src/v2/index.ts
+@@ -42,8 +42,7 @@
+       message: 'Unsupported block, directive or script scope. Template omitted.',
+     });
+   } else
+-    for (const match of markup.matchAll(/\{([^{}]+)\}/g))
+-      append(match.index + 1, match[1] ?? '', false);
++    for (const match of markup.matchAll(/\{([^{}]+)\}/g)) append(match.index + 1, match[1]!, false);
+   return {
+     text,
+     diagnostics,
+@@ -163,61 +162,15 @@
+       recomputed: string[] = [];
+     const next = new Map<string, Analysis>();
+     const report: Analysis = { schemaVersion: 2, sites: [], diagnostics: [] };
+-    // Replicate a single root manifest for resolution. A workspace self-reference
+-    // or an invalid manifest requires the full host.
+-    const manifest = files['package.json'];
+-    let split = manifest !== undefined && Object.keys(files).length > 1;
+-    if (split) {
+-      try {
+-        const data: unknown = JSON.parse(manifest ?? '');
+-        if (!data || typeof data !== 'object' || Array.isArray(data)) split = false;
+-        else if ('name' in data && typeof data.name === 'string') {
+-          const name = data.name;
+-          if (
+-            Object.entries(files).some(
+-              ([file, text]) => file !== 'package.json' && text.includes(name),
+-            )
+-          )
+-            split = false;
+-        }
+-      } catch {
+-        split = false;
+-      }
+-    }
+-    const units = components(
+-      split
+-        ? Object.fromEntries(Object.entries(files).filter(([f]) => f !== 'package.json'))
+-        : files,
+-    );
+-    const sharedSites = new Map<string, { site: Analysis['sites'][number]; count: number }>();
+-    for (const names of units) {
+-      const group = Object.fromEntries(names.map((name) => [name, files[name] ?? '']));
+-      if (split && manifest !== undefined) group['package.json'] = manifest;
++    for (const names of components(files)) {
++      const group = Object.fromEntries(names.map((name) => [name, files[name]!]));
+       const id = canonicalJson(group);
+       const cached = this.cache.get(id);
+       const part = cached ?? analyzeUsage(group);
+       next.set(id, part);
+       (cached ? reused : recomputed).push(...names);
+-      for (const site of part.sites) {
+-        if (!split || site.file !== 'package.json') {
+-          report.sites.push(site);
+-          continue;
+-        }
+-        const key = canonicalJson(site);
+-        const row = sharedSites.get(key) ?? { site, count: 0 };
+-        row.count++;
+-        sharedSites.set(key, row);
+-      }
++      report.sites.push(...part.sites);
+       report.diagnostics.push(...part.diagnostics);
+-    }
+-    for (const { site, count } of sharedSites.values())
+-      if (site.state !== 'NOT_OBSERVED' || count === units.length) report.sites.push(site);
+-    if (split) {
+-      if (recomputed.length) recomputed.push('package.json');
+-      else reused.push('package.json');
+-      report.diagnostics = [
+-        ...new Map(report.diagnostics.map((d) => [canonicalJson(d), d])).values(),
+-      ];
+     }
+     report.sites.sort((a, b) => compareText(a.file, b.file));
+     report.diagnostics.sort((a, b) => compareText(a.file, b.file));
+--- a/packages/typescript-analyzer/src/v2/components.ts
++++ b/packages/typescript-analyzer/src/v2/components.ts
+@@ -6,7 +6,7 @@
+   const names = Object.keys(files).sort();
+   const groups = new Map(names.map((name) => [name, new Set<string>()]));
+   for (const file of names) {
+-    const code = files[file] ?? '';
++    const code = files[file]!;
+     if (
+       /\.json$|\.d\.[cm]?ts$|\.vue$|\.svelte$/i.test(file) ||
+       /\b(?:declare|require|import\s*\()/.test(code) ||
+--- a/packages/typescript-analyzer/src/v2/evolution.ts
++++ b/packages/typescript-analyzer/src/v2/evolution.ts
+@@ -1,7 +1,6 @@
+ import ts from 'typescript';
+ import { canonicalJson, compareText } from '@reachscope/shared';
+ import type { Analysis, Site } from '@reachscope/shared/semantic';
+-import { createResolver } from '../resolve.js';
+ import { createProject, location, type AnalyzeOptions, type FileSet } from '../project.js';
+
+ const print = ts.createPrinter({ removeComments: true, newLine: ts.NewLineKind.LineFeed });
+@@ -121,7 +120,6 @@
+   options: AnalyzeOptions = {},
+ ) {
+   const p = createProject(files, options);
+-  const resolver = createResolver(p);
+   const edges = new Map<
+     string,
+     { file: string; line: number; column: number; names: string[] }[]
+@@ -136,7 +134,9 @@
+       const spec =
+         ts.isImportDeclaration(n) || ts.isExportDeclaration(n)
+           ? n.moduleSpecifier
+-          : ts.isCallExpression(n) && resolver.load(n)
++          : ts.isCallExpression(n) &&
++              (n.expression.kind === ts.SyntaxKind.ImportKeyword ||
++                (ts.isIdentifier(n.expression) && n.expression.text === 'require'))
+             ? n.arguments[0]
+             : undefined;
+       if (spec && ts.isStringLiteralLike(spec)) {
+@@ -174,7 +174,7 @@
+     seen = new Set([module]);
+   const results = [];
+   for (const path of paths) {
+-    for (const e of edges.get(path.at(-1) ?? module) ?? []) {
++    for (const e of edges.get(path.at(-1)!) ?? []) {
+       if (seen.has(e.file)) continue;
+       const first = path.length === 1;
+       if (first && symbol && e.names.length && !e.names.includes('*') && !e.names.includes(symbol))
+--- a/packages/typescript-analyzer/src/v2/index.ts
++++ b/packages/typescript-analyzer/src/v2/index.ts
+@@ -45,7 +45,6 @@
+       quality: state === 'UNKNOWN' || state === 'NOT_OBSERVED' ? state : 'CONFIRMED_STATIC',
+     }),
+   );
+-  const byPosition = Map.groupBy(sites, at);
+   const replaced = new Set<string>();
+   const extra: Site[] = [];
+   const assigned = new Set<ts.Symbol>();
+@@ -66,8 +65,7 @@
+         cursor === n &&
+         ts.isBinaryExpression(p) &&
+         p.left === n &&
+-        p.operatorToken.kind >= ts.SyntaxKind.FirstAssignment &&
+-        p.operatorToken.kind <= ts.SyntaxKind.LastAssignment
++        p.operatorToken.kind === ts.SyntaxKind.EqualsToken
+       )
+         assigned.add(s);
+       if (
+@@ -122,9 +120,8 @@
+     }
+     return resolver.literal(x);
+   }
+-  let fuel = 0;
+   function trace(expr: ts.Expression, path: string[] = [], depth = 0): Trace | undefined {
+-    if (--fuel < 0 || depth > 24) return;
++    if (depth > 24) return;
+     const x = unwrap(expr, false);
+     const next = (e: ts.Expression, parts = path) => trace(e, parts, depth + 1);
+     if (access(x)) {
+@@ -134,12 +131,11 @@
+     }
+     if (ts.isIdentifier(x)) {
+       const local = sym(x);
+-      if (local?.declarations?.some(ts.isTypeOnlyImportOrExportDeclaration)) return;
+       const s =
+         local && local.flags & ts.SymbolFlags.Alias && path.length && !resolver.resolve(x)?.typeOnly
+           ? checker.getAliasedSymbol(local)
+           : local;
+-      const d = s?.valueDeclaration ?? s?.declarations?.[0];
++      const d = s?.valueDeclaration;
+       if (d && ts.isBindingElement(d)) {
+         const parts = [...path];
+         let cursor: ts.Node = d;
+@@ -165,18 +161,10 @@
+         d &&
+         ts.isVariableDeclaration(d) &&
+         d.initializer &&
+-        (d.parent.flags & ts.NodeFlags.Const ||
+-          (s &&
+-            !assigned.has(s) &&
+-            !unsafe.has(s) &&
+-            ts.isCallExpression(d.initializer) &&
+-            resolver.load(d.initializer) === 'require' &&
+-            s.declarations?.length === 1))
++        d.parent.flags & ts.NodeFlags.Const
+       ) {
+         const value = next(d.initializer);
+-        const projection = project.docs.get(d.getSourceFile().fileName)?.projection;
+-        const syntheticCapture = projection && !projection.map(d.getStart());
+-        if (value && path.length && s && unsafe.has(s) && !syntheticCapture)
++        if (value && path.length && s && unsafe.has(s))
+           return { ...value, quality: 'UNKNOWN', code: 'WRITE_OR_ESCAPE' };
+         return value;
+       }
+@@ -205,15 +193,7 @@
+         if (ts.isSpreadAssignment(p)) {
+           const value = next(p.expression);
+           if (value) return value;
+-          // A missing origin can also mean that a later spread overwrote the key.
+-          if (
+-            !ts.isObjectLiteralExpression(p.expression) ||
+-            p.expression.properties.some(
+-              (prop) =>
+-                !prop.name || ts.isComputedPropertyName(prop.name) || prop.name.text === head,
+-            )
+-          )
+-            return;
++          if (!ts.isObjectLiteralExpression(p.expression)) return;
+           continue;
+         }
+         const name = ts.isComputedPropertyName(p.name) ? key(p.name.expression) : p.name.text;
+@@ -273,22 +253,15 @@
+         if (!document.projection || mapping) {
+           const loc = location(document.file, document.lines, mapping?.offset ?? start);
+           const id = at(loc);
+-          const old = byPosition
+-            .get(id)
+-            ?.find((s) => s.state === 'STATIC_CALL_OBSERVED' || s.state === 'UNKNOWN' || jsx);
+-          fuel = 256;
++          const old = sites.find(
++            (s) =>
++              at(s) === id && (s.state === 'STATIC_CALL_OBSERVED' || s.state === 'UNKNOWN' || jsx),
++          );
+           const result = trace(x);
+           const indirect =
+             ts.isCallExpression(x) ||
+             (access(x) && ts.isCallExpression(x.expression) && !resolver.load(x.expression));
+-          const receiver = ts.isIdentifier(x)
+-            ? sym(x)
+-            : access(x) && ts.isIdentifier(x.expression)
+-              ? sym(x.expression)
+-              : undefined;
+-          const mutable = ts.isIdentifier(x) && receiver && assigned.has(receiver);
+-          const computed =
+-            ts.isElementAccessExpression(x) && key(x.argumentExpression) === undefined;
++          const mutable = ts.isIdentifier(x) && assigned.has(sym(x)!);
+           const unresolved =
+             access(x) &&
+             ts.isIdentifier(x.expression) &&
+@@ -298,8 +271,7 @@
+             result &&
+             (!old ||
+               result.quality !== 'CONFIRMED_STATIC' ||
+-              (old.state === 'UNKNOWN' &&
+-                (!mapping || old.packageName === result.binding.packageName)) ||
++              (old.state === 'UNKNOWN' && !mapping) ||
+               jsx)
+           ) {
+             const { binding, quality, code } = result;
+@@ -323,7 +295,7 @@
+                 : code === 'WRITE_OR_ESCAPE'
+                   ? 'A write or escape invalidates the literal origin.'
+                   : quality === 'CONFIRMED_STATIC'
+-                    ? 'Resolved through local bindings with no detected conflicting writes.'
++                    ? 'Resolved through immutable value and property bindings.'
+                     : 'A local call supplies this parameter. Other callers may exist.',
+             });
+           } else if (
+@@ -332,8 +304,7 @@
+             (mutable ||
+               indirect ||
+               unresolved ||
+-              computed ||
+-              (access(x) && receiver && unsafe.has(receiver)))
++              (access(x) && ts.isIdentifier(x.expression) && unsafe.has(sym(x.expression)!)))
+           ) {
+             extra.push({
+               ...loc,
+@@ -343,13 +314,11 @@
+               state: 'UNKNOWN',
+               kind: 'dynamic',
+               quality: 'UNKNOWN',
+-              code: computed
+-                ? 'DYNAMIC_KEY'
+-                : mutable
+-                  ? 'MUTABLE_CALLEE'
+-                  : indirect
+-                    ? 'INDIRECT_RESULT'
+-                    : 'UNRESOLVED_RECEIVER',
++              code: mutable
++                ? 'MUTABLE_CALLEE'
++                : indirect
++                  ? 'INDIRECT_RESULT'
++                  : 'UNRESOLVED_RECEIVER',
+               reason: 'The callable receiver has no unique verified origin.',
+             });
+           }
+--- a/scripts/semantic-experiment.ts
++++ b/scripts/semantic-experiment.ts
+@@ -2,14 +2,14 @@
+ import { createHash } from 'node:crypto';
+ import { mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+ import { join } from 'node:path';
+-import { evaluate, synthetic, loadCases, transfer } from '../packages/benchmark/dist/index.js';
++import { evaluate, synthetic, loadCases } from '../packages/benchmark/dist/index.js';
+ import { analyzeUsage } from '../packages/core/dist/v2/index.js';
+ import { analyzeFiles } from '../packages/core/dist/index.js';
+ import { canonicalJson, z } from '../packages/shared/dist/index.js';
+ import { unmark, compareSites } from './locations.ts';
+
+ const verify = process.argv.includes('--verify');
+-const dir = (verify ? 'research' : 'artifacts/research') + '/results/v2/revised';
++const dir = (verify ? 'research' : 'artifacts/research') + '/results/v2';
+ if (!verify) mkdirSync(dir, { recursive: true });
+ const hash = (raw: string) => createHash('sha256').update(raw).digest('hex');
+ const read = (path: string) => readFileSync(path, 'utf8');
+@@ -25,7 +25,6 @@
+       .map((f) => d + '/' + f),
+   ),
+   'packages/benchmark/src/validation.ts',
+-  'packages/benchmark/src/transfer.ts',
+   'scripts/semantic-experiment.ts',
+ ];
+ const method = hash(canonicalJson(source.map((p) => [p, read(p)])));
+@@ -37,13 +36,8 @@
+   console.log(name, hash(data));
+ }
+ const seen = new Set<string>();
+-for (const split of ['development', 'regression', 'validation', 'transfer', 'challenge'] as const) {
+-  const data =
+-    split === 'challenge'
+-      ? loadCases('challenge')
+-      : split === 'transfer'
+-        ? transfer()
+-        : synthetic(split);
++for (const split of ['development', 'regression', 'validation', 'challenge'] as const) {
++  const data = split === 'challenge' ? loadCases('challenge') : synthetic(split);
+   if (split !== 'challenge')
+     deepStrictEqual(data, JSON.parse(read('research/benchmarks/v2/' + split + '.json')));
+   for (const row of data) {

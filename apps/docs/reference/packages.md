@@ -33,3 +33,10 @@ Browser consumers can import `@reachscope/core/contracts`,
 `@reachscope/benchmark/contracts` and `@reachscope/database/snapshot` directly.
 Validate imported JSON before displaying it. The CLI reports one-based lines and
 UTF-16 columns. All paths in inventory entries are relative to the project root.
+
+See [semantic analysis](./semantic) for the opt-in `@reachscope/core/semantic`
+and `@reachscope/shared/semantic` exports. The lower-level
+`@reachscope/typescript-analyzer/semantic` entry exposes the compiler pass,
+component grouping and declaration comparison. Use the core entry for framework
+projections. The benchmark package adds `synthetic`, `transfer`, `evaluate`,
+`predict` and `validation`.

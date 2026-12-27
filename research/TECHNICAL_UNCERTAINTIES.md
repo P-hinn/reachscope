@@ -12,3 +12,9 @@
 
 Vertiefungen stehen in den Notizen zu [Bindungen](technical-risks/bindungen.md)
 und zur [Template-Projektion](technical-risks/template.md).
+
+## Übertragung auf komplexe Verbraucher
+
+Offen bleiben insbesondere wechselnde Callback-Ziele, dynamisch vermittelte
+Module, implizite Framework-Bindungen und die Vollständigkeit der Invalidierung
+bei mehreren Konfigurationen. [Messungen und Alternativen R1–R6](experiments/04-semantik.md).

@@ -68,3 +68,10 @@ Reihenfolge. Pro Verzeichnis werden die Dateinamen aufsteigend geordnet.
 Eingabe für SHA-256 sind jeweils Paketname, Schrägstrich, Dateiname,
 Nullbyte, Dateiinhalt und Nullbyte. Der Quellstand und die Version der
 Messmethode sind gemeinsam zu betrachten.
+
+## Zweite Methodenreihe
+
+Für A bis E gelten die getrennten Datensätze, Regeln für Enthaltungen,
+Positionsmarker und Änderungsfolgen aus [Versuch 04](experiments/04-semantik.md).
+Die nach Einsicht überarbeiteten Validierungsfamilien sind keine unabhängige
+Stichprobe mehr. Der spätere Transferblock wird gesondert ausgewiesen.

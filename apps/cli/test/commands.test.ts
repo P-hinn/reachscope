@@ -27,7 +27,7 @@ function cli(...args: string[]) {
     cwd: dir,
     env: { ...process.env, HOME: dir, USERPROFILE: dir, NO_COLOR: '1' },
     encoding: 'utf8',
-    timeout: 20000,
+    timeout: args.includes('--validation') ? 55000 : 20000,
   });
   if (result.error) throw result.error;
   return result;
@@ -203,4 +203,46 @@ it('keeps unassigned and partially described records visible in all report forma
     expect(report.stdout).toContain('PARTIAL-2');
     expect(report.stdout).toContain('Block 2 · Function metadata UNKNOWN');
   }
+});
+
+it('reviews local declarations and source consumers in all formats', () => {
+  writeFileSync(join(dir, 'old.d.ts'), 'export function paint(x:string):void;');
+  writeFileSync(join(dir, 'new.d.ts'), 'export {};');
+  writeFileSync(join(dir, 'api.ts'), "export {paint} from 'ink';");
+  writeFileSync(join(dir, 'main.ts'), "import {paint} from './api';paint('x');");
+  const args = ['--package', 'ink', '--before', 'old.d.ts', '--after', 'new.d.ts'];
+  expect(json('usage', 'ink')).toMatchObject({
+    sites: expect.arrayContaining([expect.objectContaining({ state: 'STATIC_CALL_OBSERVED' })]),
+  });
+  expect(json('migration', ...args)).toMatchObject({
+    tasks: [expect.objectContaining({ code: 'REMOVED_EXPORT' })],
+  });
+  expect(cli('breaking-changes', ...args, '--format', 'html').stdout).toContain('main.ts:1');
+  expect(cli('impact', 'api.ts', '--symbol', 'paint').stdout).toContain('main.ts');
+  expect(cli('benchmark', '--baseline', '--validation').status).toBe(1);
+});
+it('separates the later transfer sample from inspected validation families', () => {
+  const result = cli('benchmark', '--validation', '--format', 'html');
+  expect(result.status, result.stderr).toBe(0);
+  expect(result.stdout).toContain('D · transfer');
+  expect(result.stdout).toContain('400/400 incremental reports identical');
+  expect(result.stdout).not.toContain('<script');
+}, 60000);
+it('escapes declaration text and never overwrites an existing report', () => {
+  writeFileSync(join(dir, 'old.d.ts'), "export type Title='<script>alert(1)</script>';");
+  writeFileSync(join(dir, 'new.d.ts'), 'export {};');
+  const args = [
+    'breaking-changes',
+    '--before',
+    'old.d.ts',
+    '--after',
+    'new.d.ts',
+    '--format',
+    'html',
+    '--output',
+    'report.html',
+  ];
+  expect(cli(...args).status).toBe(0);
+  expect(readFileSync(join(dir, 'report.html'), 'utf8')).toContain('&lt;script&gt;');
+  expect(cli(...args).status).toBe(1);
 });

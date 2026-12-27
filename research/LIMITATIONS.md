@@ -30,3 +30,11 @@
 Als nächster unabhängiger Versuch eignen sich vorab ausgewählte, zur Nutzung
 freigegebene Projekte, doppelt annotierte Aufrufstellen, eine eingefrorene
 Analyserversion und eine getrennte Auswertung nach Framework und Paket.
+
+## Grenzen der zweiten Methodenreihe
+
+Die Varianten teilen Herkunftsmuster und Syntax. Ein Anstieg auf bekannten
+Aufgaben nach Fehleranalyse ist kein unabhängiger Erfolg. Bei 16 zusätzlichen
+Fällen blieben fünf positive Aufrufe unbestätigt. Der externe Versuch deckt
+einzelne Stellen ab. Die inkrementelle Gleichheit ist auf die gemessenen
+Änderungsfolgen beschränkt. [Details](experiments/04-semantik.md).

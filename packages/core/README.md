@@ -16,3 +16,10 @@ For indexed data, pass `assess(inventory, selected.records, 'LOCAL_DATABASE',
 selected.total)` with a database package snapshot covering the entire inventory.
 Missing observations are UNKNOWN when a conflicting variant, an unresolved
 package or diagnostics prevent even a scoped absence observation.
+
+Use the separate `@reachscope/core/semantic` export for v2. `analyzeUsage(files)`
+and `usageProject(directory)` produce sites and diagnostics. Pass the full file
+map to `new Session().update(files)` on successive edits. `compareApi(before, after)`
+takes declaration text. `review(packageName, changes, analysis)` maps changes
+to usage evidence. `impactProject(directory, module, symbol?)` reports consumer
+paths. Only matching source bindings are confirmed. Compatibility requires review.

@@ -1,0 +1,324 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpu": "Apple M4 Pro",
+  "node": "v26.15.1",
+  "sourceCount": 40,
+  "samples": [
+    {
+      "iteration": 0,
+      "sites": 80,
+      "reused": 0,
+      "D": {
+        "elapsedMs": 6.2869579999999985,
+        "heapUsed": 61193368,
+        "rss": 217628672
+      },
+      "E": {
+        "elapsedMs": 42.257791999999995,
+        "heapUsed": 53140200,
+        "rss": 215990272
+      }
+    },
+    {
+      "iteration": 1,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 6.113334000000009,
+        "heapUsed": 69702536,
+        "rss": 225853440
+      },
+      "E": {
+        "elapsedMs": 0.7452089999999885,
+        "heapUsed": 70251216,
+        "rss": 226951168
+      }
+    },
+    {
+      "iteration": 2,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 6.4933329999999785,
+        "heapUsed": 57108584,
+        "rss": 240254976
+      },
+      "E": {
+        "elapsedMs": 0.552583999999996,
+        "heapUsed": 71241488,
+        "rss": 227950592
+      }
+    },
+    {
+      "iteration": 3,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 4.663292000000013,
+        "heapUsed": 64922536,
+        "rss": 240418816
+      },
+      "E": {
+        "elapsedMs": 0.6521250000000123,
+        "heapUsed": 65894096,
+        "rss": 240467968
+      }
+    },
+    {
+      "iteration": 4,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 4.702375000000018,
+        "heapUsed": 74253232,
+        "rss": 249446400
+      },
+      "E": {
+        "elapsedMs": 0.4639590000000453,
+        "heapUsed": 66869000,
+        "rss": 240828416
+      }
+    },
+    {
+      "iteration": 5,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 4.8890839999999685,
+        "heapUsed": 82684216,
+        "rss": 259473408
+      },
+      "E": {
+        "elapsedMs": 0.5792909999999551,
+        "heapUsed": 83617416,
+        "rss": 260833280
+      }
+    },
+    {
+      "iteration": 6,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 5.509916999999973,
+        "heapUsed": 68583304,
+        "rss": 269762560
+      },
+      "E": {
+        "elapsedMs": 0.5690000000000168,
+        "heapUsed": 84590224,
+        "rss": 262635520
+      }
+    },
+    {
+      "iteration": 7,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 3.1689999999999827,
+        "heapUsed": 74926744,
+        "rss": 269877248
+      },
+      "E": {
+        "elapsedMs": 0.44350000000002865,
+        "heapUsed": 75840192,
+        "rss": 269877248
+      }
+    },
+    {
+      "iteration": 8,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 3.176125000000013,
+        "heapUsed": 82956448,
+        "rss": 269942784
+      },
+      "E": {
+        "elapsedMs": 0.40283399999998437,
+        "heapUsed": 76808720,
+        "rss": 269893632
+      }
+    },
+    {
+      "iteration": 9,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 3.4700410000000375,
+        "heapUsed": 89602120,
+        "rss": 270123008
+      },
+      "E": {
+        "elapsedMs": 0.5170420000000036,
+        "heapUsed": 89885992,
+        "rss": 270123008
+      }
+    },
+    {
+      "iteration": 10,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 4.7687910000000215,
+        "heapUsed": 74289808,
+        "rss": 275267584
+      },
+      "E": {
+        "elapsedMs": 0.3670829999999796,
+        "heapUsed": 90860024,
+        "rss": 270139392
+      }
+    },
+    {
+      "iteration": 11,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 3.532083,
+        "heapUsed": 80579512,
+        "rss": 276283392
+      },
+      "E": {
+        "elapsedMs": 0.8433749999999804,
+        "heapUsed": 81817888,
+        "rss": 276381696
+      }
+    },
+    {
+      "iteration": 12,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 3.3300839999999994,
+        "heapUsed": 87930224,
+        "rss": 276627456
+      },
+      "E": {
+        "elapsedMs": 0.5649579999999901,
+        "heapUsed": 82742552,
+        "rss": 276447232
+      }
+    },
+    {
+      "iteration": 13,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 3.252958000000035,
+        "heapUsed": 93614816,
+        "rss": 276676608
+      },
+      "E": {
+        "elapsedMs": 0.4713750000000232,
+        "heapUsed": 94486416,
+        "rss": 276692992
+      }
+    },
+    {
+      "iteration": 14,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 4.199874999999963,
+        "heapUsed": 79328552,
+        "rss": 282771456
+      },
+      "E": {
+        "elapsedMs": 0.3488750000000209,
+        "heapUsed": 95403072,
+        "rss": 276692992
+      }
+    },
+    {
+      "iteration": 15,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 2.9793339999999944,
+        "heapUsed": 84932736,
+        "rss": 282836992
+      },
+      "E": {
+        "elapsedMs": 0.428957999999966,
+        "heapUsed": 86209368,
+        "rss": 282869760
+      }
+    },
+    {
+      "iteration": 16,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 2.717207999999971,
+        "heapUsed": 92325888,
+        "rss": 282918912
+      },
+      "E": {
+        "elapsedMs": 0.37112500000000637,
+        "heapUsed": 86767976,
+        "rss": 282886144
+      }
+    },
+    {
+      "iteration": 17,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 2.8045000000000186,
+        "heapUsed": 97895512,
+        "rss": 283000832
+      },
+      "E": {
+        "elapsedMs": 0.3557089999999903,
+        "heapUsed": 98769504,
+        "rss": 283000832
+      }
+    },
+    {
+      "iteration": 18,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 4.087625000000003,
+        "heapUsed": 83662576,
+        "rss": 288980992
+      },
+      "E": {
+        "elapsedMs": 0.3168749999999818,
+        "heapUsed": 99683480,
+        "rss": 283000832
+      }
+    },
+    {
+      "iteration": 19,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 2.779165999999975,
+        "heapUsed": 89215400,
+        "rss": 289030144
+      },
+      "E": {
+        "elapsedMs": 0.44308300000000145,
+        "heapUsed": 90098552,
+        "rss": 289030144
+      }
+    },
+    {
+      "iteration": 20,
+      "sites": 80,
+      "reused": 39,
+      "D": {
+        "elapsedMs": 2.9214999999999804,
+        "heapUsed": 96558392,
+        "rss": 289144832
+      },
+      "E": {
+        "elapsedMs": 0.44283400000000483,
+        "heapUsed": 91034984,
+        "rss": 289062912
+      }
+    }
+  ]
+}

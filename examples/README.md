@@ -14,3 +14,9 @@ examples/typescript-project --offline --format html --output example.html`.
 Declared ranges are synthetic input for a static comparison. They are unsuitable
 as recommended versions for an application. The two benchmark libraries and
 the separately executable controls live under `research/benchmarks/v1/libraries`.
+
+The api-change example contains two self-contained declaration snapshots, a
+barrel and a TSX consumer. Run `pnpm reachscope usage @demo/canvas examples/api-change`
+from the workspace root. The [upgrade guide](../apps/docs/reference/semantic.md)
+shows how to compare versions and inspect the consumer path. Do not install
+or run the example.

@@ -90,3 +90,15 @@ Das Verfahren blieb für diesen Versuch unverändert. Die Nachprüfung der
 Ressourcen verwendet den abschließenden Workspace-Lockfile-Stand. Die
 frühere Messung wird gesondert aufbewahrt. Alle 15 frischen Prozesse
 lieferten die für den Hauptsatz archivierten Vorhersagevektoren.
+
+## 27.12.2026 · R1–R6
+
+V1 auf 840b3c0 reproduziert. [Erster Lauf](results/v2/initial) mit
+unzureichender Erkennung dynamischer Unterpfade und Verlust zweier
+Vue-Positionen. JS-Variablen mit require wurden zunächst nur als unsicher
+erkannt. Der erste Test des Paketladers suchte fälschlich im Quellverzeichnis
+nach den gebauten Daten. Pakettest auf den gebauten Einstieg umgestellt.
+[Revision](results/v2/revised) gegen unveränderte Sollwerte geprüft,
+[spätere Transferproben](results/v2/revised/transfer.json) gesondert beurteilt.
+Die fünf verfehlten positiven Transferfälle bleiben offen. Versuchsaufbau
+und Einschränkungen stehen in [Protokoll 04](experiments/04-semantik.md).

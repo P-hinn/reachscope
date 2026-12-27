@@ -1,11 +1,12 @@
 # <img src="apps/docs/public/reachscope.svg" width="32" height="32" alt=""> ReachScope
 
-**Trace npm library calls back to their source in TypeScript and Vue 3.**
+**Find the TypeScript and JavaScript callers affected by an API change.**
 
-ReachScope helps you review existing security advisories. It follows imports,
-aliases and re-exports to the lines where a project uses a library, including
-expressions inside Vue templates. It places that evidence alongside published
-advisory data. Scans run locally without installing or executing the target project.
+ReachScope traces external APIs through imports, aliases, local values and
+component expressions. Compare two local declaration files, inspect migration
+work and follow internal dependencies back to consumers. Scans run locally
+without installing or executing the target project. Reviewing published
+advisories is an optional application of the inventory.
 
 [Quick start](#quick-start) · [CLI reference](apps/docs/reference/cli.md) ·
 [Research](#reproduce-the-research) · [Contributing](CONTRIBUTING.md) ·
@@ -27,6 +28,7 @@ cd reachscope
 pnpm install --frozen-lockfile
 pnpm build
 pnpm reachscope doctor --offline
+pnpm reachscope usage @demo/canvas examples/api-change --offline
 pnpm reachscope inventory examples/typescript-project --offline
 ```
 
@@ -55,6 +57,24 @@ pnpm reachscope inventory examples/monorepo-project --offline
 ```
 
 Open `review.html` for a script-free report. Use a new output name for each run.
+
+## Review a change
+
+[The migration example](examples/api-change) changes the parameter and return
+type of `draw` and removes `reset`. Follow the re-export and nested binding
+to [the JSX call](examples/api-change/View.tsx#L6). Review the handler separately.
+
+```sh
+pnpm reachscope impact bridge.ts examples/api-change --symbol render
+pnpm reachscope breaking-changes --before examples/api-change/before.d.ts --after examples/api-change/after.d.ts
+pnpm reachscope migration examples/api-change --package @demo/canvas --before examples/api-change/before.d.ts --after examples/api-change/after.d.ts --format json
+```
+
+The [semantic guide](apps/docs/reference/semantic.md) covers the API, five
+evidence categories, the incremental session and limits. JSX and Vue preserve
+source positions. Nuxt conventions and simple Svelte expressions have partial
+support. A changed declaration is a review candidate. Compatibility still
+depends on project types and context.
 
 ## Explore the evidence
 
@@ -127,6 +147,24 @@ unassigned records and conflicts even when a declared range appears disjoint.
 See [data and revisions](apps/docs/reference/data.md) and [reuse terms](data/README.md).
 
 ## Reproduce the research
+
+```sh
+pnpm reachscope benchmark --framework
+pnpm reachscope benchmark --validation
+pnpm reachscope benchmark --incremental
+pnpm research:v2:verify
+```
+
+The [second study](research/experiments/04-semantik.md) compares five methods.
+Its 1,152 generated inputs combine 24 expression families, eight origins and
+six contexts. The revised method matched 53 of 53 known positions. In 16
+later handwritten cases it confirmed **3 of 8 positive calls**, with two
+additional probable candidates. All four indeterminate cases were recognized.
+The repeated templates and inspected development data limit generalization.
+The local [source controls](research/results/v2/revised/independent.json)
+cover selected sites in four independently authored projects.
+
+### Historical v1 benchmark
 
 ```sh
 pnpm reachscope benchmark

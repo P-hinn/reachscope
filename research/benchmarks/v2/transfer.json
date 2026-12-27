@@ -1,0 +1,306 @@
+[
+  {
+    "id": "transfer-injected-single",
+    "expected": "CALL",
+    "files": {
+      "app.ts": "import {paint} from '@reach-lab/ink';function stage<T>(run:()=>T){return run()} stage(paint)"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "injected-single"
+    ],
+    "description": "injected-single",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-injected-dual",
+    "expected": "UNKNOWN",
+    "files": {
+      "app.js": "import {paint} from '@reach-lab/ink';function stage(run){return run()} stage(paint);stage(String)"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "injected-dual"
+    ],
+    "description": "injected-dual",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-injected-record",
+    "expected": "CALL",
+    "files": {
+      "app.ts": "import {paint} from '@reach-lab/ink';const use=(ctx:{fn:()=>void})=>ctx.fn();use({fn:paint})"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "injected-record"
+    ],
+    "description": "injected-record",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-overloaded-callback",
+    "expected": "CALL",
+    "files": {
+      "app.ts": "import {paint} from '@reach-lab/ink';function call(cb:()=>void):void;function call(cb:()=>void){cb()}call(paint)"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "overloaded-callback"
+    ],
+    "description": "overloaded-callback",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-then-import",
+    "expected": "CALL",
+    "files": {
+      "app.ts": "import('@reach-lab/ink').then(({paint})=>paint('a'))"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "then-import"
+    ],
+    "description": "then-import",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-async-import",
+    "expected": "CALL",
+    "files": {
+      "app.ts": "async function draw(){const {paint:brush}=await import('@reach-lab/ink');brush('a')}"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "async-import"
+    ],
+    "description": "async-import",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-key-list",
+    "expected": "UNKNOWN",
+    "files": {
+      "app.js": "import * as tools from '@reach-lab/ink';const keys=['paint','erase'];tools[keys[which]]()"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "key-list"
+    ],
+    "description": "key-list",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-namespace-in-array",
+    "expected": "CALL",
+    "files": {
+      "app.tsx": "import * as pkg from '@reach-lab/ink';const lib=[pkg];export const Page=()=> <em>{lib[0].paint('red')}</em>"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "namespace-in-array"
+    ],
+    "description": "namespace-in-array",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-shadow-in-handler",
+    "expected": "NO_CALL",
+    "files": {
+      "app.tsx": "import {paint} from '@reach-lab/ink';export const Page=()=> <button onClick={paint=>paint()}/>"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "shadow-in-handler"
+    ],
+    "description": "shadow-in-handler",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-component-value",
+    "expected": "NO_CALL",
+    "files": {
+      "app.tsx": "import {paint as Icon} from '@reach-lab/ink';export const Logo=()=> <Icon/>"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "component-value"
+    ],
+    "description": "component-value",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-bare-handler",
+    "expected": "NO_CALL",
+    "files": {
+      "app.vue": "<script setup>import {paint as brush} from '@reach-lab/ink'</script><template><button @click='brush'/></template>"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "bare-handler"
+    ],
+    "description": "bare-handler",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-template-destructure",
+    "expected": "CALL",
+    "files": {
+      "pages/Canvas.vue": "<script setup>import {paint} from '@reach-lab/ink';const {ui:{run}}={ui:{run:paint}}</script><template>{{run('red')}}</template>"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "template-destructure"
+    ],
+    "description": "template-destructure",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-svelte-block",
+    "expected": "CALL",
+    "files": {
+      "app.svelte": "<script>import {paint} from '@reach-lab/ink'</script>{#if active}<p>{paint('a')}</p>{/if}"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "svelte-block"
+    ],
+    "description": "svelte-block",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-virtual-module",
+    "expected": "UNKNOWN",
+    "files": {
+      "pages/Paint.vue": "<script setup>import {paint} from '#imports'</script><template>{{paint()}}</template>"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "virtual-module"
+    ],
+    "description": "virtual-module",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-type-erasure",
+    "expected": "NO_CALL",
+    "files": {
+      "app.ts": "import type {paint} from '@reach-lab/ink';type Brush=typeof paint;"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "type-erasure"
+    ],
+    "description": "type-erasure",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  },
+  {
+    "id": "transfer-reflect-bind",
+    "expected": "UNKNOWN",
+    "files": {
+      "app.ts": "import * as lib from '@reach-lab/ink';const fn=Reflect.get(lib,operation);fn()"
+    },
+    "target": {
+      "packageName": "@reach-lab/ink",
+      "symbol": "paint"
+    },
+    "constructs": [
+      "reflect-bind"
+    ],
+    "description": "reflect-bind",
+    "difficulty": "advanced",
+    "limitations": [
+      "One static query per fixture. No program execution or independent reviewer."
+    ]
+  }
+]

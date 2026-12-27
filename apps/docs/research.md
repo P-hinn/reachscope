@@ -56,3 +56,14 @@ subset. The 95% precision and 90% recall goals are provisional.
 See the German protocol, experiment log, related work and limitations in the
 repository's research directory. The [explorer](/guide/explorer) includes an
 offline reader and per-case outcomes.
+
+## Semantic series
+
+The newer study adds a bounded value trace and an incremental procedure.
+Its 1,152 generated fixtures reuse 24 expression families. The revised method
+matched all 53 known positions. In a separate set of 16 later examples, it
+confirmed three of eight positive calls and recognized all four indeterminate
+cases. Two probable callbacks count as misses under the strict rule. For
+15 hand-selected sites in four further open-source projects the historical
+checker and both new methods agreed with the labels. These samples do not
+establish whole-project accuracy. See [running the comparison](./reference/semantic).

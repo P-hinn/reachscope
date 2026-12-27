@@ -1,3 +1,4 @@
+import { attach, runValidation } from './semantic.js';
 import { existsSync } from 'node:fs';
 import { Command, Option, CommanderError } from 'commander';
 import { runBenchmark, methods, loadCases } from '@reachscope/benchmark';
@@ -12,7 +13,7 @@ export function createCli() {
   const cli = new Command()
     .name('reachscope')
     .version('0.1.0')
-    .description('Local library usage and advisory evidence')
+    .description('Trace library usage, review API changes and inspect optional advisory evidence')
     .option('--config <file>', 'read JSON configuration from this file')
     .option('--database <file>', 'use a specific SQLite file')
     .option('--offline', 'deny network access')
@@ -29,49 +30,67 @@ export function createCli() {
   const flags = () => cli.opts<Flags>();
   const config = () => settings(flags());
 
+  attach(cli, config);
   cli
     .command('benchmark')
     .description('Evaluate the bundled synthetic corpus without running its code')
     .option('--baseline', 'replay the first semantic trial for the selected suite')
     .option('--challenge', 'run the separate stress cases')
-    .action((options: { baseline?: boolean; challenge?: boolean }) => {
-      const cfg = config();
-      const suite = options.challenge ? 'challenge' : 'main';
-      const result = runBenchmark(loadCases(suite), cfg.progress, options.baseline, suite);
-      if (cfg.format === 'html') {
-        cfg.output(renderBenchmark(result));
-        return;
-      }
-      if (cfg.format === 'json') {
-        cfg.emit(result);
-        return;
-      }
-      const percent = (n: number | null) => (n === null ? 'n/a' : (n * 100).toFixed(2) + '%');
-      const lines = [
-        'ReachScope  /  Synthetic benchmark ' + result.corpusVersion,
-        result.cases.length +
-          ' fixtures · ' +
-          result.metrics.semantic.resolvable +
-          ' statically resolvable',
-        'Method       Precision    Recall       F1           FP     FN     Unknown',
-      ];
-      for (const name of methods) {
-        const m = result.metrics[name];
-        lines.push(
-          [
-            name.padEnd(13),
-            percent(m.precision).padEnd(13),
-            percent(m.recall).padEnd(13),
-            percent(m.f1).padEnd(13),
-            String(m.fp).padEnd(7),
-            String(m.fn).padEnd(7),
-            percent(m.unknownRate),
-          ].join(''),
+    .option('--framework', 'compare framework projections')
+    .option('--validation', 'run validation families and transfer controls')
+    .option('--incremental', 'compare edited and clean reports')
+    .action(
+      (options: {
+        baseline?: boolean;
+        challenge?: boolean;
+        validation?: boolean;
+        framework?: boolean;
+        incremental?: boolean;
+      }) => {
+        const modes = (['validation', 'framework', 'incremental'] as const).filter(
+          (k) => options[k],
         );
-      }
-      lines.push('Synthetic results only. See --format json for individual cases and caveats.');
-      cfg.output(lines.join('\n') + '\n');
-    });
+        if (modes.length > 1 || (modes.length && (options.baseline || options.challenge)))
+          throw new Error('Choose a single v2 benchmark mode');
+        if (modes[0]) return runValidation(config(), modes[0]);
+        const cfg = config();
+        const suite = options.challenge ? 'challenge' : 'main';
+        const result = runBenchmark(loadCases(suite), cfg.progress, options.baseline, suite);
+        if (cfg.format === 'html') {
+          cfg.output(renderBenchmark(result));
+          return;
+        }
+        if (cfg.format === 'json') {
+          cfg.emit(result);
+          return;
+        }
+        const percent = (n: number | null) => (n === null ? 'n/a' : (n * 100).toFixed(2) + '%');
+        const lines = [
+          'ReachScope  /  Synthetic benchmark ' + result.corpusVersion,
+          result.cases.length +
+            ' fixtures · ' +
+            result.metrics.semantic.resolvable +
+            ' statically resolvable',
+          'Method       Precision    Recall       F1           FP     FN     Unknown',
+        ];
+        for (const name of methods) {
+          const m = result.metrics[name];
+          lines.push(
+            [
+              name.padEnd(13),
+              percent(m.precision).padEnd(13),
+              percent(m.recall).padEnd(13),
+              percent(m.f1).padEnd(13),
+              String(m.fp).padEnd(7),
+              String(m.fn).padEnd(7),
+              percent(m.unknownRate),
+            ].join(''),
+          );
+        }
+        lines.push('Synthetic results only. See --format json for individual cases and caveats.');
+        cfg.output(lines.join('\n') + '\n');
+      },
+    );
 
   cli
     .command('init')

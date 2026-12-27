@@ -82,7 +82,11 @@ try {
     }
     const files = new Set(info.files.map((f) => f.path));
     const expected = new Set(['package.json', 'README.md', 'LICENSE']);
-    for (const file of readdirSync(join(root, directory, 'src'))) {
+    for (const path of readdirSync(join(root, directory, 'src'), {
+      recursive: true,
+      encoding: 'utf8',
+    })) {
+      const file = path.replaceAll('\\', '/');
       if (!file.endsWith('.ts')) continue;
       const base = 'dist/' + file.slice(0, -3);
       expected.add(base + '.js');
