@@ -1,0 +1,370 @@
+[
+  {
+    "id": "USE-01",
+    "group": "removed",
+    "before": "export function run(value:string):string;",
+    "after": "export {};",
+    "consumer": "import {run} from \"palette\";\nrun(\"green\")",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-02",
+    "group": "removed-import",
+    "before": "export function run(value:string):string;",
+    "after": "export {};",
+    "consumer": "import {run} from \"palette\";\nexport {};",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-03",
+    "group": "narrow",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:\"red\"):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-04",
+    "group": "narrow",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:\"red\"):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"red\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-05",
+    "group": "widen",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:string|number):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-06",
+    "group": "arity",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:string,n:number):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-07",
+    "group": "optional",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:string,n?:number):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-08",
+    "group": "return",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:string):number;",
+    "consumer": "import {run} from \"palette\";\nconst x:string = run(\"red\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-09",
+    "group": "return",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:string):number;",
+    "consumer": "import {run} from \"palette\";\nrun(\"red\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-10",
+    "group": "overload",
+    "before": "export function run(value:string):string;export function run(value:number):string;",
+    "after": "export function run(value:string):string;",
+    "consumer": "import {run} from \"palette\";\nrun(1);",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-11",
+    "group": "overload",
+    "before": "export function run(value:string):string;export function run(value:number):string;",
+    "after": "export function run(value:string):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-12",
+    "group": "order",
+    "before": "export function run(value:\"red\"):1;export function run(value:string):2;",
+    "after": "export function run(value:\"red\"):2;export function run(value:string):1;",
+    "consumer": "import {run} from \"palette\";\nconst v:1=run(\"red\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-13",
+    "group": "order",
+    "before": "export function run(value:\"red\"):1;export function run(value:string):2;",
+    "after": "export function run(value:\"red\"):2;export function run(value:string):1;",
+    "consumer": "import {run} from \"palette\";\nrun(\"red\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-14",
+    "group": "constraint",
+    "before": "export function run<T>(v:T):T;",
+    "after": "export function run<T extends string>(v:T):T;",
+    "consumer": "import {run} from \"palette\";\nrun(42);",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-15",
+    "group": "constraint",
+    "before": "export function run<T>(v:T):T;",
+    "after": "export function run<T extends string>(v:T):T;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-16",
+    "group": "type-rename",
+    "before": "export function run<T>(v:T):T;",
+    "after": "export function run<U>(item:U):U;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-17",
+    "group": "callback",
+    "before": "export function run(value:(item:string)=>void):string;",
+    "after": "export function run(value:(item:number)=>void):string;",
+    "consumer": "import {run} from \"palette\";\nrun((it:string)=>{});",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-18",
+    "group": "callback",
+    "before": "export function run(value:(item:string)=>void):string;",
+    "after": "export function run(value:(item:number)=>void):string;",
+    "consumer": "import {run} from \"palette\";\nrun(()=>{});",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-19",
+    "group": "receiver",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(this:{n:number},value:string):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"x\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-20",
+    "group": "default",
+    "before": "export default function run(x:number):void;",
+    "after": "export default function run(x:string):void;",
+    "consumer": "import apply from \"palette\";apply(1);",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-21",
+    "group": "namespace",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:number):string;",
+    "consumer": "import * as p from \"palette\";p.run(\"red\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-22",
+    "group": "alias",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:number):string;",
+    "consumer": "import {run as r} from \"palette\";\nr(\"blue\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-23",
+    "group": "callable",
+    "before": "export const run:(value:string)=>string;",
+    "after": "export const run:(value:number)=>string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"red\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-24",
+    "group": "predicate",
+    "before": "export function run(x:unknown):x is string;",
+    "after": "export function run(x:unknown):x is number;",
+    "consumer": "import {run} from \"palette\";\ndeclare const x:unknown; if(run(x)){const s:string=x;}",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-25",
+    "group": "predicate",
+    "before": "export function run(x:unknown):x is string;",
+    "after": "export function run(x:unknown):x is number;",
+    "consumer": "import {run} from \"palette\";\nrun(0);",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-26",
+    "group": "input",
+    "before": "type Input={x:string}; declare function run(x:Input):void; export {run};",
+    "after": "type Input={x:number}; declare function run(x:Input):void; export {run};",
+    "consumer": "import {run} from \"palette\";\nrun({x:\"a\"});",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-27",
+    "group": "nested",
+    "before": "type Bag={x:string};type Input={bag:Bag};declare function run(x:Input):void;export {run};",
+    "after": "type Bag={x:number};type Input={bag:Bag};declare function run(x:Input):void;export {run};",
+    "consumer": "import {run} from \"palette\";\nrun({bag:{x:\"a\"}});",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-28",
+    "group": "output",
+    "before": "interface Result {value:string} declare function run():Result; export {run};",
+    "after": "interface Result {value:number} declare function run():Result; export {run};",
+    "consumer": "import {run} from \"palette\";\nconst v:string=run().value;",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-29",
+    "group": "output",
+    "before": "interface Result {value:string} declare function run():Result; export {run};",
+    "after": "interface Result {value:number} declare function run():Result; export {run};",
+    "consumer": "import {run} from \"palette\";\nrun();",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-30",
+    "group": "extends",
+    "before": "interface Base {key:number} interface Input extends Base {} declare function run(x:Input):void; export {run};",
+    "after": "interface Base {key:string} interface Input extends Base {} declare function run(x:Input):void; export {run};",
+    "consumer": "import {run} from \"palette\";\nrun({key:1});",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-31",
+    "group": "enum",
+    "before": "declare enum Color {A=1,B=2} declare function run(v:Color):void;export {run};",
+    "after": "declare enum Color {A=2,B=3} declare function run(v:Color):void;export {run};",
+    "consumer": "import {run} from \"palette\";\nrun(1);",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-32",
+    "group": "enum",
+    "before": "declare enum Color {A=1,B=2} declare function run(v:Color):void;export {run};",
+    "after": "declare enum Color {A=2,B=3} declare function run(v:Color):void;export {run};",
+    "consumer": "import {run} from \"palette\";\nrun(2);",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-33",
+    "group": "type-consumer",
+    "before": "export interface Box {value:string}",
+    "after": "export interface Box {value:number}",
+    "consumer": "import {type Box} from \"palette\";\nconst v:Box={value:\"red\"};",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-34",
+    "group": "type-consumer",
+    "before": "export interface Box {value:string}",
+    "after": "export interface Box {value:number}",
+    "consumer": "import {type Box} from \"palette\";\nlet v:Box;",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-35",
+    "group": "value-erased",
+    "before": "declare class Box {value:string} export {Box};",
+    "after": "declare class Box {value:string} export type {Box};",
+    "consumer": "import {Box} from \"palette\";\nnew Box();",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-36",
+    "group": "erased-type-only",
+    "before": "declare class Box {value:string} export {Box};",
+    "after": "declare class Box {value:string} export type {Box};",
+    "consumer": "import {type Box} from \"palette\";\nlet v:Box;",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-37",
+    "group": "unrelated",
+    "before": "export function run(value:string):string;export function extra():void;",
+    "after": "export function run(value:string):string;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-38",
+    "group": "added",
+    "before": "export function run(value:string):string;",
+    "after": "export function run(value:string):string;export function extra():void;",
+    "consumer": "import {run} from \"palette\";\nrun(\"blue\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-39",
+    "group": "nested-rename",
+    "before": "export function run(value:(x:string)=>string):string;",
+    "after": "export function run(value:(name:string)=>string):string;",
+    "consumer": "import {run} from \"palette\";\nrun(x=>x);",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-40",
+    "group": "trivia",
+    "before": "export function run(value:string):string;",
+    "after": "/* Doc */ export function run(input: (string)): (string);",
+    "consumer": "import {run} from \"palette\";\nrun(\"red\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-41",
+    "group": "generic-scope",
+    "before": "type X=string;declare function run<X>(x:X):X;export {run};",
+    "after": "type X=number;declare function run<X>(x:X):X;export {run};",
+    "consumer": "import {run} from \"palette\";\nrun(\"red\");",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-42",
+    "group": "class-method",
+    "before": "export class Brush { paint(x:string):void; }",
+    "after": "export class Brush { paint(x:number):void; }",
+    "consumer": "import {Brush} from \"palette\";\nnew Brush().paint(\"red\");",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-43",
+    "group": "class-method",
+    "before": "export class Brush { paint(x:string):void; }",
+    "after": "export class Brush { paint(x:number):void; }",
+    "consumer": "import {Brush} from \"palette\";\nnew Brush();",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-44",
+    "group": "readonly",
+    "before": "export interface Box {kind:string}",
+    "after": "export interface Box {readonly kind:string}",
+    "consumer": "import {type Box} from \"palette\";\ndeclare const b:Box; b.kind=\"x\";",
+    "expected": "ERROR"
+  },
+  {
+    "id": "USE-45",
+    "group": "readonly",
+    "before": "export interface Box {kind:string}",
+    "after": "export interface Box {readonly kind:string}",
+    "consumer": "import {type Box} from \"palette\";\ndeclare const b:Box;const s=b.kind;",
+    "expected": "CLEAN"
+  },
+  {
+    "id": "USE-46",
+    "group": "commonjs",
+    "before": "declare function paint(x:string):void;export = paint;",
+    "after": "declare function paint(x:number):void;export = paint;",
+    "consumer": "import paint = require(\"palette\"); paint(\"red\");",
+    "expected": "ERROR"
+  }
+]

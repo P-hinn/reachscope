@@ -48,13 +48,28 @@ export function prepareConsumer(
   save('pnpm-lock.yaml', sourceLock);
   // A frozen workspace install can leave the registry mirror empty on a new runner.
   // Only resolution of this temporary manifest may request missing package metadata.
-  pnpmHere(
-    'install',
-    prepareMetadata ? '--prefer-offline' : '--offline',
-    '--lockfile-only',
-    '--ignore-scripts',
-    '--no-frozen-lockfile',
-  );
+  try {
+    pnpmHere(
+      'install',
+      prepareMetadata ? '--prefer-offline' : '--offline',
+      '--lockfile-only',
+      '--ignore-scripts',
+      '--no-frozen-lockfile',
+    );
+  } catch (error) {
+    if (
+      !prepareMetadata &&
+      error instanceof Error &&
+      error.message.includes('ERR_PNPM_NO_OFFLINE_META')
+    ) {
+      throw new Error(
+        'pnpm needs cached registry metadata to resolve the temporary consumer. ' +
+          'On a connected build machine run pnpm release:verify --prepare-metadata once, then retry offline.',
+        { cause: error },
+      );
+    }
+    throw error;
+  }
   const resolved = readFileSync(join(stage, 'pnpm-lock.yaml'), 'utf8');
   const localOrPinned = /integrity: (sha512-[A-Za-z0-9+/=]+)(, tarball: file:reachscope-[^}]+)?/g;
   for (const [, integrity, localFile] of resolved.matchAll(localOrPinned)) {
@@ -83,10 +98,28 @@ export function verifyConsumer({ root, stage, archives, workspace, pnpm }: Verif
     'consumer.ts',
     [
       ...Object.keys(archives).map((name) => "import '" + name + "';"),
-      "import {Session,compareApi} from '@reachscope/core/semantic';",
+      "import {Session,compareApi,analyzeUsage,selectUsage,review,analyzeImpact} from '@reachscope/core/semantic';",
       "import {semanticSchema} from '@reachscope/shared/semantic';",
       "semanticSchema.parse(new Session().update({'example.ts':'export {}'}).report);",
       "if(compareApi('export const f:string;', 'export {};').length!==1)throw new Error('Missing API comparison');",
+      "const valueModule='declare class Box { x: number } export { Box };';",
+      "const typeModule=valueModule.replace('export {','export type {');",
+      'const compact=compareApi(valueModule,typeModule);',
+      "const originalCode:'REMOVED_EXPORT'|'ADDED_EXPORT'|'OVERLOADS_CHANGED'|'PARAMETERS_CHANGED'|'RETURN_CHANGED'|'GENERICS_CHANGED'|'SHAPE_CHANGED'=compact[0].code;",
+      "if(originalCode!=='SHAPE_CHANGED'||compact[0].valueChange?.code!=='VALUE_EXPORT_REMOVED')throw new Error('Missing compact export change');",
+      "if(!compact[0].before?.[0]?.shape)throw new Error('Missing legacy signature fields');",
+      'const details=compareApi(valueModule,typeModule,{valueExports:true});',
+      "if(details[0].code!=='VALUE_EXPORT_REMOVED')throw new Error('Missing detailed export change');",
+      "const oldTypes='type Param={a:string};declare function run(p:Param):void;export {run};';",
+      "const cause=compareApi(oldTypes,oldTypes.replace('string','number'))[0]?.typeEvidence?.[0];",
+      "if(cause?.changed!=='Param'||cause.before?.column!==6)throw new Error('Missing local type evidence');",
+      "const source = { 'api.ts': \"export {draw} from 'paint/web'\", 'view.ts': \"import {draw} from './api';draw()\" };",
+      'const usage=semanticSchema.parse(analyzeUsage(source));',
+      "const originalQuality:'UNKNOWN'|'NOT_OBSERVED'|'POSSIBLE'|'CONFIRMED_STATIC'=review('other',compact,usage)[0].quality;",
+      "if(originalQuality!=='NOT_OBSERVED')throw new Error('Incorrect review scope');",
+      "if(!selectUsage(usage,'paint/web','draw').sites.some(s=>s.state==='STATIC_CALL_OBSERVED'))throw new Error('Missing subpath');",
+      "if(!review('paint/web',compareApi('export function draw():void;','export {};'),usage).length)throw new Error('Missing review');",
+      "if(analyzeImpact(source,'api.ts','draw').rows[0]?.file!=='view.ts')throw new Error('Missing consumer');",
       "import {analyzeFiles,assess} from '@reachscope/core';",
       "import {renderHtml} from '@reachscope/reporter';",
       "import {inventorySchema} from '@reachscope/shared';",
@@ -99,6 +132,20 @@ export function verifyConsumer({ root, stage, archives, workspace, pnpm }: Verif
       "if (!html.includes('STATIC_CALL_OBSERVED') || !benchmarkSchema) throw new Error('Missing evidence');",
     ].join('\n') + '\n',
   );
+  // Compile the actual documented API snippets against installed tarballs.
+  // They are typechecked separately from the executable smoke program.
+  const examples: string[] = [];
+  for (const guide of ['packages', 'semantic']) {
+    const source = readFileSync(join(root, 'apps/docs/reference', guide + '.md'), 'utf8');
+    const snippets = [...source.matchAll(/^```ts\r?\n([\s\S]*?)^```\s*$/gm)];
+    assert.ok(snippets.length, 'Missing TypeScript examples in ' + guide);
+    for (const [, body] of snippets) {
+      assert.ok(body);
+      const path = guide + '-' + examples.length + '.ts';
+      save(path, body);
+      examples.push(path);
+    }
+  }
   pnpmHere(
     'exec',
     'tsc',
@@ -111,6 +158,7 @@ export function verifyConsumer({ root, stage, archives, workspace, pnpm }: Verif
     '--types',
     'node',
     'consumer.ts',
+    ...examples,
   );
   pnpmHere('exec', 'node', 'consumer.ts');
   const cli = (...args: string[]) => pnpmHere('exec', 'reachscope', '--offline', ...args);
@@ -129,6 +177,39 @@ export function verifyConsumer({ root, stage, archives, workspace, pnpm }: Verif
       (e) => e.method === 'vue-template' && e.state === 'STATIC_CALL_OBSERVED',
     ),
   );
+  const upgrade = join(root, 'examples/entrypoint-upgrade');
+  const usage = cli('usage', '@demo/colors/browser', upgrade, '--symbol', 'mix');
+  assert.match(usage, /client\.ts:4:43/);
+  assert.match(usage, /palette\/browser/);
+  assert.doesNotMatch(usage, /server\.ts/);
+  const review = cli(
+    'migration',
+    upgrade,
+    '--package',
+    '@demo/colors/browser',
+    '--before',
+    join(upgrade, 'before.d.ts'),
+    '--after',
+    join(upgrade, 'after.d.ts'),
+    '--format',
+    'html',
+  );
+  assert.match(review, /PARAMETERS_CHANGED/);
+  assert.match(review, /RETURN_CHANGED/);
+  assert.doesNotMatch(review, /server\.ts/);
+  const indirect = join(root, 'examples/indirect-change');
+  const localType = cli(
+    'migration',
+    indirect,
+    '--package',
+    '@demo/jobs',
+    '--before',
+    join(indirect, 'before.d.ts'),
+    '--after',
+    join(indirect, 'after.d.ts'),
+  );
+  assert.match(localType, /Input → Options/);
+  assert.match(localType, /app\.ts:3:1/);
   for (const suite of ['predictions', 'challenge']) {
     const report = cli(
       'benchmark',
@@ -142,6 +223,6 @@ export function verifyConsumer({ root, stage, archives, workspace, pnpm }: Verif
     );
   }
   console.log(
-    'Offline consumer passed · strict declarations, Node ESM, executable, SQLite, Vue and both benchmarks',
+    `Offline consumer passed · strict declarations, ${examples.length} guide snippets, Node ESM, executable, SQLite, Vue, migrations and both benchmarks`,
   );
 }

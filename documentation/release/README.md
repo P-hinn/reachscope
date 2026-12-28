@@ -11,7 +11,9 @@ target Node 26. The workspace root, explorer and docs remain private packages.
 2. Run `pnpm schema` and `pnpm seed`. Review changes to generated files against the
    Zod contracts, sample attribution and source fields. An unchanged release
    should produce identical files.
-3. Run `pnpm check`, `pnpm build` and `pnpm research:verify`. Review the initial
+3. Run `pnpm check` and `pnpm build`. Replay archived predictions with
+   `pnpm research:verify` and `pnpm research:v2:verify`. Check the live code with
+   `pnpm research:v3:verify` and `pnpm research:v3:stress`. Review the initial
    results alongside the later measurements. Timing and memory vary by run.
 4. With the Chromium runtime available, run `pnpm test:explorer`. Check light
    and dark themes, keyboard behavior and narrow screens manually as well.
@@ -47,12 +49,29 @@ directory. The script checks exact dependencies, relative export targets, types,
 README and license files. Only expected modules, data and notices may appear.
 Remove stale build products in a disposable checkout if the file list differs.
 
+For a complete report comparison, add the following option. It also works
+with `--prepare-metadata` on a fresh machine.
+
+```sh
+pnpm release:verify --compare-reports
+```
+
+This runs 30 command variants with terminal, JSON and HTML output in both
+the workspace and the newly extracted kit. It alternates stdout and exclusive
+file output in a temporary directory, checks the expected status (including
+3 on deliberate migration tasks), compares bytes, parses JSON and checks
+static HTML. The examples must retain their file contents and modification
+times. A matching result establishes packaging parity. Use the independent
+fixture expectations and compiler checks to assess analysis quality.
+
 The script prepares a separate consumer manifest and local tarball overrides.
 It seeds resolution from the workspace lockfile, checks registry integrity
 values against the workspace and rejects unresolved workspace links.
-The check imports all nine packages, type checks the consumer in strict mode,
-runs the executable, builds a SQLite file, processes the Vue example and compares
-both benchmark reports to the archive. It never installs example dependencies.
+The check imports all nine packages and type checks the consumer and the
+TypeScript examples from the package and semantic guides in strict mode.
+It runs the executable, builds a SQLite file, processes the Vue example,
+checks a subpath migration and an indirect type change, and compares both
+benchmark reports to the archive. It never installs example dependencies.
 If pnpm reports `ERR_PNPM_NO_OFFLINE_META`, repeat the preparation step on a
 connected build machine. Leave package-manager policies enabled. Using the
 finished offline kit requires no registry metadata.
@@ -64,9 +83,22 @@ The [offline kit](OFFLINE.md) is a separate tar.gz file in the same directory.
 A second frozen, script-disabled production install uses the hoisted linker.
 The script copies only runtime package directories, rejects symbolic links
 and native add-ons, indexes the included license notices, and adds a Node
-launcher and the offline explorer. Both release commands need the system
-`tar` program. They extract the finished archive into another fresh directory
-and verify the launcher, Vue analysis and a benchmark with Node alone.
+launcher and the offline explorer. Both release commands use the system
+`tar` program to extract the completed gzip-compressed ustar archive into
+another fresh directory and verify the launcher, Vue analysis and a
+benchmark with Node alone.
+
+The kit builder sorts paths, writes normalized modes and timestamps in
+the archive, omits host metadata and uses Node gzip compression. It
+preserves the launcher and declared binaries as executable on POSIX.
+Paths must fit the ustar name field (100 bytes), optionally preceded by
+a prefix of at most 155 bytes and a slash. A file with multiple hard links or a
+symbolic link fails packaging. For a reproducibility check, save
+`SHA256SUMS` outside the release directory, rebuild under the same toolchain
+and compare both lists. A different compression library may produce a
+different archive for the same extracted files. See [ADR 6](../decisions/0006-distribution.md).
+Checksums alone do not authenticate the producer.
+
 These products are ignored by Git. Validate the files against a trusted checksum
 list before using them on another machine. First-time installation on a machine
 with an empty store needs registry access for third-party packages.

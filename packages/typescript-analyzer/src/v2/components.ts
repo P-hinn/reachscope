@@ -1,30 +1,32 @@
 import ts from 'typescript';
 import { posix } from 'node:path';
-import type { FileSet } from '../project.js';
-/** Group files by potential resolution edges. Ambiguous project settings invalidate the whole tree. */
-export function components(files: FileSet): string[][] {
+import { moduleTarget, type FileSet } from '../project.js';
+
+/** Group possible resolution edges. Unknown project-wide effects require a full pass. */
+export function components(files: FileSet, rootManifest?: string): string[][] {
   const names = Object.keys(files).sort();
-  const groups = new Map(names.map((name) => [name, new Set<string>()]));
+  const groups = new Map<string, Set<string>>();
   for (const file of names) {
-    const code = files[file] ?? '';
     if (
       /\.json$|\.d\.[cm]?ts$|\.vue$|\.svelte$/i.test(file) ||
-      /\b(?:declare|require|import\s*\()/.test(code) ||
-      file.includes('\\')
+      /\b(?:declare|require)\b|\bimport\s*[(/]/.test(files[file] ?? '') ||
+      /(?:^|\/)node_modules\//.test(file) ||
+      file.includes('\\') ||
+      posix.normalize(file) !== file
     )
       return [names];
-    for (const item of ts.preProcessFile(code, true, true).importedFiles) {
-      if (!item.fileName.startsWith('.')) continue;
-      const target = posix
-        .normalize(posix.join(posix.dirname(file), item.fileName))
-        .replace(/\.[cm]?jsx?$/, '');
-      for (const name of names) {
-        const candidate = name.replace(/\.[cm]?[jt]sx?$/, '');
-        if (candidate === target || candidate === target + '/index' || name === target) {
-          groups.get(name)?.add(file);
-          groups.get(file)?.add(name);
-        }
-      }
+    groups.set(file, new Set());
+  }
+  // The shared manifest is not a group member, but its directory entry and
+  // private import mappings can decide which two source files are connected.
+  const resolve = moduleTarget(files, rootManifest);
+  for (const file of names) {
+    for (const item of ts.preProcessFile(files[file] ?? '', true, true).importedFiles) {
+      if (!/^[.#/\\]/.test(item.fileName)) continue;
+      const name = resolve(file, item.fileName);
+      if (!name) continue;
+      groups.get(name)?.add(file);
+      groups.get(file)?.add(name);
     }
   }
   const seen = new Set<string>();

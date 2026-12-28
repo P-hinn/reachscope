@@ -39,6 +39,32 @@ function key(node: ts.NamedDeclaration) {
   if (identifier(node.name.text)) return node.name.text;
 }
 
+// A local name always shadows its outer binding, including defaults and rest
+// bindings whose value cannot be projected as a single module-level expression.
+function collectNames(
+  name: ts.BindingName,
+  visit: (name: string, value?: string) => void,
+  value?: string,
+) {
+  if (ts.isIdentifier(name)) {
+    visit(name.text, value);
+    return;
+  }
+  for (const entry of name.elements) {
+    if (!ts.isBindingElement(entry)) continue;
+    const source = entry.propertyName ?? entry.name;
+    const path =
+      value &&
+      ts.isObjectBindingPattern(name) &&
+      !entry.initializer &&
+      !entry.dotDotDotToken &&
+      ts.isIdentifier(source)
+        ? value + '.' + source.text
+        : undefined;
+    collectNames(entry.name, visit, path);
+  }
+}
+
 function imports(file: ts.SourceFile) {
   const result = new Set<string>();
   for (const statement of file.statements) {
@@ -52,7 +78,7 @@ function imports(file: ts.SourceFile) {
     }
     if (ts.isVariableStatement(statement))
       for (const decl of statement.declarationList.declarations)
-        if (ts.isIdentifier(decl.name)) result.add(decl.name.text);
+        collectNames(decl.name, (local) => result.add(local));
     if (ts.isFunctionDeclaration(statement) && statement.name) result.add(statement.name.text);
   }
   return result;
@@ -67,46 +93,64 @@ function transparentValue(expr: ts.Expression): string | undefined {
   )
     return expr.expression.text + '.' + expr.name.text;
 }
+function resolveAlias(path: string | undefined, aliases: Map<string, string | undefined>) {
+  if (!path) return;
+  const root = path.split('.')[0];
+  if (!root || !aliases.has(root)) return path;
+  const target = aliases.get(root);
+  return target && target + path.slice(root.length);
+}
+
 function returned(method: ts.ObjectLiteralElementLike, extended: boolean) {
-  const body = ts.isMethodDeclaration(method)
-    ? method.body
+  const fn = ts.isMethodDeclaration(method)
+    ? method
     : ts.isPropertyAssignment(method) &&
         (ts.isFunctionExpression(method.initializer) || ts.isArrowFunction(method.initializer))
-      ? method.initializer.body
+      ? method.initializer
       : undefined;
-  if (!body) return;
+  const body = fn?.body;
+  if (!fn || !body) return;
   let value = ts.isBlock(body) ? body.statements.find(ts.isReturnStatement)?.expression : body;
   while (value && ts.isParenthesizedExpression(value)) value = value.expression;
   if (!value || !ts.isObjectLiteralExpression(value)) return;
   const aliases = new Map<string, string | undefined>();
-  if (ts.isBlock(body))
+  const bind = (name: string, origin?: string) => aliases.set(name, origin);
+  for (const parameter of fn.parameters) collectNames(parameter.name, bind);
+  if (ts.isFunctionExpression(fn) && fn.name) bind(fn.name.text);
+  if (ts.isBlock(body)) {
+    let returns = 0;
+    function inspect(node: ts.Node) {
+      if (ts.isFunctionLike(node)) return;
+      if (ts.isReturnStatement(node)) returns++;
+      ts.forEachChild(node, inspect);
+    }
+    inspect(body);
+    if (returns !== 1) return;
+    // Register the entire scope before following const chains. This also
+    // prevents a forward reference from accidentally using a module import.
     for (const statement of body.statements) {
-      if (!ts.isVariableStatement(statement)) continue;
+      if (ts.isVariableStatement(statement))
+        for (const decl of statement.declarationList.declarations) collectNames(decl.name, bind);
+      else if (
+        (ts.isFunctionDeclaration(statement) || ts.isClassDeclaration(statement)) &&
+        statement.name
+      )
+        bind(statement.name.text);
+    }
+    for (const statement of body.statements) {
+      if (ts.isReturnStatement(statement)) break;
+      if (
+        !ts.isVariableStatement(statement) ||
+        !(statement.declarationList.flags & ts.NodeFlags.Const)
+      )
+        continue;
       for (const decl of statement.declarationList.declarations) {
-        if (
-          extended &&
-          ts.isObjectBindingPattern(decl.name) &&
-          decl.initializer &&
-          ts.isIdentifier(decl.initializer) &&
-          statement.declarationList.flags & ts.NodeFlags.Const
-        ) {
-          for (const binding of decl.name.elements) {
-            if (!ts.isIdentifier(binding.name) || binding.dotDotDotToken || binding.initializer)
-              continue;
-            const original = binding.propertyName ?? binding.name;
-            if (ts.isIdentifier(original))
-              aliases.set(binding.name.text, decl.initializer.text + '.' + original.text);
-          }
-        }
-        if (ts.isIdentifier(decl.name))
-          aliases.set(
-            decl.name.text,
-            decl.initializer && statement.declarationList.flags & ts.NodeFlags.Const
-              ? transparentValue(decl.initializer)
-              : undefined,
-          );
+        if (!decl.initializer || (!extended && !ts.isIdentifier(decl.name))) continue;
+        const origin = resolveAlias(transparentValue(decl.initializer), aliases);
+        collectNames(decl.name, bind, origin);
       }
     }
+  }
   return { value, aliases };
 }
 
@@ -130,11 +174,15 @@ export function componentScope(script: string, setup: string, jsx: boolean, exte
     mode: 'members' | 'values' | 'locals',
     aliases = new Map<string, string | undefined>(),
   ) {
+    const previous = new Set<string>();
     for (const entry of object.properties) {
       const name = key(entry);
       if (!name) {
-        if (ts.isSpreadAssignment(entry) || (entry.name && ts.isComputedPropertyName(entry.name)))
+        if (ts.isSpreadAssignment(entry) || (entry.name && ts.isComputedPropertyName(entry.name))) {
           unsupported.push('Spread or computed option keys');
+          for (const prior of previous) bindings.set(prior, undefined);
+          previous.clear();
+        }
         continue;
       }
       const expr = ts.isShorthandPropertyAssignment(entry)
@@ -142,7 +190,8 @@ export function componentScope(script: string, setup: string, jsx: boolean, exte
         : ts.isPropertyAssignment(entry)
           ? transparentValue(entry.initializer)
           : undefined;
-      const source = expr && aliases.has(expr) ? aliases.get(expr) : expr;
+      const source = resolveAlias(expr, aliases);
+      previous.add(name);
       bindings.set(name, mode === 'locals' ? undefined : source);
     }
   }
@@ -158,6 +207,7 @@ export function componentScope(script: string, setup: string, jsx: boolean, exte
       const name = key(option);
       if (!name) {
         unsupported.push('Spread or computed component options');
+        for (const prior of bindings.keys()) bindings.set(prior, undefined);
         continue;
       }
       if (name === 'setup' || name === 'data') {

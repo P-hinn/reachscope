@@ -43,13 +43,20 @@ function bounds(events: RangeEvent[]): string[] | undefined {
 /** Conservative comparison of declarations to explicit versions and simple SEMVER intervals. */
 export function compareRange(declaration: string, affected: Affected[]): Overlap {
   const raw = declaration.replace(/^npm:(?:@[^/]+\/)?[^@]+@/, '');
-  if (!raw.trim() || !semver.validRange(raw) || /\d-[0-9A-Za-z]/.test(raw)) return UNKNOWN;
+  if (!affected.length || !raw.trim() || /\d-[0-9A-Za-z]/.test(raw)) return UNKNOWN;
+  let declared: semver.Range;
+  try {
+    declared = new semver.Range(raw);
+  } catch {
+    return UNKNOWN;
+  }
+  let minima: semver.SemVer[] | undefined;
   let inconclusive = false;
   for (const part of affected) {
     if (part.versions !== UNKNOWN) {
       for (const version of part.versions) {
         if (!semver.valid(version) || semver.prerelease(version)) inconclusive = true;
-        else if (semver.satisfies(version, raw)) return 'OVERLAP';
+        else if (declared.test(version)) return 'OVERLAP';
       }
     }
     if (part.ranges === UNKNOWN) {
@@ -62,7 +69,23 @@ export function compareRange(declaration: string, affected: Affected[]): Overlap
         inconclusive = true;
         continue;
       }
-      if (intervals.some((interval) => semver.intersects(raw, interval))) return 'OVERLAP';
+      // A stable intersection contains the lower endpoint of one of its
+      // operands. Check an actual version, distributing the declaration over
+      // OR clauses. Pairwise comparator overlap can straddle two adjacent
+      // patches without admitting any stable release between them.
+      minima ??= declared.set.flatMap((clause) => {
+        const minimum = semver.minVersion(clause.map((c) => c.value).join(' '));
+        return minimum && !minimum.prerelease.length ? [minimum] : [];
+      });
+      for (const interval of intervals) {
+        const first = semver.minVersion(interval);
+        if (!first || first.prerelease.length) {
+          inconclusive = true;
+          continue;
+        }
+        if (declared.test(first) || minima.some((v) => semver.satisfies(v, interval)))
+          return 'OVERLAP';
+      }
     }
   }
   return inconclusive ? UNKNOWN : 'DISJOINT';

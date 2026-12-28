@@ -30,25 +30,34 @@ export function analyzeProject(directory: string, options: AnalyzeOptions = {}) 
 
 import { reportSchema, type Assessment, type Report } from './contracts.js';
 export * from './contracts.js';
+function packageEvidence(entries: Entry[]) {
+  const values = entries.filter((e) => e.kind !== 'type');
+  const locations = Map.groupBy(
+    values.filter((e) => e.state === 'REFERENCED' || e.state === 'STATIC_CALL_OBSERVED'),
+    (e) => e.symbol,
+  );
+  return {
+    declarations: entries.filter((e) => e.state === 'DEPENDENCY_DECLARED'),
+    uncertain: values.some((e) => e.state === 'UNKNOWN'),
+    locations,
+  };
+}
+
 function evidence(
   item: Advisory,
-  uses: Entry[],
+  uses: ReturnType<typeof packageEvidence>,
   ambiguous: boolean,
 ): Assessment['functionEvidence'] {
   const results = item.affected.flatMap((part, block) =>
     part.functions === UNKNOWN
       ? []
       : part.functions.map((symbol) => {
-          const exact = uses.filter(
-            (e) =>
-              e.symbol === symbol &&
-              (e.state === 'REFERENCED' || e.state === 'STATIC_CALL_OBSERVED'),
-          );
+          const exact = uses.locations.get(symbol) ?? [];
           const state = exact.some((e) => e.state === 'STATIC_CALL_OBSERVED')
             ? ('STATIC_CALL_OBSERVED' as const)
             : exact.length
               ? ('REFERENCED' as const)
-              : ambiguous || uses.some((e) => e.state === 'UNKNOWN')
+              : ambiguous || uses.uncertain
                 ? UNKNOWN
                 : ('NOT_OBSERVED' as const);
           return {
@@ -80,22 +89,26 @@ export function assess(
   const key = (a: Advisory) => a.advisoryId + '\0' + a.packageName;
   for (const candidate of candidates)
     counts.set(key(candidate), (counts.get(key(candidate)) ?? 0) + 1);
+  const index = new Map<string, ReturnType<typeof packageEvidence>>();
   const advisories = candidates.map((advisory) => {
-    const uses = grouped.get(advisory.packageName) ?? [];
+    const name = advisory.packageName;
+    let uses = index.get(name);
+    if (!uses) {
+      uses = packageEvidence(grouped.get(name) ?? []);
+      index.set(name, uses);
+    }
     const conflict = advisory.verification === 'CONFLICT' || (counts.get(key(advisory)) ?? 0) > 1;
     return {
       advisory,
       conflict,
-      declarations: uses
-        .filter((e) => e.state === 'DEPENDENCY_DECLARED')
-        .map((e) => ({
-          file: e.file,
-          range: e.declaredRange ?? UNKNOWN,
-          comparison: compareRange(e.declaredRange ?? UNKNOWN, advisory.affected),
-        })),
+      declarations: uses.declarations.map((e) => ({
+        file: e.file,
+        range: e.declaredRange ?? UNKNOWN,
+        comparison: compareRange(e.declaredRange ?? UNKNOWN, advisory.affected),
+      })),
       functionEvidence: evidence(
         advisory,
-        uses.filter((e) => e.kind !== 'type'),
+        uses,
         unresolved || conflict || advisory.packageName === UNKNOWN,
       ),
     };

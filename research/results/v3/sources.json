@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "method": "394447ee4729f978e6a8ed010719c0f11b030670ab17802f347beb4aafc3dd75",
+  "observations": [
+    {
+      "project": "eslint@10.17.0",
+      "path": "eslint/lib/eslint/eslint-helpers.js",
+      "packageName": "is-glob",
+      "line": 196,
+      "column": 9,
+      "sha256": "946983d17d4bda8efc1b29d0e74e64f2c5f6f1bb197b4ccdb7afbff7942884a1",
+      "C": true,
+      "D": true
+    },
+    {
+      "project": "eslint@10.17.0",
+      "path": "eslint/lib/eslint/eslint-helpers.js",
+      "packageName": "glob-parent",
+      "line": 611,
+      "column": 39,
+      "sha256": "946983d17d4bda8efc1b29d0e74e64f2c5f6f1bb197b4ccdb7afbff7942884a1",
+      "C": true,
+      "D": true
+    },
+    {
+      "project": "glob-parent@6.0.2",
+      "path": ".pnpm/glob-parent@6.0.2/node_modules/glob-parent/index.js",
+      "packageName": "is-glob",
+      "line": 74,
+      "column": 10,
+      "sha256": "e5829e146ba7f616bdb8645e4486c5ed9bfdb11c7bb7f5b3c6eb3adae6283e33",
+      "C": false,
+      "D": true
+    },
+    {
+      "project": "is-glob@4.0.3",
+      "path": ".pnpm/is-glob@4.0.3/node_modules/is-glob/index.js",
+      "packageName": "is-extglob",
+      "line": 138,
+      "column": 7,
+      "sha256": "3d6b458efdfc6c26e196b907ca56f14ee015e7272d46e179e5b6fccfb7b99a39",
+      "C": false,
+      "D": true
+    }
+  ]
+}

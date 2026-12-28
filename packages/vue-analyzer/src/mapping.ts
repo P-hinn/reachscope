@@ -1,4 +1,4 @@
-import { decodeHTML } from 'entities';
+import { DecodingMode, EntityDecoder, htmlDecodeTree } from 'entities/decode';
 import type { MappedOffset } from '@reachscope/typescript-analyzer';
 
 interface Span {
@@ -10,23 +10,44 @@ interface Span {
   offsets?: number[];
 }
 
-/** Index UTF-16 code units after the template parser decodes character references. */
-function align(raw: string, decoded: string): number[] | undefined {
-  if (raw === decoded) return;
+// A directive attribute and an interpolation can decode the same legacy
+// entity differently. Keep only a map that reproduces the compiler's text.
+function decodedOffsets(raw: string, decoded: string, mode: DecodingMode) {
   const offsets: number[] = [];
-  let i = 0;
-  while (i < raw.length) {
-    const entity =
-      raw[i] === '&'
-        ? /^&(?:#[xX][\da-fA-F]+|#\d+|[a-zA-Z][a-zA-Z0-9]+);/.exec(raw.slice(i))?.[0]
-        : undefined;
-    const value = entity && decodeHTML(entity);
-    if (entity && value && value !== entity && decoded.startsWith(value, offsets.length)) {
-      for (let j = 0; j < value.length; j++) offsets.push(i);
-      i += entity.length;
-    } else offsets.push(i++);
+  let value = '';
+  const decoder = new EntityDecoder(htmlDecodeTree, (cp) => {
+    value += String.fromCodePoint(cp);
+  });
+  for (let i = 0; i < raw.length;) {
+    if (raw[i] === '&') {
+      value = '';
+      decoder.startEntity(mode);
+      const n = decoder.write(raw, i + 1);
+      const consumed = n < 0 ? decoder.end() : n;
+      if (consumed > 0) {
+        if (!decoded.startsWith(value, offsets.length)) return;
+        for (let j = 0; j < value.length; j++) offsets.push(i);
+        i += consumed;
+        continue;
+      }
+    }
+    if (raw[i] !== decoded[offsets.length]) return;
+    offsets.push(i++);
   }
-  return offsets;
+  if (offsets.length === decoded.length) return offsets;
+}
+
+/** Vue slices the right side of a loop in decoded units. Recover the raw slice
+ * from the complete directive, including any entities in its binding pattern. */
+export function loopRange(raw: string, decoded: string, expression: string) {
+  const start = decoded.lastIndexOf(expression);
+  if (start < 0) return;
+  const end = start + expression.length;
+  if (raw === decoded) return { offset: start, raw: expression };
+  const offsets = decodedOffsets(raw, decoded, DecodingMode.Attribute);
+  const offset = offsets?.[start];
+  if (!offsets || offset === undefined) return;
+  return { offset, raw: raw.slice(offset, offsets[end] ?? raw.length) };
 }
 
 export class SourceMap {
@@ -38,7 +59,12 @@ export class SourceMap {
   add(text: string, source: number, method: MappedOffset['method'], raw = text, component = false) {
     const start = this.text.length;
     this.text += text;
-    const offsets = component ? undefined : align(raw, text);
+    const offsets =
+      component || raw === text
+        ? undefined
+        : (decodedOffsets(raw, text, DecodingMode.Attribute) ??
+          decodedOffsets(raw, text, DecodingMode.Legacy));
+    if (!component && raw !== text && !offsets) return;
     this.#spans.push({
       start,
       end: this.text.length,

@@ -24,10 +24,19 @@
   ROADMAP.md and CHANGELOG.md. Do not claim checks on systems you have not run.
 - Keep generated dist, databases, caches, secrets and raw local scans out of Git.
   Commit reviewed schemas, the lockfile and versioned research artifacts only.
-- For changes to analyzer output, run `pnpm research:verify` and preserve previous
-  results. The separate location experiment includes an analyzer source digest.
-  Use a new version for revised methods. Do not silently refresh archived hashes.
+- For analyzer changes run `pnpm research:verify`, `pnpm research:v2:verify`
+  and `pnpm research:v3:verify`. For changes to session invalidation also run
+  `pnpm research:v3:stress`. Preserve historical results. The first two suites replay
+  a pinned reference. Before editing a still-shared file listed in
+  `research/benchmarks/reference/manifest.json`, preserve its exact listed bytes
+  at the same relative path under `research/benchmarks/reference/`.
+  Use a new version for revised methods. Never silently refresh archived hashes.
+  The current v3.1 checks pin both original and revised outputs. See ADR 8
+  for the difference between archive replay and live evaluation.
 - Exercise the built explorer with `pnpm test:explorer` when changing the UI or
-  report formats. Use `pnpm release:verify` for packaging changes. The temporary
+  report formats. Run `pnpm test:docs` for VitePress changes and recheck the
+  scoped search adapter after VitePress upgrades.
+  Use `pnpm release:verify` for packaging changes. The temporary
   consumer contains only ReachScope packages and their existing locked tooling.
+  Add `--compare-reports` for the extended workspace and offline kit comparison.
   Never point an installation command at an example or scanned project.

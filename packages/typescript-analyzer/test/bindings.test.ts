@@ -218,3 +218,75 @@ it('keeps competing star re-exports ambiguous when a checker sees only the local
   expect(r.names).toEqual(['paintbox:paint']);
   expect(r.entries.some((e) => e.state === 'UNKNOWN' && e.file === 'use.ts')).toBe(true);
 });
+
+describe('manifest ownership', () => {
+  it('resolves aliases against the nearest declaring ancestor, not a sibling with a shared prefix', () => {
+    const source = "import {open} from 'compat/client'; open()";
+    const r = scan({
+      'package.json': '{"dependencies":{"compat":"npm:@acme/root@2"}}',
+      'app/package.json': '{"devDependencies":{"compat":"npm:@acme/app@1"}}',
+      'app/src/package.json': '{"name":"@app/src"}',
+      'app/src/deep/index.ts': source,
+      'application/view.ts': source,
+      'examples/index.ts': source,
+    });
+    expect(r.names).toEqual(['@acme/app:open', '@acme/root:open', '@acme/root:open']);
+  });
+
+  it('uses an explicit npm alias even when a sibling workspace uses the alias as its package name', () => {
+    const r = scan({
+      'client/package.json': '{"dependencies":{"compat":"npm:@acme/renderer@^1"}}',
+      'client/view.ts': "import {render} from 'compat';render()",
+      'lib/package.json': '{"name":"compat","source":"index.ts"}',
+      'lib/index.ts': "export {wrong as render} from 'sibling'",
+      'demo/view.ts': "import {render} from 'compat';render()",
+    });
+    expect(r.names).toEqual(['@acme/renderer:render', 'sibling:wrong']);
+  });
+
+  it('leaves conflicting dependency identities visible without choosing one by section order', () => {
+    const r = scan({
+      'package.json':
+        '{"devDependencies":{"alias":"npm:first@1"},"dependencies":{"alias":"npm:other@1"}}',
+      'app.ts': "import {draw} from 'alias';draw()",
+    });
+    expect(r.calls).toEqual([]);
+    expect(r.diagnostics).toContainEqual(
+      expect.objectContaining({ file: 'package.json', code: 'CONFLICTING_DEPENDENCY' }),
+    );
+    expect(r.entries).toContainEqual(
+      expect.objectContaining({
+        specifier: 'alias',
+        state: 'UNKNOWN',
+        packageName: 'UNKNOWN',
+        file: 'app.ts',
+      }),
+    );
+    expect(r.entries.filter((e) => e.state === 'DEPENDENCY_DECLARED')).toHaveLength(2);
+  });
+
+  it('accepts multiple declaration sections that point at the same package', () => {
+    const r = scan({
+      'package.json':
+        '{"devDependencies":{"alias":"npm:first@1"},"peerDependencies":{"alias":"npm:first@^1"}}',
+      'app.ts': "import {draw} from 'alias'; draw()",
+    });
+    expect(r.names).toEqual(['first:draw']);
+    expect(r.diagnostics).toEqual([]);
+  });
+
+  it('does not silently choose the last workspace when local names collide', () => {
+    const r = scan({
+      'x/package.json': '{"name":"@app/ui"}',
+      'x/index.ts': "export {open} from 'first'",
+      'y/package.json': '{"name":"@app/ui"}',
+      'y/index.ts': "export {open} from 'second'",
+      'main.ts': "import {open} from '@app/ui';open()",
+    });
+    expect(r.calls).toEqual([]);
+    expect(r.diagnostics.map((d) => d.code)).toContain('AMBIGUOUS_WORKSPACE');
+    expect(r.entries).toContainEqual(
+      expect.objectContaining({ specifier: '@app/ui', state: 'UNKNOWN', file: 'main.ts' }),
+    );
+  });
+});

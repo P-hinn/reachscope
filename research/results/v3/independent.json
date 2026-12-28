@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 3,
+  "method": "394447ee4729f978e6a8ed010719c0f11b030670ab17802f347beb4aafc3dd75",
+  "rows": [
+    {
+      "project": "ajv@8.20.0",
+      "path": "ajv/lib/standalone/instance.ts",
+      "sha256": "9fa1decae4056176ce7104da136af90419078307baafaeee947740e02eb4fc82",
+      "packageName": "require-from-string",
+      "symbol": "*",
+      "line": 24,
+      "column": 12,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "ajv@8.20.0",
+      "path": "ajv/lib/compile/resolve.ts",
+      "sha256": "83fa181288f15f4be781fe8baa6735fcfee169efbf3f7710a86a50c6cac5acb5",
+      "packageName": "json-schema-traverse",
+      "symbol": "*",
+      "line": 102,
+      "column": 3,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "ajv@8.20.0",
+      "path": "ajv/lib/compile/resolve.ts",
+      "sha256": "83fa181288f15f4be781fe8baa6735fcfee169efbf3f7710a86a50c6cac5acb5",
+      "packageName": "fast-deep-equal",
+      "symbol": "*",
+      "line": 143,
+      "column": 32,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "ajv-formats@3.0.1",
+      "path": "ajv-formats/src/index.ts",
+      "sha256": "fb330a47ec7d2c8498d03078834603dab1a0689f40ca15875e6d57d740c5ff71",
+      "packageName": "ajv",
+      "symbol": "Name",
+      "line": 28,
+      "column": 22,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "ajv-formats@3.0.1",
+      "path": "ajv-formats/src/index.ts",
+      "sha256": "fb330a47ec7d2c8498d03078834603dab1a0689f40ca15875e6d57d740c5ff71",
+      "packageName": "ajv",
+      "symbol": "Name",
+      "line": 29,
+      "column": 22,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "ajv-formats@3.0.1",
+      "path": "ajv-formats/src/limit.ts",
+      "sha256": "62402e4fcb3bd9a0f4a22d2b228f1371897d47982e67ecd62950fdadb46261e6",
+      "packageName": "ajv",
+      "symbol": "KeywordCxt",
+      "line": 47,
+      "column": 22,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "ajv-formats@3.0.1",
+      "path": "ajv-formats/src/limit.ts",
+      "sha256": "62402e4fcb3bd9a0f4a22d2b228f1371897d47982e67ecd62950fdadb46261e6",
+      "packageName": "ajv",
+      "symbol": "or",
+      "line": 58,
+      "column": 9,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "ajv-formats@3.0.1",
+      "path": "ajv-formats/src/limit.ts",
+      "sha256": "62402e4fcb3bd9a0f4a22d2b228f1371897d47982e67ecd62950fdadb46261e6",
+      "packageName": "ajv",
+      "symbol": "getProperty",
+      "line": 81,
+      "column": 59,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "find-up@5.0.0",
+      "path": ".pnpm/find-up@5.0.0/node_modules/find-up/index.js",
+      "sha256": "2c5674173aa95b0d714d876f2e2f865e3c5b641d4d6dd89c6a2f0b9c8d1ed768",
+      "packageName": "locate-path",
+      "symbol": "*",
+      "line": 15,
+      "column": 11,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "find-up@5.0.0",
+      "path": ".pnpm/find-up@5.0.0/node_modules/find-up/index.js",
+      "sha256": "2c5674173aa95b0d714d876f2e2f865e3c5b641d4d6dd89c6a2f0b9c8d1ed768",
+      "packageName": "locate-path",
+      "symbol": "*",
+      "line": 20,
+      "column": 11,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "find-up@5.0.0",
+      "path": ".pnpm/find-up@5.0.0/node_modules/find-up/index.js",
+      "sha256": "2c5674173aa95b0d714d876f2e2f865e3c5b641d4d6dd89c6a2f0b9c8d1ed768",
+      "packageName": "locate-path",
+      "symbol": "sync",
+      "line": 54,
+      "column": 22,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "find-up@5.0.0",
+      "path": ".pnpm/find-up@5.0.0/node_modules/find-up/index.js",
+      "sha256": "2c5674173aa95b0d714d876f2e2f865e3c5b641d4d6dd89c6a2f0b9c8d1ed768",
+      "packageName": "locate-path",
+      "symbol": "sync",
+      "line": 59,
+      "column": 22,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    },
+    {
+      "project": "find-up@5.0.0",
+      "path": ".pnpm/find-up@5.0.0/node_modules/find-up/index.js",
+      "sha256": "2c5674173aa95b0d714d876f2e2f865e3c5b641d4d6dd89c6a2f0b9c8d1ed768",
+      "packageName": "path-exists",
+      "symbol": "*",
+      "line": 85,
+      "column": 25,
+      "expected": false,
+      "C": false,
+      "D": false,
+      "E": false,
+      "equal": true
+    },
+    {
+      "project": "find-up@5.0.0",
+      "path": ".pnpm/find-up@5.0.0/node_modules/find-up/index.js",
+      "sha256": "2c5674173aa95b0d714d876f2e2f865e3c5b641d4d6dd89c6a2f0b9c8d1ed768",
+      "packageName": "path-exists",
+      "symbol": "sync",
+      "line": 87,
+      "column": 41,
+      "expected": false,
+      "C": false,
+      "D": false,
+      "E": false,
+      "equal": true
+    },
+    {
+      "project": "locate-path@6.0.0",
+      "path": ".pnpm/locate-path@6.0.0/node_modules/locate-path/index.js",
+      "sha256": "9d4b1cac593b50b4b745ac3655c8af60a87f854fb18407fef91585d28e3a5dcb",
+      "packageName": "p-locate",
+      "symbol": "*",
+      "line": 37,
+      "column": 9,
+      "expected": true,
+      "C": true,
+      "D": true,
+      "E": true,
+      "equal": true
+    }
+  ],
+  "base": "export function read<T>(item:T):T;",
+  "evolution": [
+    {
+      "name": "removal",
+      "after": "export {};",
+      "expected": [
+        "REMOVED_EXPORT"
+      ],
+      "actual": [
+        "REMOVED_EXPORT"
+      ]
+    },
+    {
+      "name": "rename-argument",
+      "after": "export function read<T>(value:T):T;",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "constraint",
+      "after": "export function read<T extends number>(item:T):T;",
+      "expected": [
+        "GENERICS_CHANGED"
+      ],
+      "actual": [
+        "GENERICS_CHANGED"
+      ]
+    },
+    {
+      "name": "arity",
+      "after": "export function read<T>(item:T,options?:string):T;",
+      "expected": [
+        "PARAMETERS_CHANGED"
+      ],
+      "actual": [
+        "PARAMETERS_CHANGED"
+      ]
+    },
+    {
+      "name": "result",
+      "after": "export function read<T>(item:T):string;",
+      "expected": [
+        "RETURN_CHANGED"
+      ],
+      "actual": [
+        "RETURN_CHANGED"
+      ]
+    },
+    {
+      "name": "overload",
+      "after": "export function read<T>(item:T):T;export function read(item:number):boolean;",
+      "expected": [
+        "OVERLOADS_CHANGED"
+      ],
+      "actual": [
+        "OVERLOADS_CHANGED"
+      ]
+    },
+    {
+      "name": "addition",
+      "after": "export function read<T>(item:T):T;export const extra:boolean;",
+      "expected": [
+        "ADDED_EXPORT"
+      ],
+      "actual": [
+        "ADDED_EXPORT"
+      ]
+    },
+    {
+      "name": "alias",
+      "after": "declare function inner<T>(item:T):T;export {inner as read};",
+      "expected": [],
+      "actual": []
+    }
+  ]
+}

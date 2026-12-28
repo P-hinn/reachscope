@@ -1,0 +1,4693 @@
+{
+  "schemaVersion": 3,
+  "method": "362645af3ce658e4913701aa713b89af9f0129c61648c5524bedc9dc2f8f73b2",
+  "measuredAt": "2026-12-27T22:53:26.823Z",
+  "node": "v26.15.1",
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpu": "Apple M4 Pro",
+  "input": "24618efd34b5223445dcec7df83ae2459d3eea441ee2386479228ebcd517b63b",
+  "warmups": 2,
+  "repetitions": 5,
+  "rounds": 4,
+  "results": [
+    {
+      "name": "typescript-301",
+      "output": "cae584c0f46ce6006454b284a2c5bee7a110b5ef316d286970c3e5381407d53c",
+      "reference": {
+        "elapsedMs": 34.78456250000022,
+        "heapBytes": 157980888,
+        "rssBytes": 491274240
+      },
+      "current": {
+        "elapsedMs": 25.48372949999998,
+        "heapBytes": 151137028,
+        "rssBytes": 439631872
+      }
+    },
+    {
+      "name": "vue-120",
+      "output": "e684f5d1c26101f488485281a3fc5ea11bd1ded436ee33dec9aac05896375ec8",
+      "reference": {
+        "elapsedMs": 17.11087499999985,
+        "heapBytes": 158494612,
+        "rssBytes": 491274240
+      },
+      "current": {
+        "elapsedMs": 7.187166500000103,
+        "heapBytes": 160779028,
+        "rssBytes": 439631872
+      }
+    },
+    {
+      "name": "workspace-32",
+      "output": "e39aa3af3fa6eed8162bf8d52eabc4849fdefba52f17321bb80ba123863e7584",
+      "reference": {
+        "elapsedMs": 162.90391649999992,
+        "heapBytes": 127872392,
+        "rssBytes": 491282432
+      },
+      "current": {
+        "elapsedMs": 53.04108350000001,
+        "heapBytes": 165939268,
+        "rssBytes": 439664640
+      }
+    },
+    {
+      "name": "configured-64",
+      "output": "122c1c35209636a41b3d31d30e06d78474d078fb93257558ce61627f07b652c1",
+      "reference": {
+        "elapsedMs": 473.80381250000073,
+        "heapBytes": 136765508,
+        "rssBytes": 491765760
+      },
+      "current": {
+        "elapsedMs": 45.347811999999976,
+        "heapBytes": 178304872,
+        "rssBytes": 440205312
+      }
+    },
+    {
+      "name": "graph-1201",
+      "output": "e3895f9627ad4af5977d3198475527e10885d68f306cec960753ff4d54c04088",
+      "reference": {
+        "elapsedMs": 42.00795850000031,
+        "heapBytes": 130275616,
+        "rssBytes": 492167168
+      },
+      "current": {
+        "elapsedMs": 1.8112089999998489,
+        "heapBytes": 183416784,
+        "rssBytes": 440205312
+      }
+    },
+    {
+      "name": "evidence-1000",
+      "output": "883a2cde48b430c6d866ff946fa3f9c27b9b1477f7baffce1adad935bb354b52",
+      "reference": {
+        "elapsedMs": 13.199812500000007,
+        "heapBytes": 139713452,
+        "rssBytes": 492167168
+      },
+      "current": {
+        "elapsedMs": 2.702646000000186,
+        "heapBytes": 167780184,
+        "rssBytes": 440213504
+      }
+    },
+    {
+      "name": "surface-1000",
+      "output": "1bbf054bf8e124f0e42330d45fe938c5ba633917a075575df95018cb3397016f",
+      "reference": {
+        "elapsedMs": 3.2896880000002966,
+        "heapBytes": 145857208,
+        "rssBytes": 492339200
+      },
+      "current": {
+        "elapsedMs": 3.727270500000145,
+        "heapBytes": 176797644,
+        "rssBytes": 442580992
+      }
+    },
+    {
+      "name": "review-1000",
+      "output": "f47fad87a7446090402df8a6be21fb68a6f2981190eef676167c7c3a54642397",
+      "reference": {
+        "elapsedMs": 26.50006250000024,
+        "heapBytes": 144900940,
+        "rssBytes": 492339200
+      },
+      "current": {
+        "elapsedMs": 0.6925625000001219,
+        "heapBytes": 178435136,
+        "rssBytes": 442580992
+      }
+    },
+    {
+      "name": "cold-500",
+      "output": "e9ffe66a8c512bbd9527706091d513db3ea9ca3a2ec7a72e43033711123d5862",
+      "reference": {
+        "elapsedMs": 207.10835399999974,
+        "heapBytes": 147145596,
+        "rssBytes": 491438080
+      },
+      "current": {
+        "elapsedMs": 31.91529150000008,
+        "heapBytes": 175004636,
+        "rssBytes": 441049088
+      }
+    },
+    {
+      "name": "edit-500",
+      "output": "70870097e70773c8d8238e983929f39c614fdf2ca646ddfbb09fd7a913b6ecee",
+      "reference": {
+        "elapsedMs": 9.631333500000437,
+        "heapBytes": 141365844,
+        "rssBytes": 491438080
+      },
+      "current": {
+        "elapsedMs": 2.810707999999977,
+        "heapBytes": 167950536,
+        "rssBytes": 441049088
+      }
+    },
+    {
+      "name": "unchanged-500",
+      "output": "70870097e70773c8d8238e983929f39c614fdf2ca646ddfbb09fd7a913b6ecee",
+      "reference": {
+        "elapsedMs": 6.7865205000000515,
+        "heapBytes": 143335288,
+        "rssBytes": 491438080
+      },
+      "current": {
+        "elapsedMs": 1.1617709999999306,
+        "heapBytes": 169762052,
+        "rssBytes": 441049088
+      }
+    },
+    {
+      "name": "full-500",
+      "output": "70870097e70773c8d8238e983929f39c614fdf2ca646ddfbb09fd7a913b6ecee",
+      "reference": {
+        "elapsedMs": 59.30570850000004,
+        "heapBytes": 148718820,
+        "rssBytes": 491438080
+      },
+      "current": {
+        "elapsedMs": 30.350062499999922,
+        "heapBytes": 178083356,
+        "rssBytes": 441204736
+      }
+    },
+    {
+      "name": "import-500",
+      "output": "2141a8680973bf0a6e65e4d423587bb1a0a24dcb9c5d7130111e9fdc72bad2d1",
+      "reference": {
+        "elapsedMs": 32.194457999999486,
+        "heapBytes": 151530116,
+        "rssBytes": 491438080
+      },
+      "current": {
+        "elapsedMs": 20.42864600000007,
+        "heapBytes": 186694236,
+        "rssBytes": 441999360
+      }
+    },
+    {
+      "name": "stats-500",
+      "output": "4e6462a7cb9811b0ad55df7b4046f513accbc42bb52add6356f1f7b011550116",
+      "reference": {
+        "elapsedMs": 29.869708000000173,
+        "heapBytes": 159280936,
+        "rssBytes": 491454464
+      },
+      "current": {
+        "elapsedMs": 19.533895499999858,
+        "heapBytes": 180249704,
+        "rssBytes": 442007552
+      }
+    }
+  ],
+  "samples": [
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 40.222541999999976,
+      "heapBytes": 108195672,
+      "rssBytes": 478445568
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 18.583999999999833,
+      "heapBytes": 109204352,
+      "rssBytes": 478756864
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 165.28891599999997,
+      "heapBytes": 128481848,
+      "rssBytes": 478871552
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 471.9334170000002,
+      "heapBytes": 154288568,
+      "rssBytes": 480509952
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 41.91304200000013,
+      "heapBytes": 130981240,
+      "rssBytes": 480526336
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 12.731083000000126,
+      "heapBytes": 140417272,
+      "rssBytes": 480526336
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.4957079999999223,
+      "heapBytes": 146551064,
+      "rssBytes": 481542144
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 26.30645900000036,
+      "heapBytes": 152086360,
+      "rssBytes": 481542144
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 208.74512499999992,
+      "heapBytes": 157203160,
+      "rssBytes": 486866944
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 9.81491700000015,
+      "heapBytes": 158056312,
+      "rssBytes": 486866944
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 6.417625000000044,
+      "heapBytes": 169428144,
+      "rssBytes": 486866944
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 56.69466700000021,
+      "heapBytes": 179382360,
+      "rssBytes": 486866944
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 32.19508299999961,
+      "heapBytes": 191423632,
+      "rssBytes": 486866944
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 30.60924999999952,
+      "heapBytes": 198849256,
+      "rssBytes": 486866944
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 33.77087500000016,
+      "heapBytes": 190682984,
+      "rssBytes": 486916096
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 15.853665999999976,
+      "heapBytes": 191696320,
+      "rssBytes": 486948864
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 157.98850000000039,
+      "heapBytes": 206353928,
+      "rssBytes": 487178240
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 463.4368749999994,
+      "heapBytes": 230908320,
+      "rssBytes": 488570880
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 41.43775000000005,
+      "heapBytes": 235603784,
+      "rssBytes": 489357312
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 13.19891699999971,
+      "heapBytes": 244993504,
+      "rssBytes": 489357312
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.089042000000518,
+      "heapBytes": 251078016,
+      "rssBytes": 490323968
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 26.378249999999753,
+      "heapBytes": 256503216,
+      "rssBytes": 490323968
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 198.91512500000044,
+      "heapBytes": 71286056,
+      "rssBytes": 489668608
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 9.727750000000015,
+      "heapBytes": 65028344,
+      "rssBytes": 489684992
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 6.947250000000167,
+      "heapBytes": 76427704,
+      "rssBytes": 489684992
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 65.78083400000014,
+      "heapBytes": 93155880,
+      "rssBytes": 489701376
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 32.70741700000053,
+      "heapBytes": 107955976,
+      "rssBytes": 489734144
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 29.83520800000042,
+      "heapBytes": 83121896,
+      "rssBytes": 489734144
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 34.61662500000057,
+      "heapBytes": 103853816,
+      "rssBytes": 489783296
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 17.112500000000182,
+      "heapBytes": 105378208,
+      "rssBytes": 489816064
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 162.90020800000002,
+      "heapBytes": 120184624,
+      "rssBytes": 489816064
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 459.5572080000002,
+      "heapBytes": 146788920,
+      "rssBytes": 491241472
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 41.56429200000002,
+      "heapBytes": 153166512,
+      "rssBytes": 491241472
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 13.007250000000568,
+      "heapBytes": 162602728,
+      "rssBytes": 491241472
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.2571250000000873,
+      "heapBytes": 168698192,
+      "rssBytes": 491241472
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 25.879667000000154,
+      "heapBytes": 142148296,
+      "rssBytes": 491241472
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 195.10954200000015,
+      "heapBytes": 187659504,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 12.408250000000407,
+      "heapBytes": 190717016,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 6.4515420000007,
+      "heapBytes": 202030152,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 54.755333000000064,
+      "heapBytes": 210967152,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 32.19383299999936,
+      "heapBytes": 224129000,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 30.09533400000055,
+      "heapBytes": 231496168,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 30.717709000000468,
+      "heapBytes": 220708016,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 14.781208000000333,
+      "heapBytes": 222021304,
+      "rssBytes": 491257856
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 166.33108299999913,
+      "heapBytes": 61817512,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 457.91704200000004,
+      "heapBytes": 86932232,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 42.2235840000003,
+      "heapBytes": 91582312,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 13.272125000000415,
+      "heapBytes": 101100832,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.0758749999995416,
+      "heapBytes": 107197424,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 26.396292000000358,
+      "heapBytes": 112688736,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 198.67795800000022,
+      "heapBytes": 129398064,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 9.61645900000076,
+      "heapBytes": 128797864,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 6.9712499999996,
+      "heapBytes": 140128912,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 59.5864160000001,
+      "heapBytes": 147176472,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 31.329915999999685,
+      "heapBytes": 159603192,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 29.06024999999954,
+      "heapBytes": 166613600,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 32.658957999999984,
+      "heapBytes": 160156376,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 15.735792000000401,
+      "heapBytes": 159921600,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 157.15187500000047,
+      "heapBytes": 203525344,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 456.60925000000043,
+      "heapBytes": 198778792,
+      "rssBytes": 492535808
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 40.191624999999476,
+      "heapBytes": 202301824,
+      "rssBytes": 492535808
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 13.256000000000313,
+      "heapBytes": 211738480,
+      "rssBytes": 492535808
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.546957999999904,
+      "heapBytes": 217846352,
+      "rssBytes": 492535808
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 26.134166999999252,
+      "heapBytes": 223314416,
+      "rssBytes": 492535808
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 196.68483399999968,
+      "heapBytes": 49111296,
+      "rssBytes": 492748800
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 8.499500000001717,
+      "heapBytes": 61674144,
+      "rssBytes": 492765184
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 6.70416699999987,
+      "heapBytes": 72982888,
+      "rssBytes": 492765184
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 53.24004199999945,
+      "heapBytes": 73413168,
+      "rssBytes": 493191168
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 32.02287499999875,
+      "heapBytes": 84747496,
+      "rssBytes": 493191168
+    },
+    {
+      "variant": "reference",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 29.456499999998414,
+      "heapBytes": 92078992,
+      "rssBytes": 493191168
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 27.04712500000005,
+      "heapBytes": 151264448,
+      "rssBytes": 361201664
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 7.298249999999825,
+      "heapBytes": 160906600,
+      "rssBytes": 361594880
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 57.52354199999991,
+      "heapBytes": 165108752,
+      "rssBytes": 375111680
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 46.980833000000075,
+      "heapBytes": 178169176,
+      "rssBytes": 381583360
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 1.8641249999998308,
+      "heapBytes": 183301304,
+      "rssBytes": 381599744
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 3.5774579999999787,
+      "heapBytes": 167667824,
+      "rssBytes": 389496832
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.563625000000002,
+      "heapBytes": 176681624,
+      "rssBytes": 389742592
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 0.6230840000000626,
+      "heapBytes": 178348320,
+      "rssBytes": 389742592
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 33.48266699999999,
+      "heapBytes": 192471072,
+      "rssBytes": 392282112
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 4.225500000000011,
+      "heapBytes": 173592696,
+      "rssBytes": 399376384
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 1.2006249999999454,
+      "heapBytes": 175696528,
+      "rssBytes": 399376384
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 32.55820900000003,
+      "heapBytes": 188118832,
+      "rssBytes": 402145280
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 20.001125000000002,
+      "heapBytes": 207184624,
+      "rssBytes": 408305664
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 19.40433299999995,
+      "heapBytes": 193150848,
+      "rssBytes": 412123136
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 26.531749999999874,
+      "heapBytes": 196032688,
+      "rssBytes": 413827072
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 7.234666000000061,
+      "heapBytes": 205497824,
+      "rssBytes": 414040064
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 53.90466699999979,
+      "heapBytes": 207474336,
+      "rssBytes": 428933120
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 47.26645800000006,
+      "heapBytes": 219582384,
+      "rssBytes": 434700288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 1.6688749999998436,
+      "heapBytes": 224382096,
+      "rssBytes": 434700288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 2.504957999999988,
+      "heapBytes": 234144952,
+      "rssBytes": 434716672
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 5.63474999999994,
+      "heapBytes": 216376792,
+      "rssBytes": 442548224
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 0.9129169999998794,
+      "heapBytes": 217966400,
+      "rssBytes": 442548224
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 39.87029200000006,
+      "heapBytes": 64983568,
+      "rssBytes": 437600256
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 3.109959000000117,
+      "heapBytes": 70190016,
+      "rssBytes": 437600256
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 1.181374999999889,
+      "heapBytes": 72270680,
+      "rssBytes": 438009856
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 34.071957999999995,
+      "heapBytes": 86729680,
+      "rssBytes": 439042048
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 21.629290999999967,
+      "heapBytes": 77675808,
+      "rssBytes": 439091200
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 19.955791999999974,
+      "heapBytes": 95374528,
+      "rssBytes": 439091200
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 25.985957999999982,
+      "heapBytes": 96602408,
+      "rssBytes": 439091200
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 7.917042000000038,
+      "heapBytes": 79528576,
+      "rssBytes": 439091200
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 53.07445900000016,
+      "heapBytes": 108654008,
+      "rssBytes": 439091200
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 43.472749999999905,
+      "heapBytes": 117871616,
+      "rssBytes": 439353344
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 1.8768330000000333,
+      "heapBytes": 122743864,
+      "rssBytes": 439353344
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 3.568584000000101,
+      "heapBytes": 107879176,
+      "rssBytes": 439353344
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.6634999999998854,
+      "heapBytes": 116857888,
+      "rssBytes": 439353344
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 0.6899590000000444,
+      "heapBytes": 118445856,
+      "rssBytes": 439353344
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 31.101499999999987,
+      "heapBytes": 131136744,
+      "rssBytes": 440107008
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 2.6389999999998963,
+      "heapBytes": 136073672,
+      "rssBytes": 440107008
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 2.0494169999999485,
+      "heapBytes": 112707704,
+      "rssBytes": 440107008
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 30.675500000000056,
+      "heapBytes": 124069256,
+      "rssBytes": 441335808
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 20.54599999999982,
+      "heapBytes": 143791328,
+      "rssBytes": 441368576
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 19.787667000000056,
+      "heapBytes": 127568000,
+      "rssBytes": 441368576
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 24.29879200000005,
+      "heapBytes": 129281416,
+      "rssBytes": 441368576
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 6.536833000000115,
+      "heapBytes": 138392272,
+      "rssBytes": 441368576
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 50.29812500000003,
+      "heapBytes": 166743016,
+      "rssBytes": 441384960
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 43.645958000000064,
+      "heapBytes": 172283360,
+      "rssBytes": 441401344
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 3.0077920000001086,
+      "heapBytes": 151695160,
+      "rssBytes": 441450496
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 2.6635000000001128,
+      "heapBytes": 161493816,
+      "rssBytes": 441450496
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.559750000000122,
+      "heapBytes": 170474720,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 0.6831250000000182,
+      "heapBytes": 172089992,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 29.93820800000003,
+      "heapBytes": 184231104,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 2.640584000000217,
+      "heapBytes": 163888152,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 1.1578749999998763,
+      "heapBytes": 165699912,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 27.718917000000147,
+      "heapBytes": 178192072,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 19.7990420000001,
+      "heapBytes": 196541664,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 20.215999999999894,
+      "heapBytes": 180353456,
+      "rssBytes": 442613760
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "typescript-301",
+      "elapsedMs": 23.16733299999987,
+      "heapBytes": 181840480,
+      "rssBytes": 442630144
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "vue-120",
+      "elapsedMs": 6.099500000000262,
+      "heapBytes": 190904696,
+      "rssBytes": 442630144
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "workspace-32",
+      "elapsedMs": 50.131624999999985,
+      "heapBytes": 191125104,
+      "rssBytes": 442630144
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "configured-64",
+      "elapsedMs": 43.15345800000023,
+      "heapBytes": 199406576,
+      "rssBytes": 443990016
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "graph-1201",
+      "elapsedMs": 1.5968330000000606,
+      "heapBytes": 204203688,
+      "rssBytes": 443990016
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "evidence-1000",
+      "elapsedMs": 2.724417000000358,
+      "heapBytes": 214005792,
+      "rssBytes": 443990016
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "surface-1000",
+      "elapsedMs": 3.7220000000002074,
+      "heapBytes": 222954816,
+      "rssBytes": 444940288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "review-1000",
+      "elapsedMs": 0.6936250000003383,
+      "heapBytes": 224543304,
+      "rssBytes": 444940288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "cold-500",
+      "elapsedMs": 29.320874999999887,
+      "heapBytes": 210096616,
+      "rssBytes": 444940288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "edit-500",
+      "elapsedMs": 2.5383750000000873,
+      "heapBytes": 215045408,
+      "rssBytes": 444940288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "unchanged-500",
+      "elapsedMs": 1.063415999999961,
+      "heapBytes": 216856912,
+      "rssBytes": 444940288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "full-500",
+      "elapsedMs": 25.88904199999979,
+      "heapBytes": 230096184,
+      "rssBytes": 444940288
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "import-500",
+      "elapsedMs": 20.002917000000252,
+      "heapBytes": 219315736,
+      "rssBytes": 450560000
+    },
+    {
+      "variant": "current",
+      "round": 1,
+      "name": "stats-500",
+      "elapsedMs": 18.683457999999973,
+      "heapBytes": 235177200,
+      "rssBytes": 452886528
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 26.67445799999996,
+      "heapBytes": 152171600,
+      "rssBytes": 361725952
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 8.251415999999836,
+      "heapBytes": 161831152,
+      "rssBytes": 362119168
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 57.034208000000035,
+      "heapBytes": 166520440,
+      "rssBytes": 375685120
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 47.42945800000007,
+      "heapBytes": 179553088,
+      "rssBytes": 382042112
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 1.8597089999998389,
+      "heapBytes": 184628728,
+      "rssBytes": 382042112
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 3.6142500000000837,
+      "heapBytes": 169088352,
+      "rssBytes": 390070272
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.5095839999999043,
+      "heapBytes": 178155592,
+      "rssBytes": 390332416
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 0.6275410000000647,
+      "heapBytes": 179851064,
+      "rssBytes": 390332416
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 34.35333400000013,
+      "heapBytes": 193870496,
+      "rssBytes": 392822784
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 4.365332999999964,
+      "heapBytes": 175015720,
+      "rssBytes": 399900672
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 1.1872500000001764,
+      "heapBytes": 177109192,
+      "rssBytes": 399900672
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 30.084957999999915,
+      "heapBytes": 189601728,
+      "rssBytes": 402685952
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 19.851457999999866,
+      "heapBytes": 208633664,
+      "rssBytes": 408813568
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 19.268499999999904,
+      "heapBytes": 194676528,
+      "rssBytes": 412680192
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 24.637833999999884,
+      "heapBytes": 197561688,
+      "rssBytes": 414351360
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 7.029166000000032,
+      "heapBytes": 207033408,
+      "rssBytes": 414515200
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 53.007707999999866,
+      "heapBytes": 209176464,
+      "rssBytes": 429391872
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 47.482750000000124,
+      "heapBytes": 221134248,
+      "rssBytes": 434978816
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 1.6965419999999085,
+      "heapBytes": 225933960,
+      "rssBytes": 434978816
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 2.5431670000000395,
+      "heapBytes": 235696816,
+      "rssBytes": 434978816
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 6.091499999999996,
+      "heapBytes": 217845024,
+      "rssBytes": 442990592
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 0.9097500000000309,
+      "heapBytes": 219432968,
+      "rssBytes": 443056128
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 39.71120799999994,
+      "heapBytes": 65430792,
+      "rssBytes": 437927936
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 3.217292000000043,
+      "heapBytes": 70661568,
+      "rssBytes": 437927936
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 1.2374999999999545,
+      "heapBytes": 72742520,
+      "rssBytes": 438337536
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 32.24883399999999,
+      "heapBytes": 87130072,
+      "rssBytes": 439156736
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 20.733875000000126,
+      "heapBytes": 78125960,
+      "rssBytes": 439205888
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 19.29383299999995,
+      "heapBytes": 94581624,
+      "rssBytes": 439205888
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 25.364833999999973,
+      "heapBytes": 96326016,
+      "rssBytes": 439205888
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 7.037166999999954,
+      "heapBytes": 105704328,
+      "rssBytes": 439205888
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 55.204750000000104,
+      "heapBytes": 108426832,
+      "rssBytes": 439255040
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 46.47370799999999,
+      "heapBytes": 118043616,
+      "rssBytes": 439304192
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 1.9201250000000982,
+      "heapBytes": 122867192,
+      "rssBytes": 439304192
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 3.5924170000000686,
+      "heapBytes": 108327512,
+      "rssBytes": 439304192
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.7128750000001673,
+      "heapBytes": 117311008,
+      "rssBytes": 439304192
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 0.7007499999999709,
+      "heapBytes": 118898888,
+      "rssBytes": 439304192
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 30.70012500000007,
+      "heapBytes": 131825744,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 3.5633750000001783,
+      "heapBytes": 112517800,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 1.0917500000000473,
+      "heapBytes": 114329344,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 30.61516699999993,
+      "heapBytes": 125426464,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 20.923915999999963,
+      "heapBytes": 143950728,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 21.111666999999898,
+      "heapBytes": 127711840,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 25.86674999999991,
+      "heapBytes": 129506992,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 6.508417000000009,
+      "heapBytes": 138632328,
+      "rssBytes": 440057856
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 51.27083400000015,
+      "heapBytes": 140462792,
+      "rssBytes": 440074240
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 44.5430409999999,
+      "heapBytes": 149315448,
+      "rssBytes": 440074240
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 1.7348750000001019,
+      "heapBytes": 154119344,
+      "rssBytes": 440074240
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 2.547333000000208,
+      "heapBytes": 163912840,
+      "rssBytes": 440074240
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.735875000000078,
+      "heapBytes": 172893744,
+      "rssBytes": 441024512
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 0.6914999999999054,
+      "heapBytes": 174509016,
+      "rssBytes": 441024512
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 31.549375000000055,
+      "heapBytes": 160260240,
+      "rssBytes": 441024512
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 2.5831670000002305,
+      "heapBytes": 165191856,
+      "rssBytes": 441024512
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 1.069833000000017,
+      "heapBytes": 167003360,
+      "rssBytes": 441024512
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 27.10570800000005,
+      "heapBytes": 180130056,
+      "rssBytes": 441024512
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 20.52345800000012,
+      "heapBytes": 169028464,
+      "rssBytes": 441057280
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 19.315250000000106,
+      "heapBytes": 184847720,
+      "rssBytes": 441057280
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 21.783957999999984,
+      "heapBytes": 185925920,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 6.02966699999979,
+      "heapBytes": 194992536,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 48.53200000000015,
+      "heapBytes": 195300216,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 41.6527500000002,
+      "heapBytes": 203048256,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 1.6969159999998737,
+      "heapBytes": 207845472,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 2.5789159999999356,
+      "heapBytes": 217633336,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.9899999999997817,
+      "heapBytes": 226600352,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 1.499749999999949,
+      "heapBytes": 200708088,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 30.769124999999804,
+      "heapBytes": 214236200,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 2.707249999999931,
+      "heapBytes": 219167824,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 1.1082080000001042,
+      "heapBytes": 220983480,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 26.501459000000068,
+      "heapBytes": 233455248,
+      "rssBytes": 441073664
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 20.816957999999886,
+      "heapBytes": 222689344,
+      "rssBytes": 446103552
+    },
+    {
+      "variant": "current",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 19.21816600000011,
+      "heapBytes": 238648992,
+      "rssBytes": 448348160
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 47.415707999999995,
+      "heapBytes": 80101640,
+      "rssBytes": 481361920
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 17.59474999999975,
+      "heapBytes": 105778712,
+      "rssBytes": 481624064
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 171.10620800000015,
+      "heapBytes": 126767192,
+      "rssBytes": 481656832
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 489.30462499999976,
+      "heapBytes": 125974280,
+      "rssBytes": 483000320
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 42.7182499999999,
+      "heapBytes": 129569992,
+      "rssBytes": 483000320
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 13.487125000000106,
+      "heapBytes": 139009632,
+      "rssBytes": 483000320
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.3426250000002256,
+      "heapBytes": 145163352,
+      "rssBytes": 483393536
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 26.03254199999992,
+      "heapBytes": 150628352,
+      "rssBytes": 483393536
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 220.2478329999999,
+      "heapBytes": 173471280,
+      "rssBytes": 481230848
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 10.474083999999948,
+      "heapBytes": 175718048,
+      "rssBytes": 481247232
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 6.476791999999932,
+      "heapBytes": 187307440,
+      "rssBytes": 481247232
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 59.42833300000029,
+      "heapBytes": 198041536,
+      "rssBytes": 481247232
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 34.67683399999987,
+      "heapBytes": 212026576,
+      "rssBytes": 481263616
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 33.371083,
+      "heapBytes": 187651840,
+      "rssBytes": 481280000
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 40.30749999999989,
+      "heapBytes": 209141328,
+      "rssBytes": 481296384
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 16.412458000000242,
+      "heapBytes": 210558312,
+      "rssBytes": 481296384
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 161.4593749999999,
+      "heapBytes": 225633968,
+      "rssBytes": 481296384
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 486.0466669999996,
+      "heapBytes": 59179336,
+      "rssBytes": 480559104
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 42.102875000000495,
+      "heapBytes": 63524168,
+      "rssBytes": 480559104
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 13.045750000000226,
+      "heapBytes": 73093040,
+      "rssBytes": 480559104
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.311916999999994,
+      "heapBytes": 79240304,
+      "rssBytes": 481607680
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 26.549582999999984,
+      "heapBytes": 84652704,
+      "rssBytes": 481607680
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 243.8408330000002,
+      "heapBytes": 123436600,
+      "rssBytes": 480608256
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 8.113374999999905,
+      "heapBytes": 126331904,
+      "rssBytes": 480608256
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 7.986291999999594,
+      "heapBytes": 118122304,
+      "rssBytes": 480608256
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 65.41291600000022,
+      "heapBytes": 150261168,
+      "rssBytes": 480608256
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 32.02812499999982,
+      "heapBytes": 134568416,
+      "rssBytes": 480608256
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 28.762375000000247,
+      "heapBytes": 140266072,
+      "rssBytes": 480608256
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 43.145542000000205,
+      "heapBytes": 160725520,
+      "rssBytes": 480690176
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 20.24633300000005,
+      "heapBytes": 161471024,
+      "rssBytes": 480690176
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 173.4072500000002,
+      "heapBytes": 179437512,
+      "rssBytes": 480690176
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 480.24816699999974,
+      "heapBytes": 204446688,
+      "rssBytes": 480772096
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 48.323875000000044,
+      "heapBytes": 213784440,
+      "rssBytes": 480772096
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 12.9497080000001,
+      "heapBytes": 190269104,
+      "rssBytes": 480772096
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.2312080000001515,
+      "heapBytes": 196405744,
+      "rssBytes": 480772096
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 26.514500000000226,
+      "heapBytes": 201950896,
+      "rssBytes": 480772096
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 213.448042,
+      "heapBytes": 237709336,
+      "rssBytes": 480854016
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 8.759291999999732,
+      "heapBytes": 57391152,
+      "rssBytes": 480591872
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 6.262666999999965,
+      "heapBytes": 68712392,
+      "rssBytes": 480591872
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 55.28875000000062,
+      "heapBytes": 71109208,
+      "rssBytes": 481001472
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 31.64099999999962,
+      "heapBytes": 82853768,
+      "rssBytes": 481001472
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 30.17845799999941,
+      "heapBytes": 90183448,
+      "rssBytes": 481001472
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 34.59058400000049,
+      "heapBytes": 83539552,
+      "rssBytes": 481050624
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 15.04358400000001,
+      "heapBytes": 83690848,
+      "rssBytes": 481050624
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 161.7795419999993,
+      "heapBytes": 98066544,
+      "rssBytes": 481099776
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 483.61212499999965,
+      "heapBytes": 123273176,
+      "rssBytes": 481116160
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 41.264250000000175,
+      "heapBytes": 127728400,
+      "rssBytes": 481116160
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 13.093417000000045,
+      "heapBytes": 137107624,
+      "rssBytes": 481116160
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 3.317041999999674,
+      "heapBytes": 143251968,
+      "rssBytes": 481116160
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 26.74279200000001,
+      "heapBytes": 148753280,
+      "rssBytes": 481132544
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 233.03570800000034,
+      "heapBytes": 181394200,
+      "rssBytes": 481525760
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 9.884917000000314,
+      "heapBytes": 181400872,
+      "rssBytes": 481525760
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 6.827333000000181,
+      "heapBytes": 192710136,
+      "rssBytes": 481525760
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 64.59462500000063,
+      "heapBytes": 201693304,
+      "rssBytes": 481542144
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 33.68262499999946,
+      "heapBytes": 214921392,
+      "rssBytes": 481591296
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 29.946917000000212,
+      "heapBytes": 220453576,
+      "rssBytes": 481591296
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "typescript-301",
+      "elapsedMs": 80.1011669999998,
+      "heapBytes": 213054888,
+      "rssBytes": 481705984
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "vue-120",
+      "elapsedMs": 18.159749999999804,
+      "heapBytes": 213374824,
+      "rssBytes": 481738752
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "workspace-32",
+      "elapsedMs": 208.44145800000024,
+      "heapBytes": 53805472,
+      "rssBytes": 481787904
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "configured-64",
+      "elapsedMs": 471.15408299999945,
+      "heapBytes": 79671768,
+      "rssBytes": 481787904
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "graph-1201",
+      "elapsedMs": 85.62191600000006,
+      "heapBytes": 84569528,
+      "rssBytes": 480804864
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "evidence-1000",
+      "elapsedMs": 13.200708000000304,
+      "heapBytes": 94020856,
+      "rssBytes": 480804864
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "surface-1000",
+      "elapsedMs": 4.089124999998603,
+      "heapBytes": 100172104,
+      "rssBytes": 480804864
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "review-1000",
+      "elapsedMs": 28.23516700000073,
+      "heapBytes": 105739992,
+      "rssBytes": 475152384
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "cold-500",
+      "elapsedMs": 200.31516700000066,
+      "heapBytes": 116836472,
+      "rssBytes": 473497600
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "edit-500",
+      "elapsedMs": 9.646208000000115,
+      "heapBytes": 114669640,
+      "rssBytes": 473497600
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "unchanged-500",
+      "elapsedMs": 6.7068749999998545,
+      "heapBytes": 125979296,
+      "rssBytes": 473497600
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "full-500",
+      "elapsedMs": 53.956749999999374,
+      "heapBytes": 134467816,
+      "rssBytes": 470908928
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "import-500",
+      "elapsedMs": 32.3638749999991,
+      "heapBytes": 145638592,
+      "rssBytes": 470908928
+    },
+    {
+      "variant": "reference",
+      "round": 2,
+      "name": "stats-500",
+      "elapsedMs": 29.955167000000074,
+      "heapBytes": 153864152,
+      "rssBytes": 470908928
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 41.79558300000008,
+      "heapBytes": 73372688,
+      "rssBytes": 490422272
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 19.33595800000012,
+      "heapBytes": 99255592,
+      "rssBytes": 490717184
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 170.70125000000007,
+      "heapBytes": 119721624,
+      "rssBytes": 490733568
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 497.07325000000037,
+      "heapBytes": 117547816,
+      "rssBytes": 492126208
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 42.607416000000285,
+      "heapBytes": 121068304,
+      "rssBytes": 492142592
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 13.236666000000241,
+      "heapBytes": 130508104,
+      "rssBytes": 492142592
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.4684579999998277,
+      "heapBytes": 136617416,
+      "rssBytes": 492142592
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 26.80966699999999,
+      "heapBytes": 142092896,
+      "rssBytes": 492142592
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 195.59104100000013,
+      "heapBytes": 122797784,
+      "rssBytes": 510984192
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 9.54800000000023,
+      "heapBytes": 122933480,
+      "rssBytes": 510984192
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 6.775000000000091,
+      "heapBytes": 134182448,
+      "rssBytes": 510984192
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 57.56858300000022,
+      "heapBytes": 144922984,
+      "rssBytes": 510984192
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 32.883583000000726,
+      "heapBytes": 157421640,
+      "rssBytes": 511000576
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 30.498125000000073,
+      "heapBytes": 164766032,
+      "rssBytes": 511016960
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 32.19799999999941,
+      "heapBytes": 155805400,
+      "rssBytes": 511033344
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 15.886792000000241,
+      "heapBytes": 157067624,
+      "rssBytes": 511033344
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 158.76208299999962,
+      "heapBytes": 171366472,
+      "rssBytes": 511033344
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 474.4617500000004,
+      "heapBytes": 196159032,
+      "rssBytes": 511328256
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 41.701874999999745,
+      "heapBytes": 201235224,
+      "rssBytes": 512114688
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 13.127666000000318,
+      "heapBytes": 210633744,
+      "rssBytes": 512114688
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.1564999999991414,
+      "heapBytes": 216710072,
+      "rssBytes": 513081344
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 26.485625000000255,
+      "heapBytes": 222260224,
+      "rssBytes": 513081344
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 203.23691700000018,
+      "heapBytes": 237583952,
+      "rssBytes": 512442368
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 9.91570799999954,
+      "heapBytes": 239635984,
+      "rssBytes": 512442368
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 6.798041000000012,
+      "heapBytes": 250874272,
+      "rssBytes": 512442368
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 82.16004200000043,
+      "heapBytes": 71298592,
+      "rssBytes": 512180224
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 32.68858399999954,
+      "heapBytes": 84861896,
+      "rssBytes": 512180224
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 29.851916999999958,
+      "heapBytes": 91714704,
+      "rssBytes": 512180224
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 40.06379199999992,
+      "heapBytes": 83758256,
+      "rssBytes": 512180224
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 18.059666999999536,
+      "heapBytes": 85167800,
+      "rssBytes": 512180224
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 165.9927090000001,
+      "heapBytes": 100287256,
+      "rssBytes": 512180224
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 489.95400000000063,
+      "heapBytes": 126742096,
+      "rssBytes": 513818624
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 40.933790999999474,
+      "heapBytes": 132600936,
+      "rssBytes": 513818624
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 13.06183300000066,
+      "heapBytes": 142046504,
+      "rssBytes": 513818624
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.267459000000599,
+      "heapBytes": 148176488,
+      "rssBytes": 513818624
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 26.530291999999463,
+      "heapBytes": 121204640,
+      "rssBytes": 513818624
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 216.8352500000001,
+      "heapBytes": 175657928,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 15.485792000000401,
+      "heapBytes": 178136048,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 6.5841669999999795,
+      "heapBytes": 189110584,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 59.93970900000022,
+      "heapBytes": 199335760,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 32.39520799999991,
+      "heapBytes": 213086760,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 30.750167000000147,
+      "heapBytes": 188801656,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 32.74504200000047,
+      "heapBytes": 209835944,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 15.354457999999795,
+      "heapBytes": 211176504,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 160.94637500000044,
+      "heapBytes": 225315736,
+      "rssBytes": 513835008
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 485.87937500000044,
+      "heapBytes": 88366392,
+      "rssBytes": 514588672
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 42.574540999999954,
+      "heapBytes": 66029992,
+      "rssBytes": 514605056
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 13.240874999999505,
+      "heapBytes": 75551832,
+      "rssBytes": 514605056
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.1021670000000086,
+      "heapBytes": 81640008,
+      "rssBytes": 514605056
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 26.412709000000177,
+      "heapBytes": 87115400,
+      "rssBytes": 514605056
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 214.99354200000016,
+      "heapBytes": 98605008,
+      "rssBytes": 514621440
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 8.815416999999798,
+      "heapBytes": 110428776,
+      "rssBytes": 514621440
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 7.110458000000108,
+      "heapBytes": 106838656,
+      "rssBytes": 514621440
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 59.464750000000095,
+      "heapBytes": 113570912,
+      "rssBytes": 514637824
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 31.676792000000205,
+      "heapBytes": 125066048,
+      "rssBytes": 514637824
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 29.602334000000155,
+      "heapBytes": 130752368,
+      "rssBytes": 514637824
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 31.97858300000007,
+      "heapBytes": 125081272,
+      "rssBytes": 514654208
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 15.915874999999687,
+      "heapBytes": 149912760,
+      "rssBytes": 514703360
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 158.68233400000008,
+      "heapBytes": 165362680,
+      "rssBytes": 514736128
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 473.14587500000107,
+      "heapBytes": 186444760,
+      "rssBytes": 514883584
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 43.21887500000048,
+      "heapBytes": 195575088,
+      "rssBytes": 514916352
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 13.139666000000943,
+      "heapBytes": 172035632,
+      "rssBytes": 514916352
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.2502500000009604,
+      "heapBytes": 178126680,
+      "rssBytes": 514932736
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 26.452250000000276,
+      "heapBytes": 183659736,
+      "rssBytes": 514932736
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 194.25558300000012,
+      "heapBytes": 210035424,
+      "rssBytes": 514965504
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 8.187540999999328,
+      "heapBytes": 221852536,
+      "rssBytes": 514965504
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 7.823291000000609,
+      "heapBytes": 212198432,
+      "rssBytes": 514965504
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 52.501915999999255,
+      "heapBytes": 241814496,
+      "rssBytes": 514965504
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 36.15504200000032,
+      "heapBytes": 65850280,
+      "rssBytes": 514965504
+    },
+    {
+      "variant": "reference",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 30.19683299999997,
+      "heapBytes": 72887576,
+      "rssBytes": 514981888
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 27.5502919999999,
+      "heapBytes": 147247248,
+      "rssBytes": 363036672
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 7.600292000000081,
+      "heapBytes": 156742152,
+      "rssBytes": 363479040
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 56.4877919999999,
+      "heapBytes": 161419088,
+      "rssBytes": 378454016
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 47.296833000000106,
+      "heapBytes": 173978200,
+      "rssBytes": 384876544
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 2.0027910000001157,
+      "heapBytes": 179083672,
+      "rssBytes": 384925696
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 3.5743340000001353,
+      "heapBytes": 162866064,
+      "rssBytes": 391970816
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.5818340000000717,
+      "heapBytes": 171871040,
+      "rssBytes": 392232960
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 0.6207500000000437,
+      "heapBytes": 173459088,
+      "rssBytes": 392232960
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 33.40833299999986,
+      "heapBytes": 187540736,
+      "rssBytes": 394493952
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 2.74354100000005,
+      "heapBytes": 192908496,
+      "rssBytes": 394575872
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 1.226457999999866,
+      "heapBytes": 195002120,
+      "rssBytes": 394575872
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 32.04795899999999,
+      "heapBytes": 182736064,
+      "rssBytes": 406159360
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 19.452875000000176,
+      "heapBytes": 202050448,
+      "rssBytes": 412286976
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 19.43033300000002,
+      "heapBytes": 187796064,
+      "rssBytes": 416186368
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 24.162000000000035,
+      "heapBytes": 190436072,
+      "rssBytes": 417939456
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 6.9432919999999285,
+      "heapBytes": 199824832,
+      "rssBytes": 418152448
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 51.59658399999989,
+      "heapBytes": 202926208,
+      "rssBytes": 433618944
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 43.0506670000002,
+      "heapBytes": 216222672,
+      "rssBytes": 440336384
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 1.689583999999968,
+      "heapBytes": 221020208,
+      "rssBytes": 440336384
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 2.5762079999999514,
+      "heapBytes": 230766776,
+      "rssBytes": 440352768
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.627666999999974,
+      "heapBytes": 239775520,
+      "rssBytes": 442040320
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 0.6590839999998934,
+      "heapBytes": 241470992,
+      "rssBytes": 442040320
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 32.281208000000106,
+      "heapBytes": 228807664,
+      "rssBytes": 450576384
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 2.6166249999998854,
+      "heapBytes": 234016288,
+      "rssBytes": 450576384
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 1.2173749999999472,
+      "heapBytes": 236101904,
+      "rssBytes": 450576384
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 34.71733300000005,
+      "heapBytes": 72331280,
+      "rssBytes": 452689920
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 20.006875000000036,
+      "heapBytes": 88136560,
+      "rssBytes": 453214208
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 20.282167000000072,
+      "heapBytes": 73473304,
+      "rssBytes": 453214208
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 26.83616599999982,
+      "heapBytes": 75711704,
+      "rssBytes": 453214208
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 7.139667000000145,
+      "heapBytes": 85020184,
+      "rssBytes": 453214208
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 54.72637499999996,
+      "heapBytes": 87924432,
+      "rssBytes": 453214208
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 49.935833,
+      "heapBytes": 98932808,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 2.7242080000000897,
+      "heapBytes": 103765712,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 2.6808750000000146,
+      "heapBytes": 113597896,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 5.159958999999844,
+      "heapBytes": 95977376,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 0.7094579999998132,
+      "heapBytes": 97674528,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 33.68054200000006,
+      "heapBytes": 111577072,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 2.954332999999906,
+      "heapBytes": 116525328,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 1.108417000000145,
+      "heapBytes": 118336904,
+      "rssBytes": 453476352
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 29.82962499999985,
+      "heapBytes": 129787744,
+      "rssBytes": 453492736
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 21.24995899999999,
+      "heapBytes": 120513272,
+      "rssBytes": 453722112
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 19.22287499999993,
+      "heapBytes": 136544976,
+      "rssBytes": 453722112
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 23.064542000000074,
+      "heapBytes": 136050896,
+      "rssBytes": 453722112
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 7.519999999999982,
+      "heapBytes": 118488592,
+      "rssBytes": 453722112
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 50.99191700000006,
+      "heapBytes": 146579984,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 42.17254200000002,
+      "heapBytes": 153643280,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 1.7627089999998589,
+      "heapBytes": 158460232,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 3.516208000000006,
+      "heapBytes": 143081904,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.7518749999999272,
+      "heapBytes": 152020800,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 0.6827089999999316,
+      "heapBytes": 153609104,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 29.281499999999824,
+      "heapBytes": 165778168,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 2.6404170000000704,
+      "heapBytes": 170709216,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 1.108791999999994,
+      "heapBytes": 172520744,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 29.31616699999995,
+      "heapBytes": 158122328,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 21.56970799999999,
+      "heapBytes": 177087312,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 21.408542000000125,
+      "heapBytes": 160929056,
+      "rssBytes": 453754880
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "typescript-301",
+      "elapsedMs": 23.04012499999999,
+      "heapBytes": 189456400,
+      "rssBytes": 453771264
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "vue-120",
+      "elapsedMs": 7.2357920000004015,
+      "heapBytes": 170838064,
+      "rssBytes": 453771264
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "workspace-32",
+      "elapsedMs": 49.2885839999999,
+      "heapBytes": 199731248,
+      "rssBytes": 453771264
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "configured-64",
+      "elapsedMs": 42.662958000000344,
+      "heapBytes": 206077712,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "graph-1201",
+      "elapsedMs": 1.6133340000001226,
+      "heapBytes": 210967384,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "evidence-1000",
+      "elapsedMs": 3.6806249999999636,
+      "heapBytes": 195152872,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "surface-1000",
+      "elapsedMs": 3.7496249999999236,
+      "heapBytes": 204064400,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "review-1000",
+      "elapsedMs": 0.6797499999997854,
+      "heapBytes": 205655080,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "cold-500",
+      "elapsedMs": 28.25454099999979,
+      "heapBytes": 217275256,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "edit-500",
+      "elapsedMs": 3.602624999999989,
+      "heapBytes": 197727992,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "unchanged-500",
+      "elapsedMs": 1.1009579999999914,
+      "heapBytes": 199539656,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "full-500",
+      "elapsedMs": 25.781708999999864,
+      "heapBytes": 209999488,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "import-500",
+      "elapsedMs": 19.532666000000063,
+      "heapBytes": 228477400,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 3,
+      "name": "stats-500",
+      "elapsedMs": 19.534332999999606,
+      "heapBytes": 212292912,
+      "rssBytes": 455131136
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 26.72374999999988,
+      "heapBytes": 151009608,
+      "rssBytes": 360923136
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 7.475375000000213,
+      "heapBytes": 160651456,
+      "rssBytes": 361332736
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 57.59008300000005,
+      "heapBytes": 165358096,
+      "rssBytes": 374685696
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 47.58400000000006,
+      "heapBytes": 178440568,
+      "rssBytes": 383139840
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 1.9127500000001874,
+      "heapBytes": 183532264,
+      "rssBytes": 383172608
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 3.6363330000001497,
+      "heapBytes": 167892544,
+      "rssBytes": 390922240
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.732541000000083,
+      "heapBytes": 176913664,
+      "rssBytes": 391200768
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 0.6412499999999,
+      "heapBytes": 178521952,
+      "rssBytes": 391200768
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 34.867500000000064,
+      "heapBytes": 192635320,
+      "rssBytes": 393740288
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 4.251499999999851,
+      "heapBytes": 173805856,
+      "rssBytes": 400637952
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 1.2703750000000582,
+      "heapBytes": 175899208,
+      "rssBytes": 400637952
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 32.15708399999994,
+      "heapBytes": 188352232,
+      "rssBytes": 403341312
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 19.170041999999967,
+      "heapBytes": 207422168,
+      "rssBytes": 410206208
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 19.485374999999976,
+      "heapBytes": 193446744,
+      "rssBytes": 414056448
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 25.60262499999999,
+      "heapBytes": 196372800,
+      "rssBytes": 415760384
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 7.453541000000087,
+      "heapBytes": 205842272,
+      "rssBytes": 415907840
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 54.404916000000185,
+      "heapBytes": 207990176,
+      "rssBytes": 430522368
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 48.135791000000154,
+      "heapBytes": 219966912,
+      "rssBytes": 436092928
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 1.6822919999999613,
+      "heapBytes": 224764464,
+      "rssBytes": 436092928
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 2.5519999999999072,
+      "heapBytes": 234528456,
+      "rssBytes": 436109312
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 6.071916999999985,
+      "heapBytes": 216755464,
+      "rssBytes": 443858944
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 0.9234590000000935,
+      "heapBytes": 218346056,
+      "rssBytes": 443875328
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 42.75787500000001,
+      "heapBytes": 63571448,
+      "rssBytes": 439369728
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 3.138458000000128,
+      "heapBytes": 68777680,
+      "rssBytes": 439369728
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 1.165666999999985,
+      "heapBytes": 70858544,
+      "rssBytes": 439779328
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 33.63129200000003,
+      "heapBytes": 85958152,
+      "rssBytes": 440811520
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 20.916416000000027,
+      "heapBytes": 76875864,
+      "rssBytes": 441384960
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 19.79991599999994,
+      "heapBytes": 93285600,
+      "rssBytes": 441401344
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 26.64191699999992,
+      "heapBytes": 95215040,
+      "rssBytes": 441401344
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 7.800917000000027,
+      "heapBytes": 104597256,
+      "rssBytes": 441401344
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 55.132499999999936,
+      "heapBytes": 107399184,
+      "rssBytes": 441401344
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 46.15258300000005,
+      "heapBytes": 117501528,
+      "rssBytes": 443105280
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 2.0321250000001783,
+      "heapBytes": 122325760,
+      "rssBytes": 443105280
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 3.604624999999942,
+      "heapBytes": 107477320,
+      "rssBytes": 443105280
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.8365409999998974,
+      "heapBytes": 116452280,
+      "rssBytes": 443105280
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 0.7200829999999314,
+      "heapBytes": 118155344,
+      "rssBytes": 443105280
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 33.95166700000004,
+      "heapBytes": 130749832,
+      "rssBytes": 443875328
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 2.8778749999999036,
+      "heapBytes": 135690984,
+      "rssBytes": 443875328
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 2.158541000000014,
+      "heapBytes": 112657288,
+      "rssBytes": 444071936
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 30.701416999999992,
+      "heapBytes": 123945960,
+      "rssBytes": 444088320
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 20.1997080000001,
+      "heapBytes": 142767448,
+      "rssBytes": 444186624
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 19.53345800000011,
+      "heapBytes": 126598056,
+      "rssBytes": 444186624
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 23.16212500000006,
+      "heapBytes": 128408184,
+      "rssBytes": 444186624
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 6.634833999999955,
+      "heapBytes": 137537200,
+      "rssBytes": 444186624
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 52.781584000000066,
+      "heapBytes": 139249008,
+      "rssBytes": 444219392
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 42.82549999999992,
+      "heapBytes": 172683008,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 2.833165999999892,
+      "heapBytes": 151841256,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 2.640958999999839,
+      "heapBytes": 161640416,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.538833000000068,
+      "heapBytes": 170585872,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 0.6941249999999854,
+      "heapBytes": 172263768,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 30.43529199999989,
+      "heapBytes": 159066800,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 2.5855420000002596,
+      "heapBytes": 164002216,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 1.0661250000002838,
+      "heapBytes": 165813896,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 29.9699999999998,
+      "heapBytes": 177974640,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 20.333834000000024,
+      "heapBytes": 196301160,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 23.22354200000018,
+      "heapBytes": 180145952,
+      "rssBytes": 444235776
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 23.81141600000001,
+      "heapBytes": 181615176,
+      "rssBytes": 444252160
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 6.112457999999606,
+      "heapBytes": 190676720,
+      "rssBytes": 444252160
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 48.39345899999989,
+      "heapBytes": 191106960,
+      "rssBytes": 444252160
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 43.749333000000206,
+      "heapBytes": 199241960,
+      "rssBytes": 444252160
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 1.5707499999998618,
+      "heapBytes": 204056072,
+      "rssBytes": 444252160
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 2.557166999999936,
+      "heapBytes": 213846736,
+      "rssBytes": 444252160
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.7157500000002983,
+      "heapBytes": 222834176,
+      "rssBytes": 445202432
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 0.7417919999998048,
+      "heapBytes": 224449552,
+      "rssBytes": 445202432
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 31.374125000000276,
+      "heapBytes": 209966136,
+      "rssBytes": 445202432
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 2.634791999999834,
+      "heapBytes": 214897872,
+      "rssBytes": 445202432
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 1.0840830000001915,
+      "heapBytes": 216709568,
+      "rssBytes": 445202432
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 26.870082999999795,
+      "heapBytes": 229650632,
+      "rssBytes": 445202432
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 20.95383300000003,
+      "heapBytes": 218805544,
+      "rssBytes": 449363968
+    },
+    {
+      "variant": "current",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 20.105833000000075,
+      "heapBytes": 234710776,
+      "rssBytes": 451674112
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 54.113624999999956,
+      "heapBytes": 62735464,
+      "rssBytes": 491716608
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 18.56158400000004,
+      "heapBytes": 89277808,
+      "rssBytes": 491978752
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 170.66433300000017,
+      "heapBytes": 81721400,
+      "rssBytes": 491995136
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 475.3109589999999,
+      "heapBytes": 109347448,
+      "rssBytes": 493355008
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 40.316749999999956,
+      "heapBytes": 113613192,
+      "rssBytes": 493355008
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 13.464583999999832,
+      "heapBytes": 123063272,
+      "rssBytes": 493355008
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.236207999999806,
+      "heapBytes": 129213368,
+      "rssBytes": 493502464
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 26.95337500000005,
+      "heapBytes": 134774704,
+      "rssBytes": 493502464
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 231.8153339999999,
+      "heapBytes": 142909128,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 8.126166000000012,
+      "heapBytes": 155110408,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 7.886207999999897,
+      "heapBytes": 146541664,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 59.18308399999978,
+      "heapBytes": 178492520,
+      "rssBytes": 491274240
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 31.405500000000302,
+      "heapBytes": 159758440,
+      "rssBytes": 491290624
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 27.952832999999828,
+      "heapBytes": 164697720,
+      "rssBytes": 491323392
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 34.95249999999987,
+      "heapBytes": 185498224,
+      "rssBytes": 491372544
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 15.94033300000001,
+      "heapBytes": 186835432,
+      "rssBytes": 491372544
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 160.36133299999983,
+      "heapBytes": 202332720,
+      "rssBytes": 491372544
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 467.8852079999997,
+      "heapBytes": 228370080,
+      "rssBytes": 491405312
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 40.982333999999355,
+      "heapBytes": 235363376,
+      "rssBytes": 492191744
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 13.312166000000616,
+      "heapBytes": 244671136,
+      "rssBytes": 492191744
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.5640830000002097,
+      "heapBytes": 217431640,
+      "rssBytes": 493158400
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 26.60137500000019,
+      "heapBytes": 222895968,
+      "rssBytes": 493158400
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 214.34570900000017,
+      "heapBytes": 73253840,
+      "rssBytes": 491585536
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 10.156082999999853,
+      "heapBytes": 76699696,
+      "rssBytes": 491585536
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 6.501583999999639,
+      "heapBytes": 88277584,
+      "rssBytes": 491585536
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 65.78262499999983,
+      "heapBytes": 97194832,
+      "rssBytes": 491585536
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 32.91929100000016,
+      "heapBytes": 111539280,
+      "rssBytes": 491585536
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 29.872166000000107,
+      "heapBytes": 119614256,
+      "rssBytes": 491585536
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 38.81379099999958,
+      "heapBytes": 110962960,
+      "rssBytes": 491683840
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 18.863000000000284,
+      "heapBytes": 112294304,
+      "rssBytes": 491716608
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 164.91891599999963,
+      "heapBytes": 127262936,
+      "rssBytes": 491782144
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 479.1565420000006,
+      "heapBytes": 153353912,
+      "rssBytes": 493125632
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 41.39391599999999,
+      "heapBytes": 158861688,
+      "rssBytes": 493125632
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 12.851915999999619,
+      "heapBytes": 168432280,
+      "rssBytes": 493125632
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.477958999999828,
+      "heapBytes": 174523480,
+      "rssBytes": 493125632
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 27.026208000000224,
+      "heapBytes": 147653584,
+      "rssBytes": 493125632
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 205.47158299999955,
+      "heapBytes": 197578152,
+      "rssBytes": 493223936
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 9.928375000000415,
+      "heapBytes": 198973416,
+      "rssBytes": 493223936
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 6.829208000000108,
+      "heapBytes": 210283064,
+      "rssBytes": 493223936
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 56.455542000000605,
+      "heapBytes": 219327968,
+      "rssBytes": 493223936
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 30.590791999999965,
+      "heapBytes": 229785328,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 29.86725000000024,
+      "heapBytes": 236035272,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 33.866541000000325,
+      "heapBytes": 228408808,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 17.589249999999993,
+      "heapBytes": 228668328,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 162.90762499999983,
+      "heapBytes": 85787840,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 467.5237079999997,
+      "heapBytes": 107696112,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 42.13554199999999,
+      "heapBytes": 85589760,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 13.661999999999352,
+      "heapBytes": 95025616,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.1645419999995283,
+      "heapBytes": 101117304,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 26.92541700000038,
+      "heapBytes": 106540000,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 199.78229199999987,
+      "heapBytes": 151382064,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 9.484917000000678,
+      "heapBytes": 149423240,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 6.599292000000787,
+      "heapBytes": 160740024,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 54.50012499999957,
+      "heapBytes": 167399384,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 31.816915999999765,
+      "heapBytes": 180176328,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 28.755207999999584,
+      "heapBytes": 188472552,
+      "rssBytes": 493240320
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "typescript-301",
+      "elapsedMs": 34.16291600000022,
+      "heapBytes": 181866504,
+      "rssBytes": 493273088
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "vue-120",
+      "elapsedMs": 17.10924999999952,
+      "heapBytes": 181342056,
+      "rssBytes": 493273088
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "workspace-32",
+      "elapsedMs": 162.73391700000047,
+      "heapBytes": 224228784,
+      "rssBytes": 493273088
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "configured-64",
+      "elapsedMs": 466.943166,
+      "heapBytes": 244139584,
+      "rssBytes": 494518272
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "graph-1201",
+      "elapsedMs": 43.92979099999957,
+      "heapBytes": 64701272,
+      "rssBytes": 494370816
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "evidence-1000",
+      "elapsedMs": 14.3667089999999,
+      "heapBytes": 41601448,
+      "rssBytes": 494370816
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "surface-1000",
+      "elapsedMs": 3.3366670000004888,
+      "heapBytes": 47754664,
+      "rssBytes": 494370816
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "review-1000",
+      "elapsedMs": 26.319499999999607,
+      "heapBytes": 53291616,
+      "rssBytes": 494370816
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "cold-500",
+      "elapsedMs": 243.93454199999996,
+      "heapBytes": 121154712,
+      "rssBytes": 494370816
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "edit-500",
+      "elapsedMs": 8.067583000000013,
+      "heapBytes": 133308448,
+      "rssBytes": 494370816
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "unchanged-500",
+      "elapsedMs": 8.350040999999692,
+      "heapBytes": 128617248,
+      "rssBytes": 494370816
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "full-500",
+      "elapsedMs": 63.59612500000003,
+      "heapBytes": 135311960,
+      "rssBytes": 494387200
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "import-500",
+      "elapsedMs": 29.67950000000019,
+      "heapBytes": 144106520,
+      "rssBytes": 494387200
+    },
+    {
+      "variant": "reference",
+      "round": 4,
+      "name": "stats-500",
+      "elapsedMs": 29.317833999999493,
+      "heapBytes": 148873528,
+      "rssBytes": 494387200
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+[
+  {
+    "project": "focus-trap@7.8.0",
+    "path": "index.js",
+    "sha256": "9379f9dcbc471e734730c5e9120b3a1fb9c22c8f80f50ffdd6dfb45eadea3127",
+    "points": [
+      {
+        "line": 4,
+        "column": 3,
+        "packageName": "tabbable",
+        "symbol": "isFocusable",
+        "expected": false
+      },
+      {
+        "line": 5,
+        "column": 3,
+        "packageName": "tabbable",
+        "symbol": "isTabbable",
+        "expected": false
+      },
+      {
+        "line": 313,
+        "column": 17,
+        "packageName": "tabbable",
+        "symbol": "isFocusable",
+        "expected": true
+      },
+      {
+        "line": 343,
+        "column": 29,
+        "packageName": "tabbable",
+        "symbol": "tabbable",
+        "expected": true
+      },
+      {
+        "line": 348,
+        "column": 30,
+        "packageName": "tabbable",
+        "symbol": "focusable",
+        "expected": true
+      },
+      {
+        "line": 358,
+        "column": 9,
+        "packageName": "tabbable",
+        "symbol": "isTabbable",
+        "expected": true
+      },
+      {
+        "line": 363,
+        "column": 25,
+        "packageName": "tabbable",
+        "symbol": "isTabbable",
+        "expected": true
+      },
+      {
+        "line": 366,
+        "column": 19,
+        "packageName": "tabbable",
+        "symbol": "getTabIndex",
+        "expected": true
+      },
+      {
+        "line": 414,
+        "column": 31,
+        "packageName": "tabbable",
+        "symbol": "isTabbable",
+        "expected": true
+      },
+      {
+        "line": 562,
+        "column": 14,
+        "packageName": "tabbable",
+        "symbol": "isFocusable",
+        "expected": true
+      },
+      {
+        "line": 563,
+        "column": 16,
+        "packageName": "tabbable",
+        "symbol": "isTabbable",
+        "expected": true
+      },
+      {
+        "line": 587,
+        "column": 13,
+        "packageName": "tabbable",
+        "symbol": "getTabIndex",
+        "expected": true
+      },
+      {
+        "line": 606,
+        "column": 14,
+        "packageName": "tabbable",
+        "symbol": "isFocusable",
+        "expected": true
+      },
+      {
+        "line": 631,
+        "column": 13,
+        "packageName": "tabbable",
+        "symbol": "getTabIndex",
+        "expected": true
+      },
+      {
+        "line": 708,
+        "column": 13,
+        "packageName": "tabbable",
+        "symbol": "getTabIndex",
+        "expected": true
+      },
+      {
+        "line": 753,
+        "column": 43,
+        "packageName": "tabbable",
+        "symbol": "getTabIndex",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "espree@11.2.0",
+    "path": "espree.js",
+    "sha256": "9ef1d03ec22b9b5cc2dc1ef43310a2bbf30ae750eb882cec9868eb5bda7d9186",
+    "points": [
+      {
+        "line": 159,
+        "column": 19,
+        "packageName": "acorn",
+        "symbol": "Parser.extend",
+        "expected": true
+      },
+      {
+        "line": 179,
+        "column": 23,
+        "packageName": "acorn-jsx",
+        "symbol": "default",
+        "expected": true
+      },
+      {
+        "line": 186,
+        "column": 19,
+        "packageName": "acorn",
+        "symbol": "Parser.extend",
+        "expected": true
+      },
+      {
+        "line": 270,
+        "column": 14,
+        "packageName": "eslint-visitor-keys",
+        "symbol": "KEYS",
+        "expected": false
+      },
+      {
+        "line": 271,
+        "column": 21,
+        "packageName": "eslint-visitor-keys",
+        "symbol": "KEYS",
+        "expected": false
+      },
+      {
+        "line": 287,
+        "column": 18,
+        "packageName": "eslint-visitor-keys",
+        "symbol": "KEYS",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "p-locate@5.0.0",
+    "path": "index.js",
+    "sha256": "370323654b11cedf0f1bb510972bc251ecf5e7c60863cc8351a59a369e328d66",
+    "points": [
+      {
+        "line": 31,
+        "column": 16,
+        "packageName": "p-limit",
+        "symbol": "*",
+        "expected": true
+      },
+      {
+        "line": 37,
+        "column": 21,
+        "packageName": "p-limit",
+        "symbol": "*",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "minimatch@11.0.23",
+    "path": "src/index.ts",
+    "sha256": "3a67ee2a0268d099de014747ea9ef4c199b38bb5247bc54a84f1279ad66359de",
+    "points": [
+      {
+        "line": 71,
+        "column": 25,
+        "packageName": "@isaacs/nonrecursive-glob-match",
+        "symbol": "Form",
+        "expected": false
+      },
+      {
+        "line": 530,
+        "column": 10,
+        "packageName": "brace-expansion",
+        "symbol": "expand",
+        "expected": true
+      },
+      {
+        "line": 744,
+        "column": 35,
+        "packageName": "@isaacs/nonrecursive-glob-match",
+        "symbol": "Matcher",
+        "expected": false
+      },
+      {
+        "line": 901,
+        "column": 31,
+        "packageName": "@isaacs/nonrecursive-glob-match",
+        "symbol": "Matcher",
+        "expected": false
+      },
+      {
+        "line": 1150,
+        "column": 33,
+        "packageName": "@isaacs/nonrecursive-glob-match",
+        "symbol": "Matcher",
+        "expected": false
+      },
+      {
+        "line": 2291,
+        "column": 15,
+        "packageName": "@isaacs/nonrecursive-glob-match",
+        "symbol": "Matcher",
+        "expected": true
+      },
+      {
+        "line": 2409,
+        "column": 15,
+        "packageName": "@isaacs/nonrecursive-glob-match",
+        "symbol": "Form",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "preact@10.29.8",
+    "path": "compat/server.js",
+    "sha256": "eeb236d393835b497800ec70d1de0259dc4073497a240e3b9bf01b2b03d95342",
+    "points": [
+      {
+        "line": 5,
+        "column": 23,
+        "packageName": "preact-render-to-string",
+        "symbol": "default",
+        "expected": false
+      },
+      {
+        "line": 5,
+        "column": 38,
+        "packageName": "preact-render-to-string",
+        "symbol": "renderToString",
+        "expected": false
+      },
+      {
+        "line": 15,
+        "column": 46,
+        "packageName": "preact-render-to-string",
+        "symbol": "renderToReadableStream",
+        "expected": false
+      },
+      {
+        "line": 24,
+        "column": 46,
+        "packageName": "preact-render-to-string",
+        "symbol": "renderToPipeableStream",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "preact@10.29.8",
+    "path": "compat/server.browser.js",
+    "sha256": "b7500714e196aeaab0bb24b2c1c3a62cedc759a55bcf19e16c8acd8c3e390993",
+    "points": [
+      {
+        "line": 4,
+        "column": 2,
+        "packageName": "preact-render-to-string",
+        "symbol": "renderToString",
+        "expected": false
+      },
+      {
+        "line": 5,
+        "column": 20,
+        "packageName": "preact-render-to-string",
+        "symbol": "renderToString",
+        "expected": false
+      },
+      {
+        "line": 9,
+        "column": 2,
+        "packageName": "preact-render-to-string",
+        "symbol": "renderToString",
+        "expected": false
+      },
+      {
+        "line": 10,
+        "column": 24,
+        "packageName": "preact-render-to-string",
+        "symbol": "renderToString",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "hast-util-to-html@9.0.7",
+    "path": "lib/handle/element.js",
+    "sha256": "f43e64b995f2f2b15caff9d809845756af95d19c6b1e85784d4483b42d16ca63",
+    "points": [
+      {
+        "line": 78,
+        "column": 20,
+        "packageName": "property-information",
+        "symbol": "svg",
+        "expected": false
+      },
+      {
+        "line": 86,
+        "column": 20,
+        "packageName": "property-information",
+        "symbol": "html",
+        "expected": false
+      },
+      {
+        "line": 187,
+        "column": 16,
+        "packageName": "property-information",
+        "symbol": "find",
+        "expected": true
+      },
+      {
+        "line": 210,
+        "column": 16,
+        "packageName": "stringify-entities",
+        "symbol": "stringifyEntities",
+        "expected": true
+      },
+      {
+        "line": 252,
+        "column": 14,
+        "packageName": "stringify-entities",
+        "symbol": "stringifyEntities",
+        "expected": true
+      },
+      {
+        "line": 269,
+        "column": 7,
+        "packageName": "ccount",
+        "symbol": "ccount",
+        "expected": true
+      },
+      {
+        "line": 269,
+        "column": 30,
+        "packageName": "ccount",
+        "symbol": "ccount",
+        "expected": true
+      },
+      {
+        "line": 276,
+        "column": 7,
+        "packageName": "stringify-entities",
+        "symbol": "stringifyEntities",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "hast-util-to-html@9.0.7",
+    "path": "lib/handle/index.js",
+    "sha256": "d9c8047891813b10f5803858cdb03d380c02b20c0fb9ec393a3d30a973a9254c",
+    "points": [
+      {
+        "line": 17,
+        "column": 23,
+        "packageName": "zwitch",
+        "symbol": "zwitch",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "hast-util-to-html@9.0.7",
+    "path": "lib/handle/comment.js",
+    "sha256": "d31b406b167576b92d20af24b8a9ffaa5de116d2314bb2ee6211630a21874260",
+    "points": [
+      {
+        "line": 32,
+        "column": 9,
+        "packageName": "stringify-entities",
+        "symbol": "stringifyEntities",
+        "expected": true
+      },
+      {
+        "line": 50,
+        "column": 12,
+        "packageName": "stringify-entities",
+        "symbol": "stringifyEntities",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "hast-util-to-html@9.0.7",
+    "path": "lib/omission/opening.js",
+    "sha256": "16aa5668159b7f40e4c53dfb8ef0ee82dcb16bc1a34d667042a2c7f7e6e6c274",
+    "points": [
+      {
+        "line": 75,
+        "column": 33,
+        "packageName": "hast-util-whitespace",
+        "symbol": "whitespace",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "enhanced-resolve@5.27.3",
+    "path": "lib/Resolver.js",
+    "sha256": "6b26e0b88f4bf315aa5c702f8d8db11379620158839afeadc403002d8c45e582",
+    "points": [
+      {
+        "line": 697,
+        "column": 21,
+        "packageName": "tapable",
+        "symbol": "SyncHook",
+        "expected": true
+      },
+      {
+        "line": 698,
+        "column": 19,
+        "packageName": "tapable",
+        "symbol": "SyncHook",
+        "expected": true
+      },
+      {
+        "line": 699,
+        "column": 17,
+        "packageName": "tapable",
+        "symbol": "AsyncSeriesBailHook",
+        "expected": true
+      },
+      {
+        "line": 703,
+        "column": 16,
+        "packageName": "tapable",
+        "symbol": "AsyncSeriesHook",
+        "expected": true
+      },
+      {
+        "line": 734,
+        "column": 29,
+        "packageName": "tapable",
+        "symbol": "AsyncSeriesBailHook",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "enhanced-resolve@5.27.3",
+    "path": "lib/index.js",
+    "sha256": "edeadf787811521bd0209d9dcd89249989485bff3939d5b7f8fe4c9b7198420b",
+    "points": [
+      {
+        "line": 60,
+        "column": 35,
+        "packageName": "graceful-fs",
+        "symbol": "*",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "vfile@6.0.3",
+    "path": "lib/index.js",
+    "sha256": "c3ace457947030204553dc06a65249cfa427649ce18949999b34029c5a270265",
+    "points": [
+      {
+        "line": 532,
+        "column": 25,
+        "packageName": "vfile-message",
+        "symbol": "VFileMessage",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "vfile-message@4.0.4",
+    "path": "lib/index.js",
+    "sha256": "c837897d981b198d4bdc299959a9f4228ca9740f62e42f9ffbb47365543bfb92",
+    "points": [
+      {
+        "line": 247,
+        "column": 17,
+        "packageName": "unist-util-stringify-position",
+        "symbol": "stringifyPosition",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "micromark-util-character@2.1.1",
+    "path": "dev/index.js",
+    "sha256": "9cce7ac2c2b7200af3bfcdce3ccbef982113b9aeb5b124f03583fe754185d89b",
+    "points": [
+      {
+        "line": 78,
+        "column": 36,
+        "packageName": "micromark-util-symbol",
+        "symbol": "codes.space",
+        "expected": false
+      },
+      {
+        "line": 78,
+        "column": 60,
+        "packageName": "micromark-util-symbol",
+        "symbol": "codes.del",
+        "expected": false
+      },
+      {
+        "line": 146,
+        "column": 40,
+        "packageName": "micromark-util-symbol",
+        "symbol": "codes.horizontalTab",
+        "expected": false
+      },
+      {
+        "line": 159,
+        "column": 41,
+        "packageName": "micromark-util-symbol",
+        "symbol": "codes.nul",
+        "expected": false
+      },
+      {
+        "line": 179,
+        "column": 20,
+        "packageName": "micromark-util-symbol",
+        "symbol": "codes.horizontalTab",
+        "expected": false
+      },
+      {
+        "line": 180,
+        "column": 20,
+        "packageName": "micromark-util-symbol",
+        "symbol": "codes.virtualSpace",
+        "expected": false
+      },
+      {
+        "line": 181,
+        "column": 20,
+        "packageName": "micromark-util-symbol",
+        "symbol": "codes.space",
+        "expected": false
+      }
+    ]
+  }
+]

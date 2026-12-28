@@ -50,3 +50,16 @@ platform checks honestly. A configured CI job is not evidence that it passed.
 5. R6: freeze distinct synthetic partitions, rerun the original challenge and position
    oracle, and check independently authored open-source files. Record failures.
 6. Verify all CLI formats, packages, docs, explorer and historical digests locally.
+
+## Differential review
+
+1. Replay the historical suites from their original sources and run the
+   current implementation against the same expectations.
+2. Keep failing examples before fixing binding, projection, declaration,
+   session, advisory and CLI regressions. Match complete reports after edits.
+3. Compare selected open-source locations, separate the initial predictions
+   from the subsequent corrections and record an additional disjoint sample.
+4. Measure equivalent workloads in alternating processes. Check output
+   digests before interpreting timings. Separate resource observations.
+5. Exercise the entry-point upgrade example, all output formats, failure
+   statuses, rebuilt packages, offline browser and isolated installation.

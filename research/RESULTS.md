@@ -103,3 +103,20 @@ bekannten Aufgaben 16/16 positive, 6/6 unbestimmbare Belastungsfälle und
 und 4/4 unbestimmbare Fälle. Keine Bestätigung eines allgemeinen Recalls von
 97 %. An 15 weiteren externen Quellpositionen kein Unterschied zwischen C, D
 und E. Die vorherigen Ergebnisse bleiben die historische Vergleichsreihe.
+
+## 27.12.2026 · Gegenprüfung
+
+Die [dritte Messreihe](experiments/05-gegenpruefung.md) erhält die
+historischen Sollwerte. D bestätigt 5 von 8 positiven Transferfällen
+und erkennt 4 von 4 unbestimmbaren Fällen. Drei Callback-Verwendungen
+bleiben wahrscheinlich. Im neuen, nach Quellpaketen getrennten Satz von
+66 ausgewählten Positionen stimmen Referenz und aktuelle Verfahren mit
+allen Markierungen überein.
+
+In 37.493 Schritten lieferte die inkrementelle Fassung denselben Bericht
+wie die vollständige Analyse. Bei der Typprüfung der 46 synthetischen
+Konsumenten traten nach dem Versionswechsel 25 Fehlerfälle auf.
+Die Referenz erzeugte bei 18 dieser Programme Prüfaufträge, die neue
+Fassung bei 25. Auch 14 von 21 weiterhin fehlerfreien Programmen wurden
+zur Prüfung vorgelegt. [Einzelbelege](results/v3/README.md) und
+[Grenzen](LIMITATIONS.md) gehören zur Auswertung.

@@ -1,0 +1,311 @@
+[
+  {
+    "id": "API-01",
+    "group": "receiver",
+    "before": "export function f(this: string, value: string): void;",
+    "after": "export function f(that: string, value: string): void;",
+    "expected": [
+      "PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-02",
+    "group": "receiver",
+    "before": "export function f(this: string, value: string): void;",
+    "after": "export function f(this: number, value: string): void;",
+    "expected": [
+      "PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-03",
+    "group": "receiver",
+    "before": "export function f(this: string, value: string): void;",
+    "after": "export function f(this: string, other: string): void;",
+    "expected": []
+  },
+  {
+    "id": "API-04",
+    "group": "receiver",
+    "before": "export const f:(self: string)=>void;",
+    "after": "export const f:(this: string)=>void;",
+    "expected": [
+      "PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-05",
+    "group": "value",
+    "before": "export class Box { run(x:string):void; }",
+    "after": "export interface Box { run(x:string):void; }",
+    "expected": [
+      "SHAPE_CHANGED",
+      "VALUE_EXPORT_REMOVED"
+    ]
+  },
+  {
+    "id": "API-06",
+    "group": "value",
+    "before": "export type f=()=>void;",
+    "after": "export function f():void;",
+    "expected": [
+      "SHAPE_CHANGED",
+      "VALUE_EXPORT_ADDED"
+    ]
+  },
+  {
+    "id": "API-07",
+    "group": "value",
+    "before": "export type T=string;export const T:number;",
+    "after": "export type T=string;",
+    "expected": [
+      "SHAPE_CHANGED",
+      "VALUE_EXPORT_REMOVED"
+    ]
+  },
+  {
+    "id": "API-08",
+    "group": "value",
+    "before": "declare class Box {} export { Box };",
+    "after": "declare class Box {} export type { Box };",
+    "expected": [
+      "VALUE_EXPORT_REMOVED"
+    ]
+  },
+  {
+    "id": "API-09",
+    "group": "value",
+    "before": "declare class Box {} export {type Box};",
+    "after": "declare class Box {} export { Box };",
+    "expected": [
+      "VALUE_EXPORT_ADDED"
+    ]
+  },
+  {
+    "id": "API-10",
+    "group": "value",
+    "before": "export declare const f:number;",
+    "after": "export declare let f:number;",
+    "expected": [
+      "SHAPE_CHANGED"
+    ]
+  },
+  {
+    "id": "API-11",
+    "group": "value",
+    "before": "declare const inner:string;export {inner as f};",
+    "after": "declare const renamed:string;export {renamed as f};",
+    "expected": []
+  },
+  {
+    "id": "API-12",
+    "group": "callable",
+    "before": "export const f: (x:string)=>void;",
+    "after": "export const f: ((x:string)=>void);",
+    "expected": []
+  },
+  {
+    "id": "API-13",
+    "group": "callable",
+    "before": "export const f: ((x:string)=>void);",
+    "after": "export const f: ((x:number)=>boolean);",
+    "expected": [
+      "PARAMETERS_CHANGED",
+      "RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "API-14",
+    "group": "callable",
+    "before": "export function f(x:(string)):((number));",
+    "after": "export function f(x:string):number;",
+    "expected": []
+  },
+  {
+    "id": "API-15",
+    "group": "callable",
+    "before": "export function f(x:string):void;",
+    "after": "export function f(x?:string):void;",
+    "expected": [
+      "PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-16",
+    "group": "callable",
+    "before": "export function f(x:string[]):void;",
+    "after": "export function f(...x:string[]):void;",
+    "expected": [
+      "PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-17",
+    "group": "callable",
+    "before": "export function f(x:string):void;",
+    "after": "export function f(x:string):void; export function f(x:number):void;",
+    "expected": [
+      "OVERLOADS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-18",
+    "group": "identity",
+    "before": "export function f<T>(item:T):T;",
+    "after": "export function f<E>(item:E):E;",
+    "expected": []
+  },
+  {
+    "id": "API-19",
+    "group": "identity",
+    "before": "export function f<T extends object,K extends keyof T>(item:T,key:K):T[K];",
+    "after": "export function f<I extends object,P extends keyof I>(object:I,prop:P):I[P];",
+    "expected": []
+  },
+  {
+    "id": "API-20",
+    "group": "identity",
+    "before": "export function f<T extends object>(item:T):T;",
+    "after": "export function f<T extends string>(item:T):T;",
+    "expected": [
+      "GENERICS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-21",
+    "group": "identity",
+    "before": "export function f<T=string>(item:T):T;",
+    "after": "export function f<V=number>(item:V):V;",
+    "expected": [
+      "GENERICS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-22",
+    "group": "identity",
+    "before": "export function f<T,U>(first:T,second:U):T;",
+    "after": "export function f<A,B>(first:B,second:A):B;",
+    "expected": [
+      "PARAMETERS_CHANGED",
+      "RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "API-23",
+    "group": "identity",
+    "before": "export function f<T>(item:T):{T:T};",
+    "after": "export function f<U>(item:U):{U:U};",
+    "expected": [
+      "RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "API-24",
+    "group": "identity",
+    "before": "export function f(x:unknown):x is string;",
+    "after": "export function f(item:unknown):item is string;",
+    "expected": []
+  },
+  {
+    "id": "API-25",
+    "group": "identity",
+    "before": "export function f(x:unknown,y:unknown):x is string;",
+    "after": "export function f(x:unknown,y:unknown):y is string;",
+    "expected": [
+      "RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "API-26",
+    "group": "identity",
+    "before": "export function f(x:string):typeof x;",
+    "after": "export function f(y:string):typeof y;",
+    "expected": []
+  },
+  {
+    "id": "API-27",
+    "group": "literal",
+    "before": "export function f(x:'ab'):'abc';",
+    "after": "export function f(x:\"ab\"):\"abc\";",
+    "expected": []
+  },
+  {
+    "id": "API-28",
+    "group": "literal",
+    "before": "export function f(x:'abc'):void;",
+    "after": "export function f(x:\"abd\"):void;",
+    "expected": [
+      "PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "API-29",
+    "group": "literal",
+    "before": "export function f(x:1):2;",
+    "after": "export function f(x:2):1;",
+    "expected": [
+      "PARAMETERS_CHANGED",
+      "RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "API-30",
+    "group": "literal",
+    "before": "export function f(x: string[]):string[];",
+    "after": "export function f(x:readonly string[]):readonly string[];",
+    "expected": [
+      "PARAMETERS_CHANGED",
+      "RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "API-31",
+    "group": "literal",
+    "before": "export type X=string|number;",
+    "after": "export type X=string&number;",
+    "expected": [
+      "SHAPE_CHANGED"
+    ]
+  },
+  {
+    "id": "API-32",
+    "group": "literal",
+    "before": "export function f<T>(x:T):{name:\"T\"};",
+    "after": "export function f<U>(x:U):{name:\"T\"};",
+    "expected": []
+  },
+  {
+    "id": "API-33",
+    "group": "default",
+    "before": "export default function show(x:string):void;",
+    "after": "export default function display(x:string):void;",
+    "expected": []
+  },
+  {
+    "id": "API-34",
+    "group": "default",
+    "before": "declare function read(x:string):void;export = read;",
+    "after": "declare function read(x:string):number;export = read;",
+    "expected": [
+      "RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "API-35",
+    "group": "default",
+    "before": "export function read(x:string):void;",
+    "after": "export {};",
+    "expected": [
+      "REMOVED_EXPORT"
+    ]
+  },
+  {
+    "id": "API-36",
+    "group": "default",
+    "before": "export {};",
+    "after": "export const value:number;",
+    "expected": [
+      "ADDED_EXPORT"
+    ]
+  }
+]

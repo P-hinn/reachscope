@@ -33,8 +33,7 @@ export function transaction<T>(
   }
 }
 
-export function migrate(db: DatabaseSync, readOnly: boolean): void {
-  db.exec('PRAGMA trusted_schema = OFF; PRAGMA busy_timeout = 5000;');
+function schemaVersion(db: DatabaseSync) {
   const id = db.prepare('PRAGMA application_id').get()?.application_id;
   const version = Number(db.prepare('PRAGMA user_version').get()?.user_version);
   if (
@@ -44,9 +43,18 @@ export function migrate(db: DatabaseSync, readOnly: boolean): void {
     throw new Error('Expected a ReachScope database');
   if (version > databaseVersion || version < 0)
     throw new Error(`Unsupported database version ${version}`);
-  if (version === databaseVersion) return;
+  return version;
+}
+
+export function migrate(db: DatabaseSync, readOnly: boolean): void {
+  db.exec('PRAGMA trusted_schema = OFF; PRAGMA busy_timeout = 5000;');
+  // Read the identity, version and schema from one snapshot. Opening an
+  // up-to-date database should not need a writer lock.
+  if (transaction(db, () => schemaVersion(db), 'read') === databaseVersion) return;
   if (readOnly) throw new Error('Run reachscope db update to migrate this database');
   transaction(db, () => {
+    // Another writer may have initialized this file since the first read.
+    const version = schemaVersion(db);
     for (const [index, sql] of migrations.entries()) {
       if (index >= version) db.exec(sql + ` PRAGMA user_version = ${index + 1};`);
     }

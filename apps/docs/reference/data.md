@@ -15,11 +15,25 @@ reachscope db stats --database rebuilt.sqlite
 ```
 
 An input may be a JSON object, an array or a directory of immediate JSON files.
-Without input, update and build use the bundled sample. An explicit
-`db update --osv ID` retrieves one public record from the fixed OSV API origin.
-Offline mode blocks that operation. No project data is sent. The default file
+Supply regular files. An empty input or a batch containing only non-npm
+records fails with exit code 1. Without input, update and build use the bundled
+sample. Use a fresh output path for the report. An existing report or a report
+that points to the database stops the operation before importing records.
+Keep SQLite's companion paths free as well. For example, with `--database
+sample.sqlite`, the names `sample.sqlite-journal`, `sample.sqlite-wal` and
+`sample.sqlite-shm` are reserved. A conflicting report fails with status 1.
+The update verifies the resulting history inside the import transaction.
+A later output write failure can still occur after a successful commit.
+Both `db update --osv ID` and `db build --osv ID` request one public record
+from the fixed OSV API origin. Offline mode blocks both requests. No project
+data is sent. The default file
 is `~/.reachscope/advisories.sqlite`. Read-only commands fall back to the
 bundled sample in memory if the default file does not exist.
+
+Concurrent updates use SQLite transactions. A writer rechecks the schema after
+obtaining the lock, so another process can complete initialization first. A
+lock held for more than five seconds may still result in a busy error. For
+reproducible snapshots use `db build` with a separate new file per job.
 
 ## Interpret fields
 

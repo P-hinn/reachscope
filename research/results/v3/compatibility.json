@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 3,
+  "method": "394447ee4729f978e6a8ed010719c0f11b030670ab17802f347beb4aafc3dd75",
+  "v1": {
+    "baseline": "0221e1c2c3b876eb0cf8d8154bbc10eac9dd8aef03ec66e98b56ef0a3dd594a0",
+    "predictions": "7df0a21395dabeb523c3acfba265ab20bf9f6c662de1f77e8f592a24c2a98686",
+    "challenge-initial": "b9b582933a1717b4d281254c34633f521be9ad3cdf29f498cadacdcea7d7781f",
+    "challenge": "49a52c7962801ac553e8ccfeb4957d28a84bcca38b430131ad5640ea8282a522",
+    "runtime": "f7d6d44bff29d5e00a992a69d9d13018145aeb20316872e69392143289abce06"
+  }
+}

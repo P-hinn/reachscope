@@ -19,3 +19,33 @@ A type-only re-export stays erased across local namespace and barrel edges.
 Unawaited dynamic imports are promises. A promise's methods do not establish
 library calls. After an explicit await, a literal module specifier can supply
 a namespace binding. Unresolved callback dispatch stays uncertain.
+
+Use `@reachscope/typescript-analyzer/semantic` for `semantic(files, options?)`,
+`compareApi`, `review`, `selectUsage`, `impact` and `analyzeImpact`.
+The semantic pass can trace literal imports through a direct fulfillment
+callback. Callback injection without a unique binding remains uncertain.
+The optional `projectSvelte` hook shares the Vue projection contract.
+`virtualModules` retains unresolved framework imports as unknown evidence.
+
+`components(files, rootManifest?)` groups possibly connected inputs.
+The second argument supplies root package JSON text when it is stored
+separately. `finalizeSites(sites)` reconciles declaration coverage after
+combining groups. Prefer `Session` from `@reachscope/core/semantic` to
+manage invalidation and framework adapters.
+
+Local TypeScript and JavaScript configuration families can supply different
+path mappings. At equal depth and base status, a JavaScript consumer prefers
+`jsconfig`, a TypeScript consumer prefers `tsconfig`. Explicit file lists can
+name original framework files. See the analysis guide for selection rules.
+
+`compareApi` traces local named type references through recursive definitions
+and inheritance. A changed helper may affect a public parameter, return,
+generic or shape even when the printed type name is unchanged. For each
+direct reference `typeEvidence` can identify one changed declaration and its
+one-based UTF-16 positions in both snapshots. Type checking across arbitrary
+external modules is outside this comparison.
+
+The existing two-argument API returns `ApiChange[]`. Changes in runtime
+availability appear as metadata on `SHAPE_CHANGED`. Pass
+`{ valueExports: true }` as the third argument for `DetailedApiChange[]`
+with dedicated value export codes. `review` accepts both representations.

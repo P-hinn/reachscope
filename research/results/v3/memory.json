@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 3,
+  "method": "b818532759e605f8a252e9b2dc3e084c7330df7a4bfde035b2106ef453c4f604",
+  "measuredAt": "2026-12-27T22:56:45.172Z",
+  "node": "v26.15.1",
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpu": "Apple M4 Pro",
+  "rounds": 6,
+  "results": [
+    {
+      "scenario": "full",
+      "reference": {
+        "heapBefore": 28298048,
+        "heapAfter": 33557728,
+        "heapDelta": 5258780,
+        "maxRssBytes": 293019648
+      },
+      "current": {
+        "heapBefore": 28212372,
+        "heapAfter": 33074992,
+        "heapDelta": 4863688,
+        "maxRssBytes": 245383168
+      }
+    },
+    {
+      "scenario": "session",
+      "reference": {
+        "heapBefore": 28309732,
+        "heapAfter": 37730276,
+        "heapDelta": 9420740,
+        "maxRssBytes": 446660608
+      },
+      "current": {
+        "heapBefore": 28222800,
+        "heapAfter": 36090044,
+        "heapDelta": 7838116,
+        "maxRssBytes": 301768704
+      }
+    },
+    {
+      "scenario": "configs",
+      "reference": {
+        "heapBefore": 28394424,
+        "heapAfter": 43347264,
+        "heapDelta": 14952540,
+        "maxRssBytes": 264978432
+      },
+      "current": {
+        "heapBefore": 28309716,
+        "heapAfter": 33455264,
+        "heapDelta": 5146548,
+        "maxRssBytes": 228212736
+      }
+    },
+    {
+      "scenario": "surface",
+      "reference": {
+        "heapBefore": 28267572,
+        "heapAfter": 31484252,
+        "heapDelta": 3217232,
+        "maxRssBytes": 221618176
+      },
+      "current": {
+        "heapBefore": 28181184,
+        "heapAfter": 31566252,
+        "heapDelta": 3385692,
+        "maxRssBytes": 219078656
+      }
+    }
+  ],
+  "samples": [
+    {
+      "scenario": "full",
+      "variant": "reference",
+      "round": 1,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28301680,
+      "heapAfter": 33560296,
+      "heapDelta": 5258616,
+      "maxRssBytes": 292896768
+    },
+    {
+      "scenario": "full",
+      "variant": "current",
+      "round": 1,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28210704,
+      "heapAfter": 33075688,
+      "heapDelta": 4864984,
+      "maxRssBytes": 247742464
+    },
+    {
+      "scenario": "full",
+      "variant": "current",
+      "round": 2,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28212840,
+      "heapAfter": 33072504,
+      "heapDelta": 4859664,
+      "maxRssBytes": 245170176
+    },
+    {
+      "scenario": "full",
+      "variant": "reference",
+      "round": 2,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28298224,
+      "heapAfter": 33557304,
+      "heapDelta": 5259080,
+      "maxRssBytes": 292225024
+    },
+    {
+      "scenario": "full",
+      "variant": "reference",
+      "round": 3,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28297864,
+      "heapAfter": 33554736,
+      "heapDelta": 5256872,
+      "maxRssBytes": 293371904
+    },
+    {
+      "scenario": "full",
+      "variant": "current",
+      "round": 3,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28276600,
+      "heapAfter": 33146608,
+      "heapDelta": 4870008,
+      "maxRssBytes": 245317632
+    },
+    {
+      "scenario": "full",
+      "variant": "current",
+      "round": 4,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28213864,
+      "heapAfter": 33083504,
+      "heapDelta": 4869640,
+      "maxRssBytes": 245710848
+    },
+    {
+      "scenario": "full",
+      "variant": "reference",
+      "round": 4,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28297832,
+      "heapAfter": 33564288,
+      "heapDelta": 5266456,
+      "maxRssBytes": 293388288
+    },
+    {
+      "scenario": "full",
+      "variant": "reference",
+      "round": 5,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28297872,
+      "heapAfter": 33556768,
+      "heapDelta": 5258896,
+      "maxRssBytes": 293142528
+    },
+    {
+      "scenario": "full",
+      "variant": "current",
+      "round": 5,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28209744,
+      "heapAfter": 33067864,
+      "heapDelta": 4858120,
+      "maxRssBytes": 245088256
+    },
+    {
+      "scenario": "full",
+      "variant": "current",
+      "round": 6,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28211904,
+      "heapAfter": 33074296,
+      "heapDelta": 4862392,
+      "maxRssBytes": 245448704
+    },
+    {
+      "scenario": "full",
+      "variant": "reference",
+      "round": 6,
+      "input": "b6db57ab913cdb6b344c0bc350ea3aeb7c4517605bc85b26083193446545edb7",
+      "output": "989dc245d64363c826dd2c010c21e3a7f602a1fb01856f8271507065fe58846e",
+      "heapBefore": 28299488,
+      "heapAfter": 33558152,
+      "heapDelta": 5258664,
+      "maxRssBytes": 292896768
+    },
+    {
+      "scenario": "session",
+      "variant": "reference",
+      "round": 1,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28307832,
+      "heapAfter": 37731248,
+      "heapDelta": 9423416,
+      "maxRssBytes": 446595072
+    },
+    {
+      "scenario": "session",
+      "variant": "current",
+      "round": 1,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28219408,
+      "heapAfter": 36051200,
+      "heapDelta": 7831792,
+      "maxRssBytes": 300302336
+    },
+    {
+      "scenario": "session",
+      "variant": "current",
+      "round": 2,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28219176,
+      "heapAfter": 36061912,
+      "heapDelta": 7842736,
+      "maxRssBytes": 301334528
+    },
+    {
+      "scenario": "session",
+      "variant": "reference",
+      "round": 2,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28308152,
+      "heapAfter": 37727544,
+      "heapDelta": 9419392,
+      "maxRssBytes": 448069632
+    },
+    {
+      "scenario": "session",
+      "variant": "reference",
+      "round": 3,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28373296,
+      "heapAfter": 37793424,
+      "heapDelta": 9420128,
+      "maxRssBytes": 446611456
+    },
+    {
+      "scenario": "session",
+      "variant": "current",
+      "round": 3,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28221608,
+      "heapAfter": 36896936,
+      "heapDelta": 8675328,
+      "maxRssBytes": 300646400
+    },
+    {
+      "scenario": "session",
+      "variant": "current",
+      "round": 4,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28223992,
+      "heapAfter": 36062344,
+      "heapDelta": 7838352,
+      "maxRssBytes": 302202880
+    },
+    {
+      "scenario": "session",
+      "variant": "reference",
+      "round": 4,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28311312,
+      "heapAfter": 37728944,
+      "heapDelta": 9417632,
+      "maxRssBytes": 446709760
+    },
+    {
+      "scenario": "session",
+      "variant": "reference",
+      "round": 5,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28307952,
+      "heapAfter": 37729304,
+      "heapDelta": 9421352,
+      "maxRssBytes": 447741952
+    },
+    {
+      "scenario": "session",
+      "variant": "current",
+      "round": 5,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28287632,
+      "heapAfter": 36125512,
+      "heapDelta": 7837880,
+      "maxRssBytes": 302759936
+    },
+    {
+      "scenario": "session",
+      "variant": "current",
+      "round": 6,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28286632,
+      "heapAfter": 36117744,
+      "heapDelta": 7831112,
+      "maxRssBytes": 302841856
+    },
+    {
+      "scenario": "session",
+      "variant": "reference",
+      "round": 6,
+      "input": "f38b24f9a62ee539e6fb069ab1cd6de6d7a1e099609e2c89229d61776d8910cc",
+      "output": "1bb7b87b23413c06ab0df869b5f5ce7b7bcbf1b976a5852718ee0a51e6f7f20b",
+      "heapBefore": 28370208,
+      "heapAfter": 37796216,
+      "heapDelta": 9426008,
+      "maxRssBytes": 445153280
+    },
+    {
+      "scenario": "configs",
+      "variant": "reference",
+      "round": 1,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28393480,
+      "heapAfter": 33753008,
+      "heapDelta": 5359528,
+      "maxRssBytes": 265469952
+    },
+    {
+      "scenario": "configs",
+      "variant": "current",
+      "round": 1,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28310096,
+      "heapAfter": 33513856,
+      "heapDelta": 5203760,
+      "maxRssBytes": 228048896
+    },
+    {
+      "scenario": "configs",
+      "variant": "current",
+      "round": 2,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28307392,
+      "heapAfter": 33450096,
+      "heapDelta": 5142704,
+      "maxRssBytes": 227475456
+    },
+    {
+      "scenario": "configs",
+      "variant": "reference",
+      "round": 2,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28394528,
+      "heapAfter": 33804264,
+      "heapDelta": 5409736,
+      "maxRssBytes": 264994816
+    },
+    {
+      "scenario": "configs",
+      "variant": "reference",
+      "round": 3,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28393672,
+      "heapAfter": 43349680,
+      "heapDelta": 14956008,
+      "maxRssBytes": 264962048
+    },
+    {
+      "scenario": "configs",
+      "variant": "current",
+      "round": 3,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28307872,
+      "heapAfter": 33458264,
+      "heapDelta": 5150392,
+      "maxRssBytes": 228376576
+    },
+    {
+      "scenario": "configs",
+      "variant": "current",
+      "round": 4,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28310088,
+      "heapAfter": 33451080,
+      "heapDelta": 5140992,
+      "maxRssBytes": 231096320
+    },
+    {
+      "scenario": "configs",
+      "variant": "reference",
+      "round": 4,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28395128,
+      "heapAfter": 43346136,
+      "heapDelta": 14951008,
+      "maxRssBytes": 264192000
+    },
+    {
+      "scenario": "configs",
+      "variant": "reference",
+      "round": 5,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28394976,
+      "heapAfter": 43351160,
+      "heapDelta": 14956184,
+      "maxRssBytes": 264192000
+    },
+    {
+      "scenario": "configs",
+      "variant": "current",
+      "round": 5,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28310952,
+      "heapAfter": 33452264,
+      "heapDelta": 5141312,
+      "maxRssBytes": 228573184
+    },
+    {
+      "scenario": "configs",
+      "variant": "current",
+      "round": 6,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28309344,
+      "heapAfter": 33514064,
+      "heapDelta": 5204720,
+      "maxRssBytes": 227983360
+    },
+    {
+      "scenario": "configs",
+      "variant": "reference",
+      "round": 6,
+      "input": "ec7bcd86ca80502710ce60071e7631b62c2a8c6f1beca9038a0c2aadfa2587b8",
+      "output": "7ec12da46e422733f1ba16f7c9515f37c07305019afe346e41847a8dc80b50f3",
+      "heapBefore": 28394320,
+      "heapAfter": 43348392,
+      "heapDelta": 14954072,
+      "maxRssBytes": 265912320
+    },
+    {
+      "scenario": "surface",
+      "variant": "reference",
+      "round": 1,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28270360,
+      "heapAfter": 31486248,
+      "heapDelta": 3215888,
+      "maxRssBytes": 221298688
+    },
+    {
+      "scenario": "surface",
+      "variant": "current",
+      "round": 1,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28178968,
+      "heapAfter": 31566448,
+      "heapDelta": 3387480,
+      "maxRssBytes": 218841088
+    },
+    {
+      "scenario": "surface",
+      "variant": "current",
+      "round": 2,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28180560,
+      "heapAfter": 31566360,
+      "heapDelta": 3385800,
+      "maxRssBytes": 218644480
+    },
+    {
+      "scenario": "surface",
+      "variant": "reference",
+      "round": 2,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28267640,
+      "heapAfter": 31482048,
+      "heapDelta": 3214408,
+      "maxRssBytes": 221413376
+    },
+    {
+      "scenario": "surface",
+      "variant": "reference",
+      "round": 3,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28267504,
+      "heapAfter": 31611120,
+      "heapDelta": 3343616,
+      "maxRssBytes": 221822976
+    },
+    {
+      "scenario": "surface",
+      "variant": "current",
+      "round": 3,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28183048,
+      "heapAfter": 31564608,
+      "heapDelta": 3381560,
+      "maxRssBytes": 218120192
+    },
+    {
+      "scenario": "surface",
+      "variant": "current",
+      "round": 4,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28177944,
+      "heapAfter": 31565904,
+      "heapDelta": 3387960,
+      "maxRssBytes": 219463680
+    },
+    {
+      "scenario": "surface",
+      "variant": "reference",
+      "round": 4,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28265368,
+      "heapAfter": 31484480,
+      "heapDelta": 3219112,
+      "maxRssBytes": 222052352
+    },
+    {
+      "scenario": "surface",
+      "variant": "reference",
+      "round": 5,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28268560,
+      "heapAfter": 31368824,
+      "heapDelta": 3100264,
+      "maxRssBytes": 221118464
+    },
+    {
+      "scenario": "surface",
+      "variant": "current",
+      "round": 5,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28182112,
+      "heapAfter": 31566144,
+      "heapDelta": 3384032,
+      "maxRssBytes": 219709440
+    },
+    {
+      "scenario": "surface",
+      "variant": "current",
+      "round": 6,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28181808,
+      "heapAfter": 31567392,
+      "heapDelta": 3385584,
+      "maxRssBytes": 219316224
+    },
+    {
+      "scenario": "surface",
+      "variant": "reference",
+      "round": 6,
+      "input": "3e0f601ed17e9ca6cc3f97e0093fab3a4087ff32b72ee4f3bda00e942312d7a3",
+      "output": "87ee6be93f2e08fb4ed50eceeeb266929d5f74b4db2fc17263e342ca693a5d68",
+      "heapBefore": 28265448,
+      "heapAfter": 31484024,
+      "heapDelta": 3218576,
+      "maxRssBytes": 222216192
+    }
+  ]
+}

@@ -32,12 +32,12 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding:18px 0;font-size
 @media print{body{padding:0;background:white;color:black}.scroll,article{overflow:visible}table{font-size:9px}td{min-width:0}tr{break-inside:avoid}}
 `;
 
-function shell(title: string, body: string) {
+function shell(title: string, body: string, version: 1 | 2 = 1) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>${e(title)} · ReachScope</title><style>${css}</style></head>
-<body><header><b>ReachScope</b><span>Local report · v1</span></header>
+<body><header><b>ReachScope</b><span>Local report · v${version}</span></header>
 <main><h1>${e(title)}</h1>${body}</main><footer>ReachScope · Static evidence for manual review · No external assets</footer></body></html>\n`;
 }
 export function renderSummary(data: Record<string, unknown>, title = 'Database summary') {
@@ -152,5 +152,6 @@ export function semanticHtml(title: string, columns: string[], rows: string[][],
       '<aside>' +
       e(staticCaveat) +
       '</aside>',
-  ).replace('Local report · v1', 'Local report · v2');
+    2,
+  );
 }

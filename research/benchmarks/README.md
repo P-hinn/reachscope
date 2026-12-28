@@ -24,3 +24,11 @@ Der getrennte [Positionssatz](locations-v1.json) umfasst 24 weitere Projekte
 und 53 markierte Aufrufstellen. Die [Auswertungsregeln](../experiments/03-positionsprotokoll.md)
 wurden vor der ersten Positionsmessung festgelegt. Die Marken sind ausschließlich
 für die Auswertung bestimmt. Der Analyzer erhält den bereinigten Text.
+
+Die [dritte Messreihe](v3/PROTOKOLL.md) verwendet die bisherigen Fälle
+erneut und ergänzt markierte Fremdquellen, lokale Deklarationspaare,
+[typgeprüfte Konsumenten](v3/KONSUMENTEN.md), Editierfolgen und einen
+[getrennten Speicherversuch](v3/SPEICHER.md). Die Quelltexte der erfassten
+Fremdpakete werden nicht kopiert. Die [Referenzfassung](reference/README.md)
+enthält ausschließlich eigene ReachScope-Quellen. Die
+[Ergebnisübersicht](../results/v3/README.md) nennt die Befehle.

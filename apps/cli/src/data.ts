@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, lstatSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { AdvisoryDatabase, buildDatabase } from '@reachscope/database';
 import { fetchOsv, importRecords, type SourceInfo } from '@reachscope/advisory-importer';
@@ -16,14 +16,16 @@ export function openRead(settings: Settings) {
   return db;
 }
 export function localRecords(input: string, info: SourceInfo = {}) {
-  const files = statSync(input).isDirectory()
+  const files = lstatSync(input).isDirectory()
     ? readdirSync(input, { withFileTypes: true })
         .filter((d) => d.isFile() && d.name.endsWith('.json'))
         .map((d) => join(input, d.name))
         .sort(compareText)
     : [input];
   if (!files.length) throw new Error('Expected at least one JSON file');
-  return files.flatMap((file) => importRecords(readJson(file), info));
+  const records = files.flatMap((file) => importRecords(readJson(file), info));
+  if (!records.length) throw new Error('Input contains no npm or unassigned advisory records');
+  return records;
 }
 interface Update extends SourceInfo {
   osv?: string;
@@ -44,8 +46,9 @@ export async function update(
       : sample();
   if (!records.length) throw new Error('Input contains no npm or unassigned advisory records');
   mkdirSync(dirname(settings.database), { recursive: true });
-  if (build) return settings.emit(buildDatabase(settings.database, records));
-  using db = new AdvisoryDatabase(settings.database);
-  const result = db.import(records);
-  settings.emit({ ...result, ...db.stats() });
+  settings.emitUpdate(() => {
+    if (build) return buildDatabase(settings.database, records);
+    using db = new AdvisoryDatabase(settings.database);
+    return db.importWithStats(records);
+  });
 }

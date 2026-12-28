@@ -38,3 +38,22 @@ Aufgaben nach Fehleranalyse ist kein unabhängiger Erfolg. Bei 16 zusätzlichen
 Fällen blieben fünf positive Aufrufe unbestätigt. Der externe Versuch deckt
 einzelne Stellen ab. Die inkrementelle Gleichheit ist auf die gemessenen
 Änderungsfolgen beschränkt. [Details](experiments/04-semantik.md).
+
+## Grenzen der dritten Reihe
+
+Die 42 zuerst ausgewählten Fremdquellenpositionen wurden für die
+Weiterentwicklung eingesehen. Der zweite Satz mit 66 Positionen ist
+nach Quellpaket getrennt, aber ebenfalls durch dieselbe Instanz ausgewählt
+und markiert. Es fehlt eine unabhängige Annotation vollständiger Projekte.
+Die Vergleichsdaten der Typprüfung verwenden denselben TypeScript-Parser
+und eine festgelegte Konfiguration. Die synthetischen Konsumenten enthalten
+gezielt paarige Gegenbeispiele. Ein Prüfauftrag kann trotz fehlerfreier
+Typprüfung sinnvoll sein.
+
+Bei veränderlichen Werten, komplexen Schließungen, lokalen
+Framework-Gültigkeitsbereichen oder dynamischen Modulladern können weiterhin
+falsche und fehlende Beobachtungen entstehen. Übereinstimmung mit einem
+vollständigen Lauf erkennt keine gemeinsamen Fehler. Die 37.493 Schritte
+enthalten wiederholte Eingaben und vollständige Neuberechnungen. Zeit- und
+Speicherwerte gelten nur für die dokumentierten Prozesse. Siehe
+[Gegenprüfung](experiments/05-gegenpruefung.md).

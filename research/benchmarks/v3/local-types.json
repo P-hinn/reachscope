@@ -1,0 +1,306 @@
+[
+  {
+    "id": "TYPE-01",
+    "group": "alias",
+    "before": "type Input={value:string}; declare function run(arg:Input):void; export {run};",
+    "after": "type Input={value:number}; declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-02",
+    "group": "interface",
+    "before": "interface Input {value:string} declare function run(arg:Input):void; export {run};",
+    "after": "interface Input {value:number} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-03",
+    "group": "class",
+    "before": "declare class Input {value:string} declare function run(arg:Input):void; export {run};",
+    "after": "declare class Input {value:number} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-04",
+    "group": "enum",
+    "before": "declare enum Input {A=1, B=2} declare function run(arg:Input):void; export {run};",
+    "after": "declare enum Input {A=1, B=3} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-05",
+    "group": "nested",
+    "before": "type Input={env:Options}; interface Options {flag?: string} declare function run(arg:Input):void; export {run};",
+    "after": "type Input={env:Options}; interface Options {flag?: number} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-06",
+    "group": "generic",
+    "before": "type Row<T>={value:T, name:string}; type Input=Row<boolean>; declare function run(arg:Input):void; export {run};",
+    "after": "type Row<T>={value:T, name:number}; type Input=Row<boolean>; declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-07",
+    "group": "recursive",
+    "before": "interface Input {value:string, next?:Input} declare function run(arg:Input):void; export {run};",
+    "after": "interface Input {value:number, next?:Input} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-08",
+    "group": "mutual",
+    "before": "interface Input {next:Other} interface Other {value:string, next:Input} declare function run(arg:Input):void; export {run};",
+    "after": "interface Input {next:Other} interface Other {value:number, next:Input} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-09",
+    "group": "inherits",
+    "before": "interface Parent {kind:string} interface Input extends Parent {} declare function run(arg:Input):void; export {run};",
+    "after": "interface Parent {kind:number} interface Input extends Parent {} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-10",
+    "group": "intersection",
+    "before": "type Item={key:string}; type Input=Item & {i:number}; declare function run(arg:Input):void; export {run};",
+    "after": "type Item={key:number}; type Input=Item & {i:number}; declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-11",
+    "group": "property",
+    "before": "type Input={value:string}; declare function run(arg:Input[\"value\"]):void; export {run};",
+    "after": "type Input={value:number}; declare function run(arg:Input[\"value\"]):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-12",
+    "group": "utility",
+    "before": "type Input={value:string}; declare function run(arg:Partial<Input>):void; export {run};",
+    "after": "type Input={value:number}; declare function run(arg:Partial<Input>):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-13",
+    "group": "result",
+    "before": "type Input={value:string}; declare function run():Input; export {run};",
+    "after": "type Input={value:number}; declare function run():Input; export {run};",
+    "expected": [
+      "run:RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-14",
+    "group": "promise",
+    "before": "type Input={value:string}; declare function run():Promise<Input>; export {run};",
+    "after": "type Input={value:number}; declare function run():Promise<Input>; export {run};",
+    "expected": [
+      "run:RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-15",
+    "group": "both",
+    "before": "type Input={value:string}; declare function run(arg:Input):Input; export {run};",
+    "after": "type Input={value:number}; declare function run(arg:Input):Input; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED",
+      "run:RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-16",
+    "group": "constraint",
+    "before": "type Input={value:string}; declare function run<T extends Input>(v:T):T; export {run};",
+    "after": "type Input={value:number}; declare function run<T extends Input>(v:T):T; export {run};",
+    "expected": [
+      "run:GENERICS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-17",
+    "group": "default",
+    "before": "type Input={value:string}; declare function run<T=Input>(v:T):void; export {run};",
+    "after": "type Input={value:number}; declare function run<T=Input>(v:T):void; export {run};",
+    "expected": [
+      "run:GENERICS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-18",
+    "group": "predicate",
+    "before": "type Input={value:string}; declare function run(x:unknown):x is Input; export {run};",
+    "after": "type Input={value:number}; declare function run(x:unknown):x is Input; export {run};",
+    "expected": [
+      "run:RETURN_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-19",
+    "group": "variable",
+    "before": "type Input={value:string}; declare const run:(v:Input)=>void; export {run};",
+    "after": "type Input={value:number}; declare const run:(v:Input)=>void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-20",
+    "group": "overload",
+    "before": "type Input={value:string}; declare function run(arg:Input):void; declare function run(n:42):void; export {run};",
+    "after": "type Input={value:number}; declare function run(arg:Input):void; declare function run(n:42):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-21",
+    "group": "parameter-alias",
+    "before": "type Handler=(input:string)=>void; declare function run(fn:Handler):void; export {run};",
+    "after": "type Handler=(input:number)=>void; declare function run(fn:Handler):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-22",
+    "group": "value-shape",
+    "before": "type Input={value:string}; declare const run:{active:Input}; export {run};",
+    "after": "type Input={value:number}; declare const run:{active:Input}; export {run};",
+    "expected": [
+      "run:SHAPE_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-23",
+    "group": "public",
+    "before": "type Input={value:string}; declare function run(arg:Input):void; export {Input,run};",
+    "after": "type Input={value:number}; declare function run(arg:Input):void; export {Input,run};",
+    "expected": [
+      "Input:SHAPE_CHANGED",
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-24",
+    "group": "chain",
+    "before": "interface First {parent?:Second; kind:string} type Second = First | undefined; type Input={data:Second}; declare function run(arg:Input):void; export {run};",
+    "after": "interface First {parent?:Second; kind:number} type Second = First | undefined; type Input={data:Second}; declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-25",
+    "group": "unrelated",
+    "before": "type Input={value:string}; declare function run():number; export {run};",
+    "after": "type Input={value:number}; declare function run():number; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-26",
+    "group": "shadowed",
+    "before": "type Input={value:string}; declare function run<Input>(value:Input): Input; export {run};",
+    "after": "type Input={value:number}; declare function run<Input>(value:Input): Input; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-27",
+    "group": "shadowed-nested",
+    "before": "type Input={value:string}; declare function run(fn:<Input>(value:Input)=>Input):void; export {run};",
+    "after": "type Input={value:number}; declare function run(fn:<Input>(value:Input)=>Input):void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-28",
+    "group": "property-name",
+    "before": "type Input={value:string}; declare function run(v: {Input: 0}): void; export {run};",
+    "after": "type Input={value:number}; declare function run(v: {Input: 0}): void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-29",
+    "group": "name-literal",
+    "before": "type Input={value:string}; declare function run(x: \"Input\"): void; export {run};",
+    "after": "type Input={value:number}; declare function run(x: \"Input\"): void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-30",
+    "group": "parameter-name",
+    "before": "type Input={value:string}; declare function run(Input:number):void; export {run};",
+    "after": "type Input={value:number}; declare function run(Input:number):void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-31",
+    "group": "trivia",
+    "before": "type Input={value:string}; declare function run(arg:Input):void; export {run};",
+    "after": "type Input={value: /* label */ (string)}; declare function run(arg:Input):void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-32",
+    "group": "nested-binding",
+    "before": " declare function run(fn: (x: string) => x is \"ok\"): void; export {run};",
+    "after": " declare function run(fn: (y: string) => y is \"ok\"): void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-33",
+    "group": "generic-binding",
+    "before": "type Input<T>={field:T}; declare function run(x:Input<1>):void; export {run};",
+    "after": "type Input<K>={field:K}; declare function run(x:Input<1>):void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-34",
+    "group": "member",
+    "before": "interface Input {method(a:string):void} declare function run(arg:Input):void; export {run};",
+    "after": "interface Input {method(b:string):void} declare function run(arg:Input):void; export {run};",
+    "expected": []
+  },
+  {
+    "id": "TYPE-35",
+    "group": "method-shape",
+    "before": "interface Input {load(a:string):void} declare function run(arg:Input):void; export {run};",
+    "after": "interface Input {save(a:string):void} declare function run(arg:Input):void; export {run};",
+    "expected": [
+      "run:PARAMETERS_CHANGED"
+    ]
+  },
+  {
+    "id": "TYPE-36",
+    "group": "constructor",
+    "before": "declare class Input {constructor(name:string)} declare function run(arg:Input):void; export {run};",
+    "after": "declare class Input {constructor(key:string)} declare function run(arg:Input):void; export {run};",
+    "expected": []
+  }
+]

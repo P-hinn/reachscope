@@ -12,13 +12,19 @@ import {
 import { migrate, transaction, databaseVersion } from './migrations.js';
 export { databaseVersion };
 
+function hashText(text: string) {
+  return createHash('sha256').update(text).digest('hex');
+}
 export function digest(value: unknown): string {
-  return createHash('sha256').update(canonicalJson(value)).digest('hex');
+  return hashText(canonicalJson(value));
 }
 
 import { currentRecords, currentCount, conflicts } from './snapshot.js';
 export * from './snapshot.js';
 export function statistics(history: Advisory[]) {
+  return summarize(history, history.map(digest).sort(compareText));
+}
+function summarize(history: Advisory[], sortedDigests: string[]) {
   const records = currentRecords(history);
   const withFunctions = records.filter((r) =>
     r.affected.some((b) => b.functions !== UNKNOWN),
@@ -38,7 +44,7 @@ export function statistics(history: Advisory[]) {
     unassigned: records.filter((r) => r.packageName === UNKNOWN).length,
     withdrawn: records.filter((r) => r.withdrawn !== UNKNOWN).length,
     conflictingIdentities: conflicts(records).size,
-    snapshot: digest(history.map((record) => digest(record)).sort(compareText)),
+    snapshot: digest(sortedDigests),
   };
 }
 export type Statistics = ReturnType<typeof statistics>;
@@ -71,10 +77,23 @@ export class AdvisoryDatabase {
 
   /** Inserts are atomic. Exact repeats are no-ops, independent of input order. */
   import(input: readonly unknown[]): { inserted: number; duplicates: number } {
+    return this.#batch(input, (result) => result);
+  }
+
+  /** Verify and summarize the resulting history before committing the batch. */
+  importWithStats(input: readonly unknown[]) {
+    return this.#batch(input, (result) => ({ ...result, ...this.stats() }));
+  }
+
+  #batch<T>(
+    input: readonly unknown[],
+    complete: (result: { inserted: number; duplicates: number }) => T,
+  ): T {
     const records = input
       .map((item) => {
         const record = advisorySchema.parse(item);
-        return { record, key: digest(record) };
+        const payload = canonicalJson(record);
+        return { record, payload, key: hashText(payload) };
       })
       .sort((a, b) => compareText(a.key, b.key));
     const insert = this.#db.prepare(
@@ -82,18 +101,12 @@ export class AdvisoryDatabase {
     );
     return transaction(this.#db, () => {
       let inserted = 0;
-      for (const { record, key } of records) {
+      for (const { record, key, payload } of records) {
         inserted += Number(
-          insert.run(
-            key,
-            record.advisoryId,
-            record.packageName,
-            record.modified,
-            canonicalJson(record),
-          ).changes,
+          insert.run(key, record.advisoryId, record.packageName, record.modified, payload).changes,
         );
       }
-      return { inserted, duplicates: records.length - inserted };
+      return complete({ inserted, duplicates: records.length - inserted });
     });
   }
 
@@ -135,7 +148,14 @@ export class AdvisoryDatabase {
     return canonicalJson(this.history()) + '\n';
   }
   stats(): Statistics {
-    return statistics(this.history());
+    const history: Advisory[] = [];
+    const digests: string[] = [];
+    for (const row of this.#db.prepare('SELECT * FROM revisions ORDER BY digest').iterate()) {
+      // Only reuse a stored digest after checking it against the validated payload.
+      history.push(decode(row));
+      digests.push(String(row.digest));
+    }
+    return summarize(history, digests);
   }
   validate(): Statistics {
     if (this.#db.prepare('PRAGMA integrity_check').get()?.integrity_check !== 'ok')

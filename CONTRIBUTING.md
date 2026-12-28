@@ -29,15 +29,28 @@ pnpm install --frozen-lockfile
 pnpm check
 pnpm build
 pnpm research:verify
+pnpm research:v2:verify
+pnpm research:v3:verify
 ```
+
+The first two research commands replay the historical implementation.
+The third runs today's code and checks its results against the v3 archive.
+Use `pnpm research:v3:stress` for the larger session test and
+`pnpm research:v3:profile` for local timings. Use `pnpm research:v3:memory`
+for isolated memory measurements in fresh processes.
+Read [ADR 8](documentation/decisions/0008-replay.md) before changing an
+analyzer or a file shared with the historical implementation.
 
 `pnpm check` builds the CLI and libraries, runs Vitest, type checks the workspace
 and scripts, runs ESLint and checks Prettier output. `pnpm build` also produces
 the local documentation and standalone explorer. For UI work, install the
-Playwright browser once using `pnpm exec playwright install chromium` and run
-`pnpm test:explorer`. The browser test uses a local file with networking disabled.
+Playwright browser once using `pnpm exec playwright install chromium`. Run
+`pnpm test:explorer` for the standalone app and `pnpm test:docs` to check the
+[built guides, links and search](apps/docs/README.md). Both checks run offline.
 Use `pnpm release:verify` to check distribution artifacts. On a fresh machine
 follow the [cache preparation instructions](documentation/release/README.md#build-and-inspect).
+Use `pnpm release:verify --compare-reports` for the extended CLI comparison
+between the workspace and the extracted kit.
 
 ## Make a focused change
 

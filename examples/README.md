@@ -20,3 +20,29 @@ barrel and a TSX consumer. Run `pnpm reachscope usage @demo/canvas examples/api-
 from the workspace root. The [upgrade guide](../apps/docs/reference/semantic.md)
 shows how to compare versions and inspect the consumer path. Do not install
 or run the example.
+
+## Check an aliased subpath before an upgrade
+
+```sh
+pnpm reachscope usage @demo/colors examples/entrypoint-upgrade --symbol mix
+pnpm reachscope usage @demo/colors/browser examples/entrypoint-upgrade --symbol mix
+node apps/cli/dist/bin.js migration examples/entrypoint-upgrade --package @demo/colors/browser --before examples/entrypoint-upgrade/before.d.ts --after examples/entrypoint-upgrade/after.d.ts --offline --format json --fail-on-review
+```
+
+The manifest declares an npm alias. The first command shows the package
+across entry points. The second isolates `palette/browser` at
+`client.ts:4:43`. The last command deliberately exits with status 3 after
+writing JSON. Both tasks concern that one call to `mix`. Review its argument
+and how the return value is used. Neither the server nor the root entry
+belongs to that comparison.
+
+## Inspect an indirect type change
+
+```sh
+pnpm reachscope migration examples/indirect-change --package @demo/jobs --before examples/indirect-change/before.d.ts --after examples/indirect-change/after.d.ts --offline
+```
+
+Both versions declare `run(input: Input): void`. The nested `Options.enabled`
+field changes from string to boolean. Follow the `Input → Options` evidence
+to the declaration, then inspect `start` in `app.ts:3:1`. Both names refer to
+the same library function. Add `--format json` for structured type evidence.

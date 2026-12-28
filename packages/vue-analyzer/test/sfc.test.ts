@@ -4,6 +4,23 @@ import { analyzeVue, projectVue } from '../src/index.js';
 
 const setup = (body: string, imports = "import {go,load} from 'ink';") =>
   `<script setup lang="ts">${imports}</script>\n<template>${body}</template>`;
+it('keeps script calls and locates DOM diagnostics in the original malformed template', () => {
+  const { entries, diagnostics } = analyzeVue(
+    setup('\n<img a="b" a="c"/>', 'import {go} from "ink"; go();'),
+    'views/Picture.vue',
+  );
+  expect(entries).toContainEqual(
+    expect.objectContaining({
+      state: 'STATIC_CALL_OBSERVED',
+      file: 'views/Picture.vue',
+      symbol: 'go',
+      line: 1,
+    }),
+  );
+  expect(diagnostics).toContainEqual(
+    expect.objectContaining({ code: 'VUE_DOM', file: 'views/Picture.vue', line: 3, column: 12 }),
+  );
+});
 function template(source: string) {
   const inventory = analyzeVue(source, 'src/File.vue');
   const entries = inventory.entries.filter((e) => e.method === 'vue-template');
@@ -137,4 +154,28 @@ it('reports unresolved injected globals without confusing Vue builtins', () => {
   expect(template(input).diagnostics.map((d) => d.message)).toEqual([
     'No static binding for $theme',
   ]);
+});
+
+describe('decoded expression positions', () => {
+  it.each([
+    '<button @click="true &amp&amp go()"/>',
+    '<button @click="true &#38&#38 go()"/>',
+    '<button @click="true &#x26&#X26 go()"/>',
+    '<span :value="\'&ampx\' &amp;&amp; go()"/>',
+    '{{ "&ampx" && go() }}',
+    '{{ "&#x1f601 &copy" && go() }}',
+    '{{ "&NotEqualTilde;" && go() }}',
+    '<div v-for="i of true &amp;&amp; go()"/>',
+    '<div v-for="i of true &#38&#38 go()"/>',
+    '<div v-for="(n = \'&amp;\') of go()"/>',
+    '<div v-for="(go = \'&amp;\') of go()"/>',
+    '<div v-for="x of go() &amp;&amp; go()"/>',
+    '<div v-for="x of (\'🍋\' &amp;&amp; go())   "/>',
+  ])('points to every original identifier in %s', (body) => {
+    const input = setup(body);
+    const calls = template(input).entries.filter((e) => e.state === 'STATIC_CALL_OBSERVED');
+    expect(calls.map(({ line, column, symbol }) => [line, column, symbol])).toEqual(
+      [...('<template>' + body).matchAll(/go\(/g)].map((hit) => [2, hit.index + 1, 'go']),
+    );
+  });
 });

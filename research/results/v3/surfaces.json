@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 3,
+  "method": "fc5b9d6d20a1acfbeea27230623663b757f3de50d85f8d4576710c1f6cc730c6",
+  "reference": {
+    "count": 36,
+    "exact": 14,
+    "inputSha256": "00c001b4aeecc6d7458d788c84d50ecdede8ab3a385243ae7ca5957344afe8c8",
+    "rows": [
+      {
+        "id": "API-01",
+        "group": "receiver",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "API-02",
+        "group": "receiver",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-03",
+        "group": "receiver",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-04",
+        "group": "receiver",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "API-05",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-06",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_ADDED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-07",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "actual": [
+          "OVERLOADS_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-08",
+        "group": "value",
+        "expected": [
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "API-09",
+        "group": "value",
+        "expected": [
+          "VALUE_EXPORT_ADDED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "API-10",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "API-11",
+        "group": "value",
+        "expected": [],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-12",
+        "group": "callable",
+        "expected": [],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-13",
+        "group": "callable",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-14",
+        "group": "callable",
+        "expected": [],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-15",
+        "group": "callable",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-16",
+        "group": "callable",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-17",
+        "group": "callable",
+        "expected": [
+          "OVERLOADS_CHANGED"
+        ],
+        "actual": [
+          "OVERLOADS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-18",
+        "group": "identity",
+        "expected": [],
+        "actual": [
+          "GENERICS_CHANGED",
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-19",
+        "group": "identity",
+        "expected": [],
+        "actual": [
+          "GENERICS_CHANGED",
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-20",
+        "group": "identity",
+        "expected": [
+          "GENERICS_CHANGED"
+        ],
+        "actual": [
+          "GENERICS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-21",
+        "group": "identity",
+        "expected": [
+          "GENERICS_CHANGED"
+        ],
+        "actual": [
+          "GENERICS_CHANGED",
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-22",
+        "group": "identity",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "GENERICS_CHANGED",
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-23",
+        "group": "identity",
+        "expected": [
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "GENERICS_CHANGED",
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-24",
+        "group": "identity",
+        "expected": [],
+        "actual": [
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-25",
+        "group": "identity",
+        "expected": [
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-26",
+        "group": "identity",
+        "expected": [],
+        "actual": [
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-27",
+        "group": "literal",
+        "expected": [],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-28",
+        "group": "literal",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-29",
+        "group": "literal",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-30",
+        "group": "literal",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-31",
+        "group": "literal",
+        "expected": [
+          "SHAPE_CHANGED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-32",
+        "group": "literal",
+        "expected": [],
+        "actual": [
+          "GENERICS_CHANGED",
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "API-33",
+        "group": "default",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-34",
+        "group": "default",
+        "expected": [
+          "RETURN_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "API-35",
+        "group": "default",
+        "expected": [
+          "REMOVED_EXPORT"
+        ],
+        "actual": [
+          "REMOVED_EXPORT"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-36",
+        "group": "default",
+        "expected": [
+          "ADDED_EXPORT"
+        ],
+        "actual": [
+          "ADDED_EXPORT"
+        ],
+        "exact": true
+      }
+    ]
+  },
+  "current": {
+    "count": 36,
+    "exact": 36,
+    "inputSha256": "00c001b4aeecc6d7458d788c84d50ecdede8ab3a385243ae7ca5957344afe8c8",
+    "rows": [
+      {
+        "id": "API-01",
+        "group": "receiver",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-02",
+        "group": "receiver",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-03",
+        "group": "receiver",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-04",
+        "group": "receiver",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-05",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-06",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_ADDED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_ADDED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-07",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED",
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-08",
+        "group": "value",
+        "expected": [
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "actual": [
+          "VALUE_EXPORT_REMOVED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-09",
+        "group": "value",
+        "expected": [
+          "VALUE_EXPORT_ADDED"
+        ],
+        "actual": [
+          "VALUE_EXPORT_ADDED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-10",
+        "group": "value",
+        "expected": [
+          "SHAPE_CHANGED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-11",
+        "group": "value",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-12",
+        "group": "callable",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-13",
+        "group": "callable",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-14",
+        "group": "callable",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-15",
+        "group": "callable",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-16",
+        "group": "callable",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-17",
+        "group": "callable",
+        "expected": [
+          "OVERLOADS_CHANGED"
+        ],
+        "actual": [
+          "OVERLOADS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-18",
+        "group": "identity",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-19",
+        "group": "identity",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-20",
+        "group": "identity",
+        "expected": [
+          "GENERICS_CHANGED"
+        ],
+        "actual": [
+          "GENERICS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-21",
+        "group": "identity",
+        "expected": [
+          "GENERICS_CHANGED"
+        ],
+        "actual": [
+          "GENERICS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-22",
+        "group": "identity",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-23",
+        "group": "identity",
+        "expected": [
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-24",
+        "group": "identity",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-25",
+        "group": "identity",
+        "expected": [
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-26",
+        "group": "identity",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-27",
+        "group": "literal",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-28",
+        "group": "literal",
+        "expected": [
+          "PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-29",
+        "group": "literal",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-30",
+        "group": "literal",
+        "expected": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "PARAMETERS_CHANGED",
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-31",
+        "group": "literal",
+        "expected": [
+          "SHAPE_CHANGED"
+        ],
+        "actual": [
+          "SHAPE_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-32",
+        "group": "literal",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-33",
+        "group": "default",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "API-34",
+        "group": "default",
+        "expected": [
+          "RETURN_CHANGED"
+        ],
+        "actual": [
+          "RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-35",
+        "group": "default",
+        "expected": [
+          "REMOVED_EXPORT"
+        ],
+        "actual": [
+          "REMOVED_EXPORT"
+        ],
+        "exact": true
+      },
+      {
+        "id": "API-36",
+        "group": "default",
+        "expected": [
+          "ADDED_EXPORT"
+        ],
+        "actual": [
+          "ADDED_EXPORT"
+        ],
+        "exact": true
+      }
+    ]
+  }
+}

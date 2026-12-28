@@ -1,0 +1,436 @@
+[
+  {
+    "project": "cross-spawn@7.1.2",
+    "path": "lib/util/resolveCommand.js",
+    "sha256": "34480358d5be44e7349b78ce7fcad57f85b3264408b5333acd4455297e12fdfe",
+    "points": [
+      {
+        "line": 34,
+        "column": 26,
+        "packageName": "which",
+        "symbol": "sync",
+        "expected": true
+      },
+      {
+        "line": 35,
+        "column": 23,
+        "packageName": "path-key",
+        "symbol": "*",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "cross-spawn@7.1.2",
+    "path": "lib/util/readShebang.js",
+    "sha256": "db43f4cd694638b5bc9d2f5ce8d215d1a1a6780ceeffec6412327098b52bbee9",
+    "points": [
+      {
+        "line": 26,
+        "column": 12,
+        "packageName": "shebang-command",
+        "symbol": "*",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "which@2.0.2",
+    "path": "which.js",
+    "sha256": "76845e1fe7851267fb7ee72b18f2d916996d330150e31e48f4657a79e9b46b5b",
+    "points": [
+      {
+        "line": 73,
+        "column": 5,
+        "packageName": "isexe",
+        "symbol": "*",
+        "expected": true
+      },
+      {
+        "line": 104,
+        "column": 26,
+        "packageName": "isexe",
+        "symbol": "sync",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "p-limit@3.1.0",
+    "path": "index.js",
+    "sha256": "ec25b742450df200d287bd9790451e203e2a99066f615b43f034e731afa0697f",
+    "points": [
+      {
+        "line": 9,
+        "column": 20,
+        "packageName": "yocto-queue",
+        "symbol": "*",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "postcss@8.5.35",
+    "path": "lib/input.js",
+    "sha256": "7301c58cb7b7e6cf416dc3658a6bfc23852f8cead7cd5518f8d3db29b787752a",
+    "points": [
+      {
+        "line": 14,
+        "column": 34,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapConsumer",
+        "expected": false
+      },
+      {
+        "line": 14,
+        "column": 55,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapGenerator",
+        "expected": false
+      },
+      {
+        "line": 80,
+        "column": 33,
+        "packageName": "nanoid",
+        "symbol": "nanoid",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "postcss@8.5.35",
+    "path": "lib/css-syntax-error.js",
+    "sha256": "521e88cc3baee10935a09d6d2d84cfebd987bc1697b28cc2412e62b2157d8b1d",
+    "points": [
+      {
+        "line": 54,
+        "column": 37,
+        "packageName": "picocolors",
+        "symbol": "isColorSupported",
+        "expected": false
+      },
+      {
+        "line": 60,
+        "column": 38,
+        "packageName": "picocolors",
+        "symbol": "createColors",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "postcss@8.5.35",
+    "path": "lib/terminal-highlight.js",
+    "sha256": "27f1eb6cc633f3947e053c96f16b1754bcffcda2742ecc9a1e11cc2a75d70d9b",
+    "points": [
+      {
+        "line": 14,
+        "column": 13,
+        "packageName": "picocolors",
+        "symbol": "yellow",
+        "expected": false
+      },
+      {
+        "line": 26,
+        "column": 19,
+        "packageName": "picocolors",
+        "symbol": "gray",
+        "expected": false
+      },
+      {
+        "line": 28,
+        "column": 18,
+        "packageName": "picocolors",
+        "symbol": "green",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "postcss@8.5.35",
+    "path": "lib/map-generator.js",
+    "sha256": "ff28666bbd0f23d1c5e5fbf96eb74c0c3857ae9bcbae711fb78eae8ce8ff257d",
+    "points": [
+      {
+        "line": 53,
+        "column": 19,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapConsumer",
+        "expected": true
+      },
+      {
+        "line": 126,
+        "column": 37,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapGenerator.fromSourceMap",
+        "expected": true
+      },
+      {
+        "line": 130,
+        "column": 22,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapGenerator",
+        "expected": true
+      },
+      {
+        "line": 156,
+        "column": 20,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapGenerator",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "postcss@8.5.35",
+    "path": "lib/previous-map.js",
+    "sha256": "b4366aa3ece447686c49df4d192a67d322f14e0c0f2c460ee1fd181c7a7d7405",
+    "points": [
+      {
+        "line": 44,
+        "column": 32,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapConsumer",
+        "expected": true
+      },
+      {
+        "line": 133,
+        "column": 34,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapConsumer",
+        "expected": false
+      },
+      {
+        "line": 134,
+        "column": 35,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapGenerator.fromSourceMap",
+        "expected": true
+      },
+      {
+        "line": 135,
+        "column": 34,
+        "packageName": "source-map-js",
+        "symbol": "SourceMapGenerator",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "unist-util-visit@5.2.0",
+    "path": "lib/index.js",
+    "sha256": "ec6b08a291864f9ad9021582f4502c2a84ddfa4b9bdad027ace30d50e08d7fb4",
+    "points": [
+      {
+        "line": 168,
+        "column": 9,
+        "packageName": "unist-util-visit-parents",
+        "symbol": "CONTINUE",
+        "expected": false
+      },
+      {
+        "line": 268,
+        "column": 5,
+        "packageName": "unist-util-visit-parents",
+        "symbol": "visitParents",
+        "expected": true
+      },
+      {
+        "line": 270,
+        "column": 5,
+        "packageName": "unist-util-visit-parents",
+        "symbol": "visitParents",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "unist-util-visit-parents@6.1.0",
+    "path": "lib/index.js",
+    "sha256": "ab513737db9f8810d38f888f1f79a0db8de0336bcf771b4ea22d9ec315b26885",
+    "points": [
+      {
+        "line": 466,
+        "column": 14,
+        "packageName": "unist-util-is",
+        "symbol": "convert",
+        "expected": true
+      },
+      {
+        "line": 500,
+        "column": 22,
+        "packageName": "unist-util-visit-parents",
+        "symbol": "color",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "micromark-util-sanitize-uri@2.0.1",
+    "path": "index.js",
+    "sha256": "c8c100c6e730dd6b19ecaa70ef9f1da99c10c415dc9b6539820d41756c0fc197",
+    "points": [
+      {
+        "line": 26,
+        "column": 17,
+        "packageName": "micromark-util-encode",
+        "symbol": "encode",
+        "expected": true
+      },
+      {
+        "line": 69,
+        "column": 24,
+        "packageName": "micromark-util-character",
+        "symbol": "asciiAlphanumeric",
+        "expected": true
+      },
+      {
+        "line": 69,
+        "column": 74,
+        "packageName": "micromark-util-character",
+        "symbol": "asciiAlphanumeric",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "mdast-util-to-hast@13.2.2",
+    "path": "lib/handlers/link.js",
+    "sha256": "ac8d90073fee56d692f964775332dce0ffda38b07f86f1b412212f21f1d19d1e",
+    "points": [
+      {
+        "line": 21,
+        "column": 29,
+        "packageName": "micromark-util-sanitize-uri",
+        "symbol": "normalizeUri",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "mdast-util-to-hast@13.2.2",
+    "path": "lib/handlers/image.js",
+    "sha256": "06c2c63d11c4ef7b0fe8f082ec2fe47ffd5bf00e7a2a2d4756515951dccad50e",
+    "points": [
+      {
+        "line": 21,
+        "column": 28,
+        "packageName": "micromark-util-sanitize-uri",
+        "symbol": "normalizeUri",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "mdast-util-to-hast@13.2.2",
+    "path": "lib/handlers/footnote-reference.js",
+    "sha256": "f5c49df607b90b1a1e89b754cfdd3290f49e5ca42b5af9ea9a01f1af1ccacae8",
+    "points": [
+      {
+        "line": 25,
+        "column": 18,
+        "packageName": "micromark-util-sanitize-uri",
+        "symbol": "normalizeUri",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "mdast-util-to-hast@13.2.2",
+    "path": "lib/index.js",
+    "sha256": "f6e0be6ee208cd0d0d6ee5a532cc61d9a6a88b87de60d2453a241f3e5a113413",
+    "points": [
+      {
+        "line": 101,
+        "column": 5,
+        "packageName": "devlop",
+        "symbol": "ok",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "mdast-util-to-hast@13.2.2",
+    "path": "lib/state.js",
+    "sha256": "1326729d90c36302989eec871213f1415dc404840efb90f4b45aa674cd732eb3",
+    "points": [
+      {
+        "line": 226,
+        "column": 3,
+        "packageName": "unist-util-visit",
+        "symbol": "visit",
+        "expected": true
+      },
+      {
+        "line": 266,
+        "column": 20,
+        "packageName": "@ungap/structured-clone",
+        "symbol": "default",
+        "expected": true
+      },
+      {
+        "line": 270,
+        "column": 14,
+        "packageName": "@ungap/structured-clone",
+        "symbol": "default",
+        "expected": true
+      },
+      {
+        "line": 336,
+        "column": 36,
+        "packageName": "unist-util-position",
+        "symbol": "position",
+        "expected": true
+      },
+      {
+        "line": 378,
+        "column": 40,
+        "packageName": "@ungap/structured-clone",
+        "symbol": "default",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "project": "ajv@8.20.0",
+    "path": "lib/runtime/uri.ts",
+    "sha256": "4723aa43822e1cf2291029fe9038f317cca49ee685f59b2e48eb154f716a8edb",
+    "points": [
+      {
+        "line": 6,
+        "column": 16,
+        "packageName": "fast-uri",
+        "symbol": "*",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "ajv@8.20.0",
+    "path": "lib/runtime/equal.ts",
+    "sha256": "013de4ec7e4006015ef49ec787737636dc048a913aad0922295fc8b0eb15aa10",
+    "points": [
+      {
+        "line": 7,
+        "column": 16,
+        "packageName": "fast-deep-equal",
+        "symbol": "*",
+        "expected": false
+      }
+    ]
+  },
+  {
+    "project": "ajv@8.20.0",
+    "path": "lib/runtime/re2.ts",
+    "sha256": "10841997f170df64628a12998362f97dec5052d06495a20ad72f725bd1bac2e7",
+    "points": [
+      {
+        "line": 6,
+        "column": 16,
+        "packageName": "re2",
+        "symbol": "*",
+        "expected": false
+      }
+    ]
+  }
+]

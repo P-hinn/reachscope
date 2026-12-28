@@ -1,0 +1,1603 @@
+{
+  "schemaVersion": 3,
+  "method": "fc5b9d6d20a1acfbeea27230623663b757f3de50d85f8d4576710c1f6cc730c6",
+  "reference": {
+    "inputSha256": "1ddf2cec3c9a9dc6fe8fac026e829e88a38712326518feb1efdf09482a43266a",
+    "compiler": "6.0.3",
+    "count": 46,
+    "initialErrors": 0,
+    "unexpected": 0,
+    "errors": 25,
+    "flaggedErrors": 18,
+    "flaggedClean": 15,
+    "rows": [
+      {
+        "id": "USE-01",
+        "group": "removed",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2305,
+            "line": 1,
+            "column": 9
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "REMOVED_EXPORT",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-02",
+        "group": "removed-import",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2305,
+            "line": 1,
+            "column": 9
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "REMOVED_EXPORT",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-03",
+        "group": "narrow",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-04",
+        "group": "narrow",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-05",
+        "group": "widen",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-06",
+        "group": "arity",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2554,
+            "line": 2,
+            "column": 1
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-07",
+        "group": "optional",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-08",
+        "group": "return",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 7
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-09",
+        "group": "return",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-10",
+        "group": "overload",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "OVERLOADS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-11",
+        "group": "overload",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "OVERLOADS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-12",
+        "group": "order",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 7
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-13",
+        "group": "order",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-14",
+        "group": "constraint",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "GENERICS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-15",
+        "group": "constraint",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "GENERICS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-16",
+        "group": "type-rename",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          },
+          {
+            "symbol": "run",
+            "code": "GENERICS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          },
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-17",
+        "group": "callback",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-18",
+        "group": "callback",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-19",
+        "group": "receiver",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2684,
+            "line": 2,
+            "column": 1
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-20",
+        "group": "default",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 1,
+            "column": 35
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "default",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-21",
+        "group": "namespace",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 1,
+            "column": 36
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-22",
+        "group": "alias",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 3
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-23",
+        "group": "callable",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-24",
+        "group": "predicate",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 43
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-25",
+        "group": "predicate",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-26",
+        "group": "input",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 6
+          }
+        ],
+        "tasks": []
+      },
+      {
+        "id": "USE-27",
+        "group": "nested",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 11
+          }
+        ],
+        "tasks": []
+      },
+      {
+        "id": "USE-28",
+        "group": "output",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 7
+          }
+        ],
+        "tasks": []
+      },
+      {
+        "id": "USE-29",
+        "group": "output",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-30",
+        "group": "extends",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 6
+          }
+        ],
+        "tasks": []
+      },
+      {
+        "id": "USE-31",
+        "group": "enum",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": []
+      },
+      {
+        "id": "USE-32",
+        "group": "enum",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-33",
+        "group": "type-consumer",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 14
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-34",
+        "group": "type-consumer",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-35",
+        "group": "value-erased",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 1362,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": []
+      },
+      {
+        "id": "USE-36",
+        "group": "erased-type-only",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-37",
+        "group": "unrelated",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-38",
+        "group": "added",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-39",
+        "group": "nested-rename",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-40",
+        "group": "trivia",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          },
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-41",
+        "group": "generic-scope",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-42",
+        "group": "class-method",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 19
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "Brush",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-43",
+        "group": "class-method",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "Brush",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-44",
+        "group": "readonly",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2540,
+            "line": 2,
+            "column": 24
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-45",
+        "group": "readonly",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-46",
+        "group": "commonjs",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 1,
+            "column": 42
+          }
+        ],
+        "tasks": []
+      }
+    ]
+  },
+  "current": {
+    "inputSha256": "1ddf2cec3c9a9dc6fe8fac026e829e88a38712326518feb1efdf09482a43266a",
+    "compiler": "6.0.3",
+    "count": 46,
+    "initialErrors": 0,
+    "unexpected": 0,
+    "errors": 25,
+    "flaggedErrors": 25,
+    "flaggedClean": 14,
+    "rows": [
+      {
+        "id": "USE-01",
+        "group": "removed",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2305,
+            "line": 1,
+            "column": 9
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "REMOVED_EXPORT",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-02",
+        "group": "removed-import",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2305,
+            "line": 1,
+            "column": 9
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "REMOVED_EXPORT",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-03",
+        "group": "narrow",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-04",
+        "group": "narrow",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-05",
+        "group": "widen",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-06",
+        "group": "arity",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2554,
+            "line": 2,
+            "column": 1
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-07",
+        "group": "optional",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-08",
+        "group": "return",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 7
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-09",
+        "group": "return",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-10",
+        "group": "overload",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "OVERLOADS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-11",
+        "group": "overload",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "OVERLOADS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-12",
+        "group": "order",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 7
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-13",
+        "group": "order",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-14",
+        "group": "constraint",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "GENERICS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-15",
+        "group": "constraint",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "GENERICS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-16",
+        "group": "type-rename",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-17",
+        "group": "callback",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-18",
+        "group": "callback",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-19",
+        "group": "receiver",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2684,
+            "line": 2,
+            "column": 1
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-20",
+        "group": "default",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 1,
+            "column": 35
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "default",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-21",
+        "group": "namespace",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 1,
+            "column": 36
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-22",
+        "group": "alias",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 3
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-23",
+        "group": "callable",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-24",
+        "group": "predicate",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 43
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-25",
+        "group": "predicate",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-26",
+        "group": "input",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 6
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-27",
+        "group": "nested",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 11
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-28",
+        "group": "output",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 7
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-29",
+        "group": "output",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "RETURN_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-30",
+        "group": "extends",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 6
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-31",
+        "group": "enum",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-32",
+        "group": "enum",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "run",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-33",
+        "group": "type-consumer",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2322,
+            "line": 2,
+            "column": 14
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-34",
+        "group": "type-consumer",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-35",
+        "group": "value-erased",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 1362,
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "VALUE_EXPORT_REMOVED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-36",
+        "group": "erased-type-only",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-37",
+        "group": "unrelated",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-38",
+        "group": "added",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-39",
+        "group": "nested-rename",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-40",
+        "group": "trivia",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-41",
+        "group": "generic-scope",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": []
+      },
+      {
+        "id": "USE-42",
+        "group": "class-method",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 2,
+            "column": 19
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "Brush",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-43",
+        "group": "class-method",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "Brush",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-44",
+        "group": "readonly",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2540,
+            "line": 2,
+            "column": 24
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-45",
+        "group": "readonly",
+        "expected": "CLEAN",
+        "initial": [],
+        "actual": "CLEAN",
+        "diagnosticsAfter": [],
+        "tasks": [
+          {
+            "symbol": "Box",
+            "code": "SHAPE_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      },
+      {
+        "id": "USE-46",
+        "group": "commonjs",
+        "expected": "ERROR",
+        "initial": [],
+        "actual": "ERROR",
+        "diagnosticsAfter": [
+          {
+            "code": 2345,
+            "line": 1,
+            "column": 42
+          }
+        ],
+        "tasks": [
+          {
+            "symbol": "export=",
+            "code": "PARAMETERS_CHANGED",
+            "quality": "CONFIRMED_STATIC"
+          }
+        ]
+      }
+    ]
+  }
+}

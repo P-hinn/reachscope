@@ -1,101 +1,109 @@
+import { isBuiltin } from 'node:module';
+import { posix } from 'node:path';
 import ts from 'typescript';
-import { canonicalJson, compareText } from '@reachscope/shared';
 import type { Analysis, Site } from '@reachscope/shared/semantic';
 import { createResolver } from '../resolve.js';
-import { createProject, location, type AnalyzeOptions, type FileSet } from '../project.js';
+import { createProject, packageOf, point, type AnalyzeOptions, type FileSet } from '../project.js';
 
-const print = ts.createPrinter({ removeComments: true, newLine: ts.NewLineKind.LineFeed });
-function surface(source: string) {
-  const p = createProject({ 'api.d.ts': source }, {});
-  const file = p.program.getSourceFile('/project/api.d.ts');
-  if (!file || p.program.getSyntacticDiagnostics(file).length)
-    throw new Error('Invalid declaration syntax');
-  const mod = p.checker.getSymbolAtLocation(file);
-  if (!mod) throw new Error('Expected an external declaration module with exports');
-  const show = (node: ts.Node) => print.printNode(ts.EmitHint.Unspecified, node, file);
-  for (const line of file.statements)
-    if (ts.isExportDeclaration(line) && line.moduleSpecifier)
-      throw new Error('External re-exports require a self-contained declaration file');
-  return new Map(
-    p.checker.getExportsOfModule(mod).map((s) => {
-      const target = s.flags & ts.SymbolFlags.Alias ? p.checker.getAliasedSymbol(s) : s;
-      const declarations = target.declarations;
-      if (!declarations?.length) throw new Error('Unresolved declaration for ' + s.name);
-      const signatures = declarations.map((d) => {
-        const fn =
-          ts.isVariableDeclaration(d) && d.type && ts.isFunctionTypeNode(d.type) ? d.type : d;
-        if (!ts.isFunctionDeclaration(fn) && !ts.isFunctionTypeNode(fn)) return { shape: show(d) };
-        return {
-          generics: fn.typeParameters?.map(show) ?? [],
-          parameters: fn.parameters.map((param) => ({
-            rest: !!param.dotDotDotToken,
-            optional: !!param.questionToken,
-            type: param.type ? show(param.type) : 'UNKNOWN',
-          })),
-          returns: fn.type ? show(fn.type) : 'UNKNOWN',
-        };
-      });
-      return [s.name, signatures] as const;
-    }),
+import type { ApiChange, DetailedApiChange } from './surface.js';
+export { compareApi, type ApiChange, type DetailedApiChange } from './surface.js';
+
+/** Resolve an npm alias without losing the subpath of the imported entry. */
+function entryPoint(site: Site): string {
+  const name = site.specifier && packageOf(site.specifier);
+  return name && site.specifier
+    ? site.packageName + site.specifier.slice(name.length)
+    : site.packageName;
+}
+function ambiguous(site: Site) {
+  return (
+    site.state === 'UNKNOWN' ||
+    (site.symbol === '*' &&
+      site.kind !== 'import' &&
+      site.kind !== 'declaration' &&
+      site.kind !== 'absence')
   );
 }
-type ChangeCode =
-  | 'REMOVED_EXPORT'
-  | 'ADDED_EXPORT'
-  | 'OVERLOADS_CHANGED'
-  | 'PARAMETERS_CHANGED'
-  | 'RETURN_CHANGED'
-  | 'GENERICS_CHANGED'
-  | 'SHAPE_CHANGED';
-export function compareApi(before: string, after: string) {
-  const old = surface(before),
-    next = surface(after);
-  return [...new Set([...old.keys(), ...next.keys()])].sort(compareText).flatMap((symbol) => {
-    const a = old.get(symbol),
-      b = next.get(symbol);
-    const codes = new Set<ChangeCode>();
-    if (!a) codes.add('ADDED_EXPORT');
-    else if (!b) codes.add('REMOVED_EXPORT');
-    else {
-      if (a.length !== b.length) codes.add('OVERLOADS_CHANGED');
-      a.forEach((v, i) => {
-        const w = b[i];
-        if (!w) return;
-        if ('shape' in v || 'shape' in w) {
-          if (canonicalJson(v) !== canonicalJson(w)) codes.add('SHAPE_CHANGED');
-          return;
-        }
-        if (canonicalJson(v.parameters) !== canonicalJson(w.parameters))
-          codes.add('PARAMETERS_CHANGED');
-        if (canonicalJson(v.generics) !== canonicalJson(w.generics)) codes.add('GENERICS_CHANGED');
-        if (v.returns !== w.returns) codes.add('RETURN_CHANGED');
-      });
-    }
-    return [...codes].map((code) => ({ symbol, code, before: a ?? null, after: b ?? null }));
-  });
+
+/** A package query includes all its entries. A subpath query targets just that entry. */
+export function selectUsage(analysis: Analysis, entry: string, symbol?: string) {
+  const sites: Site[] = [],
+    unresolved: Site[] = [];
+  for (const s of analysis.sites) {
+    if (s.packageName === 'UNKNOWN') unresolved.push(s);
+    else if (
+      (s.packageName === entry ||
+        entryPoint(s) === entry ||
+        (s.specifier === 'UNKNOWN' && s.packageName === packageOf(entry))) &&
+      (!symbol || s.symbol === symbol || s.symbol.startsWith(symbol + '.') || ambiguous(s))
+    )
+      sites.push(s);
+  }
+  return { sites, unresolved };
 }
+
+type ReviewQuality = Exclude<Site['quality'], 'PROBABLE'>;
+interface Assessment {
+  sites: Site[];
+  quality: ReviewQuality;
+  action: string;
+  basis?: 'TYPE_ONLY_EVIDENCE';
+}
+export function review<C extends DetailedApiChange>(
+  packageName: string,
+  changes: readonly C[],
+  analysis: Analysis,
+): (C & Assessment)[];
 export function review(
   packageName: string,
-  changes: ReturnType<typeof compareApi>,
+  changes: readonly ApiChange[],
+  analysis: Analysis,
+): (ApiChange & Assessment)[];
+export function review(
+  packageName: string,
+  changes: readonly DetailedApiChange[],
   analysis: Analysis,
 ) {
-  return changes.map((change) => {
-    const sites = analysis.sites.filter(
+  // A declaration file describes exactly one entry point. Index each site
+  // once and include uncertain evidence for every change at that entry.
+  const relevant = new Set(changes.map((c) => c.symbol));
+  const common: number[] = [];
+  const hits = new Map<string, number[]>();
+  let unknown = analysis.diagnostics.length > 0;
+  analysis.sites.forEach((s, i) => {
+    if (s.packageName === 'UNKNOWN') unknown = true;
+    if (
+      entryPoint(s) !== packageName &&
+      !(s.specifier === 'UNKNOWN' && s.packageName === packageOf(packageName))
+    )
+      return;
+    if (ambiguous(s)) {
+      common.push(i);
+      return;
+    }
+    let name = s.symbol;
+    while (name) {
+      if (relevant.has(name)) {
+        const bucket = hits.get(name) ?? [];
+        bucket.push(i);
+        hits.set(name, bucket);
+      }
+      const dot = name.lastIndexOf('.');
+      if (dot < 0) break;
+      name = name.slice(0, dot);
+    }
+  });
+  const evidence = new Map<string, { sites: Site[]; quality: ReviewQuality }>();
+  function find(symbol: string) {
+    const cached = evidence.get(symbol);
+    if (cached) return cached;
+    const indexes = hits.get(symbol) ?? [];
+    const ordered = common.length ? [...common, ...indexes].sort((a, b) => a - b) : indexes;
+    const sites = ordered.flatMap((i) => analysis.sites[i] ?? []);
+    const quality: ReviewQuality = sites.some(
       (s) =>
-        s.packageName === packageName &&
-        s.specifier === packageName &&
-        (s.symbol === change.symbol ||
-          s.symbol.startsWith(change.symbol + '.') ||
-          s.state === 'UNKNOWN' ||
-          (s.symbol === '*' &&
-            s.kind !== 'import' &&
-            s.kind !== 'declaration' &&
-            s.kind !== 'absence')),
-    );
-    const unknown =
-      analysis.diagnostics.length || analysis.sites.some((s) => s.packageName === 'UNKNOWN');
-    const quality: Site['quality'] = sites.some(
-      (s) => s.symbol !== '*' && s.quality === 'CONFIRMED_STATIC',
+        (s.symbol !== '*' || (symbol === 'export=' && s.state === 'STATIC_CALL_OBSERVED')) &&
+        s.quality === 'CONFIRMED_STATIC',
     )
       ? 'CONFIRMED_STATIC'
       : sites.length
@@ -103,13 +111,39 @@ export function review(
         : unknown
           ? 'UNKNOWN'
           : 'NOT_OBSERVED';
+    const result = { sites, quality };
+    evidence.set(symbol, result);
+    return result;
+  }
+  return changes.map((change) => {
+    const { sites, quality } = find(change.symbol);
+    const code =
+      change.valueChange && !change.valueChange.shapeAlsoChanged
+        ? change.valueChange.code
+        : change.code;
+    // A type-only import can keep its binding when the value disappears.
+    // Keep the row and its sites. A separate type-shape change remains actionable.
+    const typeOnly =
+      code === 'VALUE_EXPORT_REMOVED' &&
+      !unknown &&
+      sites.length > 0 &&
+      sites.every(
+        (site) =>
+          site.kind === 'type' && site.quality === 'CONFIRMED_STATIC' && site.symbol !== '*',
+      );
     const action =
-      change.code === 'ADDED_EXPORT'
+      typeOnly || code === 'ADDED_EXPORT' || code === 'VALUE_EXPORT_ADDED'
         ? 'INFORMATION'
-        : change.code === 'REMOVED_EXPORT'
+        : code === 'REMOVED_EXPORT' || code === 'VALUE_EXPORT_REMOVED'
           ? 'REPLACE_OR_REMOVE'
           : 'REVIEW_TYPES_AND_CALLERS';
-    return { ...change, quality, action, sites };
+    return {
+      ...change,
+      quality,
+      action,
+      sites,
+      ...(typeOnly ? { basis: 'TYPE_ONLY_EVIDENCE' as const } : {}),
+    };
   });
 }
 
@@ -120,7 +154,20 @@ export function impact(
   symbol?: string,
   options: AnalyzeOptions = {},
 ) {
+  return analyzeImpact(files, module, symbol, options).rows;
+}
+
+/** Impact with parser, configuration and module diagnostics for CLI and CI. */
+export function analyzeImpact(
+  files: FileSet,
+  module: string,
+  symbol?: string,
+  options: AnalyzeOptions = {},
+) {
+  module = posix.normalize(module.replaceAll('\\', '/'));
+  options.progress?.('Resolving modules and scopes');
   const p = createProject(files, options);
+  options.progress?.('Tracing module consumers');
   const resolver = createResolver(p);
   const edges = new Map<
     string,
@@ -136,40 +183,61 @@ export function impact(
       const spec =
         ts.isImportDeclaration(n) || ts.isExportDeclaration(n)
           ? n.moduleSpecifier
-          : ts.isCallExpression(n) && resolver.load(n)
-            ? n.arguments[0]
-            : undefined;
-      if (spec && ts.isStringLiteralLike(spec)) {
-        const target = p.lookup(spec.text, source).local;
-        const dest = target && p.docs.get(target.fileName)?.file;
-        if (dest) {
+          : ts.isImportEqualsDeclaration(n) && ts.isExternalModuleReference(n.moduleReference)
+            ? n.moduleReference.expression
+            : ts.isCallExpression(n) && resolver.load(n)
+              ? n.arguments[0]
+              : undefined;
+      if (spec) {
+        const name = resolver.literal(spec);
+        const place = point(doc, spec.getStart(source));
+        const target = name ? p.lookup(name, source) : undefined;
+        const dest = target?.local && p.docs.get(target.local.fileName)?.file;
+        if (place && dest) {
           const names: string[] = [];
           if (ts.isImportDeclaration(n)) {
             const clause = n.importClause;
             if (clause?.name) names.push('default');
             const bindings = clause?.namedBindings;
             if (bindings && ts.isNamedImports(bindings))
-              names.push(...bindings.elements.map((e) => (e.propertyName ?? e.name).text));
+              for (const e of bindings.elements) names.push((e.propertyName ?? e.name).text);
             if (bindings && ts.isNamespaceImport(bindings)) names.push('*');
           } else if (
             ts.isExportDeclaration(n) &&
             n.exportClause &&
             ts.isNamedExports(n.exportClause)
-          )
-            names.push(...n.exportClause.elements.map((e) => (e.propertyName ?? e.name).text));
+          ) {
+            for (const e of n.exportClause.elements) names.push((e.propertyName ?? e.name).text);
+          } else names.push('*');
           const list = edges.get(dest) ?? [];
-          const offset = spec.getStart(source);
-          list.push({
-            ...location(doc.file, doc.lines, doc.projection?.map(offset)?.offset ?? offset),
-            names,
-          });
+          list.push({ file: place.file, line: place.line, column: place.column, names });
           edges.set(dest, list);
+        } else if (
+          place &&
+          !target?.external &&
+          !target?.local &&
+          !target?.conflict &&
+          !(name && isBuiltin(name))
+        ) {
+          p.diagnostics.push({
+            file: place.file,
+            line: place.line,
+            column: place.column,
+            code: name ? 'UNRESOLVED_MODULE' : 'DYNAMIC_MODULE',
+            message: name
+              ? 'No local source for ' + name
+              : 'Module specifier could not be resolved statically.',
+          });
         }
       }
       ts.forEachChild(n, edge);
     }
     edge(source);
   }
+  if (symbol)
+    edges
+      .get(module)
+      ?.sort((a, b) => Number(b.names.includes(symbol)) - Number(a.names.includes(symbol)));
   const paths = [[module]],
     seen = new Set([module]);
   const results = [];
@@ -177,8 +245,7 @@ export function impact(
     for (const e of edges.get(path.at(-1) ?? module) ?? []) {
       if (seen.has(e.file)) continue;
       const first = path.length === 1;
-      if (first && symbol && e.names.length && !e.names.includes('*') && !e.names.includes(symbol))
-        continue;
+      if (first && symbol && !e.names.includes('*') && !e.names.includes(symbol)) continue;
       const direct = first && (!symbol || e.names.includes(symbol));
       const route = [...path, e.file];
       seen.add(e.file);
@@ -191,5 +258,5 @@ export function impact(
       });
     }
   }
-  return results;
+  return { rows: results, diagnostics: p.diagnostics };
 }

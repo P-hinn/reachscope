@@ -1,7 +1,7 @@
 # Experimentprotokoll
 
-Alle nachfolgenden Läufe fanden am 26.12.2026 lokal unter Node 26.15.1 auf
-macOS arm64 statt. Konfiguration, Korpus und Einzelentscheidungen sind versioniert.
+Die ersten Läufe fanden am 26.12.2026 lokal unter Node 26.15.1 auf
+macOS arm64 statt. Spätere Reihen sind gesondert datiert. Konfiguration, Korpus und Einzelentscheidungen sind versioniert.
 Die Zeitvorlage bleibt leer. Routinearbeiten stehen im englischen Entwicklungslog.
 
 ## F1 · Datenqualität
@@ -102,3 +102,39 @@ nach den gebauten Daten. Pakettest auf den gebauten Einstieg umgestellt.
 [spätere Transferproben](results/v2/revised/transfer.json) gesondert beurteilt.
 Die fünf verfehlten positiven Transferfälle bleiben offen. Versuchsaufbau
 und Einschränkungen stehen in [Protokoll 04](experiments/04-semantik.md).
+
+## 27.12.2026 · Dritte Reihe
+
+Die [Gegenprüfung](experiments/05-gegenpruefung.md) bestätigt die
+früheren Archive mit der Referenz. Die neue Messung unterscheidet den
+Grundlauf mit 3.893 Schritten und den erweiterten Vergleich mit 37.493
+Schritten. Der erste eigene Dateinamenindex ließ 125 Abweichungen übrig.
+Die gemeinsame Compilerauflösung beseitigte diese im untersuchten Satz.
+
+Erste und zweite Quellstichprobe getrennt ausgewertet. Fehlgeschlagene
+Zuordnungen bei PostCSS, die Verschlechterung bei POS-16 und POS-24,
+fehlende indirekte Typänderungen und der Prüfauftrag bei reiner
+Typverwendung sind im Bericht vermerkt. Die zusätzlichen
+[Zeit- und Speicherdaten](results/v3/README.md) trennen Prozessspitzen
+von Heap-Stichproben. Keine Änderung der früheren Messreihen oder der
+manuellen Zeiterfassung.
+
+## 28.12.2026 · Wiederholung nach der Datenbankkorrektur
+
+Nach einer Änderung am Öffnen der Datenbank wurde die Messung der 14
+Szenarien erneut ausgeführt und [getrennt abgelegt](results/v3/profiles-after-migration.json).
+Alle Ergebnisprüfsummen und die Eingabeprüfsumme entsprachen dem vorherigen
+Lauf. Der Versuchsaufbau erfasst keinen Wettlauf zwischen Schreibzugriffen.
+Dieser wurde als gewöhnliche Softwareprüfung mit getrennten Verbindungen
+untersucht. Bei den deterministischen Vorhersagen blieb die Analysemethode
+unverändert.
+
+## 28.12.2026 · Kompatibilitätsprüfung
+
+Ein Vergleich der erzeugten TypeScript-Deklarationen zeigte eine
+Inkompatibilität für bisher vollständige Fallunterscheidungen. Der
+Zwei-Argumente-Aufruf behält nun die frühere Codemenge. Die Versuche mit
+getrennten Wertänderungen wählen diese Darstellung explizit. Bei der
+[Wiederholung als Revision 3.1](results/v3.1/README.md) wichen alle 16
+Methodenfelder vom vorherigen Lauf ab. Keine der Vorhersagen änderte sich.
+Die Wiederholung an denselben Daten ist keine unabhängige Bestätigung.

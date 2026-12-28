@@ -3,12 +3,7 @@ import { staticCaveat, UNKNOWN, type Inventory } from '@reachscope/shared';
 import type { Report } from '@reachscope/core';
 
 export function clean(value: string): string {
-  return Array.from(stripVTControlCharacters(value))
-    .map((char) => {
-      const code = char.charCodeAt(0);
-      return code < 32 || (code >= 127 && code <= 159) ? ' ' : char;
-    })
-    .join('');
+  return stripVTControlCharacters(value).replace(/\p{Cc}/gu, ' ');
 }
 export function renderTerminal(input: Inventory | Report, color = false): string {
   const report = 'inventory' in input ? input : undefined;

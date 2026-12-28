@@ -1,0 +1,1055 @@
+{
+  "schemaVersion": 3,
+  "method": "394447ee4729f978e6a8ed010719c0f11b030670ab17802f347beb4aafc3dd75",
+  "C": {
+    "projects": 24,
+    "expectedSites": 53,
+    "observedSites": 51,
+    "tp": 51,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1,
+    "recall": 0.9622641509433962,
+    "f1": 0.9807692307692307,
+    "exactProjects": 22,
+    "matchingExports": 23,
+    "hiddenByPresence": 1,
+    "unknownEntries": 1,
+    "diagnostics": 0
+  },
+  "cRowsSha256": "74ba8bdc6c5a4ce9ab7519cf4004da479fcd79f3e822e6f4b532be4f56d994e2",
+  "D": {
+    "tp": 53,
+    "fp": 0,
+    "fn": 0,
+    "recall": 1
+  },
+  "locations": [
+    {
+      "id": "POS-01",
+      "expected": [
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 7,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 7,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        },
+        {
+          "file": "app.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-02",
+      "expected": [
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 3,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 2,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "src/labels.mts",
+          "line": 3,
+          "column": 1,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-03",
+      "expected": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 15,
+          "packageName": "@reach-lab/ink",
+          "symbol": "Brush"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 21,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 29,
+          "packageName": "@reach-lab/ink",
+          "symbol": "default"
+        }
+      ],
+      "actual": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 15,
+          "packageName": "@reach-lab/ink",
+          "symbol": "Brush"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 21,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 29,
+          "packageName": "@reach-lab/ink",
+          "symbol": "default"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-04",
+      "expected": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 23,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 23,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "tools.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-05",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-06",
+      "expected": [
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 44,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 49,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "actual": [
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 22,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 44,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "read.ts",
+          "line": 2,
+          "column": 49,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-07",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 44,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 44,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-08",
+      "expected": [
+        {
+          "file": "src/a.ts",
+          "line": 1,
+          "column": 32,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 47,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "actual": [
+        {
+          "file": "src/a.ts",
+          "line": 1,
+          "column": 32,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 34,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "src/b.ts",
+          "line": 1,
+          "column": 47,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-09",
+      "expected": [
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 59,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 65,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 59,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "app/main.ts",
+          "line": 1,
+          "column": 65,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-10",
+      "expected": [
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 6,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 6,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 11,
+          "packageName": "@reach-lab/ink",
+          "symbol": "palette.mix"
+        },
+        {
+          "file": "main.cjs",
+          "line": 3,
+          "column": 19,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-11",
+      "expected": [
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 31,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 31,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.mts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-12",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 55,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 1,
+          "column": 55,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-13",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 75,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 48,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 75,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-14",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 58,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 62,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-15",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 51,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 65,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 51,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 65,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-16",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 30,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 30,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-17",
+      "expected": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 70,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 82,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 70,
+          "packageName": "@reach-lab/paper",
+          "symbol": "paint"
+        },
+        {
+          "file": "main.ts",
+          "line": 2,
+          "column": 82,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-18",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-19",
+      "expected": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 50,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 35,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 50,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-20",
+      "expected": [
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 71,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 45,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Loop.vue",
+          "line": 2,
+          "column": 71,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-21",
+      "expected": [
+        {
+          "file": "Options.vue",
+          "line": 3,
+          "column": 66,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "Options.vue",
+          "line": 5,
+          "column": 18,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Options.vue",
+          "line": 3,
+          "column": 66,
+          "packageName": "@reach-lab/paper",
+          "symbol": "wrap"
+        },
+        {
+          "file": "Options.vue",
+          "line": 5,
+          "column": 18,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-22",
+      "expected": [
+        {
+          "file": "Panel.vue",
+          "line": 3,
+          "column": 73,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "Panel.vue",
+          "line": 5,
+          "column": 27,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Panel.vue",
+          "line": 3,
+          "column": 73,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        },
+        {
+          "file": "Panel.vue",
+          "line": 5,
+          "column": 27,
+          "packageName": "@reach-lab/ink",
+          "symbol": "useColor"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-23",
+      "expected": [
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 72,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 86,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 119,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 72,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 86,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        },
+        {
+          "file": "Card.vue",
+          "line": 4,
+          "column": 119,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    },
+    {
+      "id": "POS-24",
+      "expected": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 17,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 32,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 64,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "actual": [
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 17,
+          "packageName": "@reach-lab/paper",
+          "symbol": "echo"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 32,
+          "packageName": "@reach-lab/ink",
+          "symbol": "paint"
+        },
+        {
+          "file": "Preview.vue",
+          "line": 5,
+          "column": 64,
+          "packageName": "@reach-lab/ink",
+          "symbol": "erase"
+        }
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "sameExports": true,
+      "hiddenByPresence": false
+    }
+  ]
+}

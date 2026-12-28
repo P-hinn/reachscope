@@ -14,7 +14,8 @@ import {
   location,
   type Projection,
 } from '@reachscope/typescript-analyzer';
-import { SourceMap } from './mapping.js';
+import { SourceMap, loopRange } from './mapping.js';
+export { SourceMap as ProjectionMap };
 import { componentScope } from './scope.js';
 
 const builtins = new Set([
@@ -96,7 +97,7 @@ export function projectVue(file: string, source: string, extended = true): Proje
     onError: (error) => warn(base + (error.loc?.start.offset ?? 0), 'VUE_DOM', error.message),
   });
   output.raw(scope.prelude);
-  function expression(expr: ExpressionNode | undefined, event = false) {
+  function expression(expr: ExpressionNode | undefined, event = false, loop?: ExpressionNode) {
     if (!expr) return;
     if (invalid.has(base + expr.loc.start.offset)) return;
     if (expr.type !== NodeTypes.SIMPLE_EXPRESSION) {
@@ -104,8 +105,19 @@ export function projectVue(file: string, source: string, extended = true): Proje
       return;
     }
     if (!expr.content.trim()) return;
+    let offset = expr.loc.start.offset;
+    let raw = expr.loc.source;
+    if (loop?.type === NodeTypes.SIMPLE_EXPRESSION) {
+      const range = loopRange(loop.loc.source, loop.content, expr.content);
+      if (!range) {
+        warn(base + loop.loc.start.offset, 'VUE_FOR', 'Loop source cannot be mapped.');
+        return;
+      }
+      offset = loop.loc.start.offset + range.offset;
+      raw = range.raw;
+    }
     output.raw(event ? '\n;(($event)=>{\n' : '\n;void (\n');
-    output.add(expr.content, base + expr.loc.start.offset, 'vue-template', expr.loc.source);
+    output.add(expr.content, base + offset, 'vue-template', raw);
     output.raw(event ? '\n});\n' : '\n);\n');
   }
   function binding(expr: ExpressionNode | undefined) {
@@ -138,7 +150,7 @@ export function projectVue(file: string, source: string, extended = true): Proje
         );
         return;
       }
-      expression(vars.source);
+      expression(vars.source, false, loop.exp);
       output.raw('{\n');
       binding(vars.value);
       binding(vars.key);

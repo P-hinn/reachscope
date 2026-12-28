@@ -16,3 +16,19 @@ Persistent data is explicit. Normal scans use in-memory state, never evaluate a
 project entry point, start a package manager or contact a remote service. Database
 updates are separate commands. Treat file paths, advisory text and metadata as
 untrusted input in every renderer. Display one-based UTF-16 line and column locations.
+
+## Semantic usage and upgrades
+
+`@reachscope/core/semantic` enables the Vue and Svelte projections and
+retains unresolved Nuxt bindings. The TypeScript analyzer maps call, type
+and reference evidence back to original positions. A single program serves
+the basic scan and bounded value tracing. The incremental session consumes
+complete file snapshots, resolves potentially connected groups, reuses exact
+matches and reconciles coverage across the project. See [ADR 8](../decisions/0008-replay.md)
+for invalidation, reference isolation and verification commands.
+
+A declaration comparison works on two self-contained snapshots of one
+public entry. A migration joins changes to evidence at the same entry.
+Internal impact follows reverse module edges, filtering the first hop by
+symbol when requested. All four commands work without advisory data.
+The CLI and standalone reports share the same decisions and diagnostics.

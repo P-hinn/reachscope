@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 3,
+  "method": "fc5b9d6d20a1acfbeea27230623663b757f3de50d85f8d4576710c1f6cc730c6",
+  "current": {
+    "steps": 37493,
+    "equal": 37493,
+    "inputSha256": "2d50313069662cdae1a7fbf0b7c194b615dba9e2f205c0bfac26577c2e921596",
+    "outcomeSha256": "0850fc850ace1d9c8c92b0d54a7fe006322a919d83930a97ab5ed8f333379d22",
+    "groups": {
+      "substitution": {
+        "steps": 2397,
+        "equal": 2397,
+        "reused": 2071,
+        "witnesses": []
+      },
+      "loaders": {
+        "steps": 96,
+        "equal": 96,
+        "reused": 20,
+        "witnesses": []
+      },
+      "edits": {
+        "steps": 1400,
+        "equal": 1400,
+        "reused": 1346,
+        "witnesses": []
+      },
+      "mixed": {
+        "steps": 24000,
+        "equal": 24000,
+        "reused": 9587,
+        "witnesses": []
+      },
+      "manifest": {
+        "steps": 9600,
+        "equal": 9600,
+        "reused": 7770,
+        "witnesses": []
+      }
+    }
+  }
+}

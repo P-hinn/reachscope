@@ -92,3 +92,64 @@ it('does not resolve a type-only alias of a local object', () => {
   });
   expect(r.sites.some((s) => s.state === 'STATIC_CALL_OBSERVED')).toBe(false);
 });
+
+it('projects each document once and shares positions between passes', () => {
+  let projections = 0;
+  const report = semantic(
+    { 'Box.vue': "import {draw} from 'ink';draw()" },
+    {
+      projectVue: (_name, text) => {
+        projections++;
+        return { text, diagnostics: [], map: (offset) => ({ offset, method: 'vue-script' }) };
+      },
+    },
+  );
+  expect(projections).toBe(1);
+  expect(report.sites).toContainEqual(
+    expect.objectContaining({ symbol: 'draw', state: 'STATIC_CALL_OBSERVED', column: 26 }),
+  );
+});
+
+it.each([
+  "export type {table} from './api'",
+  "export {type table} from './api'",
+  "export type * from './api'",
+  "import {table} from './api'; export type {table}",
+  "import type {table} from './api'; export {table}",
+  "export type {table as renamed} from './api'",
+])('keeps local object paths erased across a type-only barrel: %s', (barrel) => {
+  const name = barrel.includes('renamed') ? 'renamed' : 'table';
+  const report = semantic({
+    'api.ts': "import {draw} from 'ink'; export const table={draw}",
+    'erased.ts': barrel,
+    'barrel.ts': "export * from './erased'",
+    'use.ts': 'import {' + name + " as tools} from './barrel'; tools.draw()",
+  });
+  expect(report.sites.filter((s) => s.state === 'STATIC_CALL_OBSERVED')).toEqual([]);
+});
+
+it.each([
+  "export {table} from './api'",
+  "export * from './api'",
+  "export type * from './unused';export * from './api'",
+  "export type * from './api';export * from './api'",
+  "import {table as abc} from './api';export {abc as table}",
+])('follows a local table across value edges: %s', (barrel) => {
+  const report = semantic({
+    'api.ts': "import {draw} from 'ink'; export const table={draw}",
+    'unused.ts': 'export type Mode=string',
+    'barrel.ts': barrel,
+    'use.ts': "import {table as tools} from './barrel'; tools.draw()",
+  });
+  expect(report.sites).toContainEqual(
+    expect.objectContaining({ file: 'use.ts', state: 'STATIC_CALL_OBSERVED', symbol: 'draw' }),
+  );
+});
+
+it('does not inject a callback into an implementation via a type-only import', () => {
+  const report = semantic({
+    'api.ts': 'export function run(cb:()=>void){cb()}',
+    'app.ts': "import type {run} from './api';import {draw} from 'ink';run(draw)",
+  });
+  expect(report.sites.filter((s) => s.file === 'api.ts' && s.packageName === 'ink')).toEqual([]);
+});

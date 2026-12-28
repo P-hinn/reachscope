@@ -31,8 +31,9 @@ publisher. Use the public advisory ID when discussing non-sensitive metadata.
   Parsing a large or pathological input can use substantial CPU or memory.
   Use an isolated environment with resource limits for unfamiliar inputs.
   A read-only analyzer is not an operating system sandbox.
-- Scan and database reads are local. Only an explicit OSV ID lookup uses the
-  advisory API. Use `--offline` to block lookup. Workspace installation and the
+- Scan and database reads are local. Only an explicit OSV ID lookup through
+  `db update --osv ID` or `db build --osv ID` uses the advisory API.
+  Use `--offline` to block both. Workspace installation and the
   optional Chromium installation can download dependencies.
 - Keep project reports and application names private. The explorer reads chosen
   JSON files in memory. It never uploads them. The standalone HTML report

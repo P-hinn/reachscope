@@ -1,0 +1,7 @@
+{
+  "name": "@demo/theme-editor",
+  "private": true,
+  "dependencies": {
+    "palette": "npm:@demo/colors@^1.0.0"
+  }
+}

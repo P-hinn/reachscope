@@ -1,0 +1,2360 @@
+{
+  "schemaVersion": 3,
+  "method": "394447ee4729f978e6a8ed010719c0f11b030670ab17802f347beb4aafc3dd75",
+  "count": 384,
+  "sha256": "7fff58d1c3e4cb1c1b497cce3777a4277b63a41adbee9d5bd21a9c32c1ca0f6a",
+  "metrics": {
+    "text": {
+      "total": 384,
+      "resolvable": 288,
+      "unresolvable": 96,
+      "tp": 0,
+      "fp": 0,
+      "tn": 96,
+      "fn": 192,
+      "unknown": 0,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "unknownRate": 0,
+      "unknownRecognition": 0
+    },
+    "ast": {
+      "total": 384,
+      "resolvable": 288,
+      "unresolvable": 96,
+      "tp": 0,
+      "fp": 6,
+      "tn": 90,
+      "fn": 192,
+      "unknown": 0,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "unknownRate": 0,
+      "unknownRecognition": 0
+    },
+    "semantic": {
+      "total": 384,
+      "resolvable": 288,
+      "unresolvable": 96,
+      "tp": 80,
+      "fp": 0,
+      "tn": 96,
+      "fn": 112,
+      "unknown": 80,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 80,
+      "precision": 1,
+      "recall": 0.4166666666666667,
+      "f1": 0.5882352941176471,
+      "unknownRate": 0.20833333333333334,
+      "unknownRecognition": 0.8333333333333334
+    },
+    "crossFramework": {
+      "total": 384,
+      "resolvable": 288,
+      "unresolvable": 96,
+      "tp": 192,
+      "fp": 0,
+      "tn": 96,
+      "fn": 0,
+      "unknown": 96,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 96,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "unknownRate": 0.25,
+      "unknownRecognition": 1
+    },
+    "incremental": {
+      "total": 384,
+      "resolvable": 288,
+      "unresolvable": 96,
+      "tp": 192,
+      "fp": 0,
+      "tn": 96,
+      "fn": 0,
+      "unknown": 96,
+      "positiveAbstentions": 0,
+      "negativeAbstentions": 0,
+      "recognizedUnknown": 96,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "unknownRate": 0.25,
+      "unknownRecognition": 1
+    }
+  },
+  "calibration": {
+    "CONFIRMED_STATIC": {
+      "count": 192,
+      "correct": 192,
+      "labels": {
+        "CALL": 192
+      }
+    },
+    "NOT_OBSERVED": {
+      "count": 96,
+      "correct": 96,
+      "labels": {
+        "NO_CALL": 96
+      }
+    },
+    "UNKNOWN": {
+      "count": 96,
+      "correct": 96,
+      "labels": {
+        "UNKNOWN": 96
+      }
+    }
+  },
+  "equal": 384,
+  "partial": 144,
+  "groups": {
+    "typescript": {
+      "text": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 1,
+        "tn": 15,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "semantic": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 16,
+        "fp": 0,
+        "tn": 16,
+        "fn": 16,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "crossFramework": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "incremental": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      }
+    },
+    "javascript": {
+      "text": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 1,
+        "tn": 15,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "semantic": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 16,
+        "fp": 0,
+        "tn": 16,
+        "fn": 16,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "crossFramework": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "incremental": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      }
+    },
+    "react": {
+      "text": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 1,
+        "tn": 15,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "semantic": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 16,
+        "fp": 0,
+        "tn": 16,
+        "fn": 16,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "crossFramework": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "incremental": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      }
+    },
+    "vue": {
+      "text": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 1,
+        "tn": 15,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "semantic": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 16,
+        "fp": 0,
+        "tn": 16,
+        "fn": 16,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "crossFramework": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "incremental": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      }
+    },
+    "nuxt": {
+      "text": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 1,
+        "tn": 15,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "semantic": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 16,
+        "fp": 0,
+        "tn": 16,
+        "fn": 16,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "crossFramework": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "incremental": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      }
+    },
+    "svelte": {
+      "text": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "ast": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 1,
+        "tn": 15,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "semantic": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 32,
+        "unknown": 0,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "unknownRate": 0,
+        "unknownRecognition": 0
+      },
+      "crossFramework": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      },
+      "incremental": {
+        "total": 64,
+        "resolvable": 48,
+        "unresolvable": 16,
+        "tp": 32,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "unknown": 16,
+        "positiveAbstentions": 0,
+        "negativeAbstentions": 0,
+        "recognizedUnknown": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "unknownRate": 0.25,
+        "unknownRecognition": 1
+      }
+    }
+  },
+  "rowsSha256": "34956db4dd463224bbe804aa620c3a06812cfd64e1a4d9f7ffea9dac326e973e",
+  "changed": [
+    {
+      "id": "regression-typescript-literal-1",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-javascript-literal-1",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-react-literal-1",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-vue-literal-1",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-1",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-1",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-typescript-literal-2",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-javascript-literal-2",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-react-literal-2",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-vue-literal-2",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-2",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-2",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-typescript-literal-3",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-javascript-literal-3",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-react-literal-3",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-vue-literal-3",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-3",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-3",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-typescript-literal-4",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-javascript-literal-4",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-react-literal-4",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-vue-literal-4",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-4",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-4",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-typescript-literal-5",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-javascript-literal-5",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-react-literal-5",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-vue-literal-5",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-5",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-5",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-typescript-literal-6",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-javascript-literal-6",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-react-literal-6",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-vue-literal-6",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-6",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-6",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-typescript-literal-7",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-javascript-literal-7",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-react-literal-7",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-vue-literal-7",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-7",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-7",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-typescript-literal-8",
+      "constructs": [
+        "typescript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.ts:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-javascript-literal-8",
+      "constructs": [
+        "javascript",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "index.js:3:3 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-react-literal-8",
+      "constructs": [
+        "react",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.tsx:3:27 · typescript-checker"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 1,
+      "recomputed": 1
+    },
+    {
+      "id": "regression-vue-literal-8",
+      "constructs": [
+        "vue",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "View.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-nuxt-literal-8",
+      "constructs": [
+        "nuxt",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "CALL",
+          "reason": "pages/Home.vue:4:19 · vue-template"
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    },
+    {
+      "id": "regression-svelte-literal-8",
+      "constructs": [
+        "svelte",
+        "literal"
+      ],
+      "expected": "CALL",
+      "outcomes": {
+        "text": {
+          "actual": "NO_CALL",
+          "reason": "No matching callee spelling."
+        },
+        "ast": {
+          "actual": "NO_CALL",
+          "reason": "No matching syntax in a single file."
+        },
+        "semantic": {
+          "actual": "NO_CALL",
+          "reason": "No matching static call in the inventory."
+        },
+        "crossFramework": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        },
+        "incremental": {
+          "actual": "CALL",
+          "quality": "CONFIRMED_STATIC",
+          "reason": "CHECKER_CALL"
+        }
+      },
+      "equal": true,
+      "reused": 0,
+      "recomputed": 2
+    }
+  ]
+}

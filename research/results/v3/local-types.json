@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 3,
+  "method": "fc5b9d6d20a1acfbeea27230623663b757f3de50d85f8d4576710c1f6cc730c6",
+  "reference": {
+    "count": 36,
+    "exact": 10,
+    "inputSha256": "09881a2aec566de6528c2b5c9e8bd92d7ceaa74045017b5d94150489a2bdf726",
+    "rows": [
+      {
+        "id": "TYPE-01",
+        "group": "alias",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-02",
+        "group": "interface",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-03",
+        "group": "class",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-04",
+        "group": "enum",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-05",
+        "group": "nested",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-06",
+        "group": "generic",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-07",
+        "group": "recursive",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-08",
+        "group": "mutual",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-09",
+        "group": "inherits",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-10",
+        "group": "intersection",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-11",
+        "group": "property",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-12",
+        "group": "utility",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-13",
+        "group": "result",
+        "expected": [
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-14",
+        "group": "promise",
+        "expected": [
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-15",
+        "group": "both",
+        "expected": [
+          "run:PARAMETERS_CHANGED",
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-16",
+        "group": "constraint",
+        "expected": [
+          "run:GENERICS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-17",
+        "group": "default",
+        "expected": [
+          "run:GENERICS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-18",
+        "group": "predicate",
+        "expected": [
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-19",
+        "group": "variable",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-20",
+        "group": "overload",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-21",
+        "group": "parameter-alias",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-22",
+        "group": "value-shape",
+        "expected": [
+          "run:SHAPE_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-23",
+        "group": "public",
+        "expected": [
+          "Input:SHAPE_CHANGED",
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "Input:SHAPE_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "TYPE-24",
+        "group": "chain",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-25",
+        "group": "unrelated",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-26",
+        "group": "shadowed",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-27",
+        "group": "shadowed-nested",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-28",
+        "group": "property-name",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-29",
+        "group": "name-literal",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-30",
+        "group": "parameter-name",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-31",
+        "group": "trivia",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-32",
+        "group": "nested-binding",
+        "expected": [],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": false
+      },
+      {
+        "id": "TYPE-33",
+        "group": "generic-binding",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-34",
+        "group": "member",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-35",
+        "group": "method-shape",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [],
+        "exact": false
+      },
+      {
+        "id": "TYPE-36",
+        "group": "constructor",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      }
+    ]
+  },
+  "current": {
+    "count": 36,
+    "exact": 36,
+    "inputSha256": "09881a2aec566de6528c2b5c9e8bd92d7ceaa74045017b5d94150489a2bdf726",
+    "rows": [
+      {
+        "id": "TYPE-01",
+        "group": "alias",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-02",
+        "group": "interface",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-03",
+        "group": "class",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-04",
+        "group": "enum",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-05",
+        "group": "nested",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-06",
+        "group": "generic",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-07",
+        "group": "recursive",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-08",
+        "group": "mutual",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-09",
+        "group": "inherits",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-10",
+        "group": "intersection",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-11",
+        "group": "property",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-12",
+        "group": "utility",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-13",
+        "group": "result",
+        "expected": [
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [
+          "run:RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-14",
+        "group": "promise",
+        "expected": [
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [
+          "run:RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-15",
+        "group": "both",
+        "expected": [
+          "run:PARAMETERS_CHANGED",
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED",
+          "run:RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-16",
+        "group": "constraint",
+        "expected": [
+          "run:GENERICS_CHANGED"
+        ],
+        "actual": [
+          "run:GENERICS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-17",
+        "group": "default",
+        "expected": [
+          "run:GENERICS_CHANGED"
+        ],
+        "actual": [
+          "run:GENERICS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-18",
+        "group": "predicate",
+        "expected": [
+          "run:RETURN_CHANGED"
+        ],
+        "actual": [
+          "run:RETURN_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-19",
+        "group": "variable",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-20",
+        "group": "overload",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-21",
+        "group": "parameter-alias",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-22",
+        "group": "value-shape",
+        "expected": [
+          "run:SHAPE_CHANGED"
+        ],
+        "actual": [
+          "run:SHAPE_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-23",
+        "group": "public",
+        "expected": [
+          "Input:SHAPE_CHANGED",
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "Input:SHAPE_CHANGED",
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-24",
+        "group": "chain",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-25",
+        "group": "unrelated",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-26",
+        "group": "shadowed",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-27",
+        "group": "shadowed-nested",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-28",
+        "group": "property-name",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-29",
+        "group": "name-literal",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-30",
+        "group": "parameter-name",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-31",
+        "group": "trivia",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-32",
+        "group": "nested-binding",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-33",
+        "group": "generic-binding",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-34",
+        "group": "member",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      },
+      {
+        "id": "TYPE-35",
+        "group": "method-shape",
+        "expected": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "actual": [
+          "run:PARAMETERS_CHANGED"
+        ],
+        "exact": true
+      },
+      {
+        "id": "TYPE-36",
+        "group": "constructor",
+        "expected": [],
+        "actual": [],
+        "exact": true
+      }
+    ]
+  }
+}

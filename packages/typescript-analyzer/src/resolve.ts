@@ -1,6 +1,7 @@
 import ts from 'typescript';
 import { UNKNOWN } from '@reachscope/shared';
 import type { Project } from './project.js';
+import { valueUse } from './uses.js';
 
 export interface Binding {
   factoryResult?: boolean;
@@ -65,33 +66,14 @@ export function createResolver(project: Project) {
           ? checker.getShorthandAssignmentValueSymbol(owner)
           : checker.getSymbolAtLocation(node);
         if (target && !(ts.isVariableDeclaration(owner) && owner.name === node)) {
+          const { depth, write, escape } = valueUse(node, checker);
           if (
-            (ts.isPropertyAccessExpression(owner) || ts.isElementAccessExpression(owner)) &&
-            owner.expression === node
-          ) {
-            let access: ts.Expression = owner;
-            while (
-              project.extended &&
-              (ts.isPropertyAccessExpression(access.parent) ||
-                ts.isElementAccessExpression(access.parent)) &&
-              access.parent.expression === access
-            )
-              access = access.parent;
-            const use = access.parent;
-            if (
-              (ts.isBinaryExpression(use) &&
-                use.left === access &&
-                use.operatorToken.kind >= ts.SyntaxKind.FirstAssignment &&
-                use.operatorToken.kind <= ts.SyntaxKind.LastAssignment) ||
-              ts.isPrefixUnaryExpression(use) ||
-              ts.isPostfixUnaryExpression(use) ||
-              ts.isDeleteExpression(use)
-            )
-              escaped.add(target);
-          } else if (
-            !project.extended ||
-            !ts.isVariableDeclaration(owner) ||
-            ts.isIdentifier(owner.name)
+            write ||
+            (!depth &&
+              (escape ||
+                !project.extended ||
+                !ts.isVariableDeclaration(owner) ||
+                ts.isIdentifier(owner.name)))
           )
             escaped.add(target);
         }
@@ -194,8 +176,17 @@ export function createResolver(project: Project) {
     symbol: string,
     typeOnly = false,
   ): Binding | undefined {
-    const { local, external } = lookup(specifier, source);
+    const { local, external, conflict } = lookup(specifier, source);
+    if (conflict) return { packageName: UNKNOWN, symbol, specifier, typeOnly, uncertain: conflict };
     if (external) return { packageName: external, symbol, specifier, typeOnly };
+    if (!local && project.virtualModules?.includes(specifier))
+      return {
+        packageName: UNKNOWN,
+        symbol,
+        specifier,
+        typeOnly,
+        uncertain: 'Virtual module requires a generated local mapping.',
+      };
     if (!local) return;
     if (symbol === '*')
       return { namespace: local, packageName: UNKNOWN, symbol, specifier, typeOnly };
@@ -234,7 +225,10 @@ export function createResolver(project: Project) {
         const first = stars.find((candidate) => !candidate.typeOnly) ?? stars[0];
         if (first)
           result = stars.some(
-            (b) => b.packageName !== first.packageName || b.symbol !== first.symbol,
+            (b) =>
+              b.packageName !== first.packageName ||
+              b.symbol !== first.symbol ||
+              b.specifier !== first.specifier,
           )
             ? uncertain(
                 { ...first, packageName: UNKNOWN },
@@ -263,37 +257,50 @@ export function createResolver(project: Project) {
     }
     return { ...base, symbol: base.symbol === '*' ? name : base.symbol + '.' + name };
   }
-  function literal(expr: ts.Expression, depth = 0): string | undefined {
-    if (depth > 10) return;
-    const target = unwrap(expr);
-    if (ts.isStringLiteralLike(target) || ts.isNumericLiteral(target)) return target.text;
-    if (
-      project.extended &&
-      ts.isBinaryExpression(target) &&
-      target.operatorToken.kind === ts.SyntaxKind.PlusToken &&
-      ts.isStringLiteralLike(target.left) &&
-      ts.isStringLiteralLike(target.right)
-    )
-      return target.left.text + target.right.text;
-    if (ts.isIdentifier(target)) {
-      const decl = checker.getSymbolAtLocation(target)?.valueDeclaration;
-      if (
-        project.extended &&
-        decl &&
-        ts.isVariableDeclaration(decl) &&
-        decl.initializer &&
-        decl.parent.flags & ts.NodeFlags.Const
-      )
-        return literal(decl.initializer, depth + 1);
-      if (
-        decl &&
-        ts.isVariableDeclaration(decl) &&
-        decl.initializer &&
-        decl.parent.flags & ts.NodeFlags.Const &&
-        ts.isStringLiteralLike(decl.initializer)
-      )
-        return decl.initializer.text;
+  // Bound both the traversal and constructed text. No identifier, getter,
+  // function or tagged template from the inspected project is evaluated.
+  function literal(expr: ts.Expression): string | undefined {
+    let remaining = 64;
+    function constant(input: ts.Expression, depth: number): string | number | undefined {
+      if (--remaining < 0 || depth > 12) return;
+      const x = unwrap(input);
+      if (ts.isStringLiteralLike(x)) return x.text;
+      if (ts.isNumericLiteral(x)) return Number(x.text);
+      const next = (n: ts.Expression) => constant(n, depth + 1);
+      if (ts.isIdentifier(x)) {
+        const d = checker.getSymbolAtLocation(x)?.valueDeclaration;
+        if (
+          !d ||
+          !ts.isVariableDeclaration(d) ||
+          !d.initializer ||
+          !(d.parent.flags & ts.NodeFlags.Const)
+        )
+          return;
+        if (project.extended || ts.isStringLiteralLike(d.initializer)) return next(d.initializer);
+      }
+      if (!project.extended) return;
+      if (ts.isBinaryExpression(x) && x.operatorToken.kind === ts.SyntaxKind.PlusToken) {
+        const a = next(x.left),
+          b = next(x.right);
+        if (a === undefined || b === undefined) return;
+        if (typeof a === 'number' && typeof b === 'number')
+          return Number.isFinite(a + b) ? a + b : undefined;
+        const text = String(a) + String(b);
+        return text.length <= 4096 ? text : undefined;
+      }
+      if (ts.isTemplateExpression(x)) {
+        let text = x.head.text;
+        for (const span of x.templateSpans) {
+          const value = next(span.expression);
+          if (value === undefined) return;
+          text += String(value) + span.literal.text;
+          if (text.length > 4096) return;
+        }
+        return text;
+      }
     }
+    const result = constant(expr, 0);
+    return result === undefined ? undefined : String(result);
   }
   function load(node: ts.CallExpression): 'require' | 'import' | undefined {
     if (node.expression.kind === ts.SyntaxKind.ImportKeyword) return 'import';
@@ -486,12 +493,24 @@ export function createResolver(project: Project) {
     if (ts.isConditionalExpression(node)) {
       const yes = resolve(node.whenTrue),
         no = resolve(node.whenFalse);
-      if (yes && no && yes.packageName === no.packageName && yes.symbol === no.symbol) return yes;
+      if (
+        yes &&
+        no &&
+        !yes.uncertain &&
+        !no.uncertain &&
+        yes.packageName === no.packageName &&
+        yes.symbol === no.symbol &&
+        yes.specifier === no.specifier &&
+        !!yes.typeOnly === !!no.typeOnly &&
+        !!yes.pendingImport === !!no.pendingImport
+      )
+        return yes;
       const candidate = yes ?? no;
       if (candidate)
         return uncertain(
           {
             ...candidate,
+            specifier: yes && no && yes.specifier !== no.specifier ? UNKNOWN : candidate.specifier,
             packageName:
               yes && no && yes.packageName !== no.packageName ? UNKNOWN : candidate.packageName,
           },
@@ -504,5 +523,5 @@ export function createResolver(project: Project) {
       ? member(resolveType(name.left), name.right.text)
       : resolve(name);
   }
-  return { resolve, imported, load, literal, resolveType };
+  return { resolve, imported, load, literal, resolveType, member };
 }

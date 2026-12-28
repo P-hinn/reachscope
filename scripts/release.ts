@@ -123,7 +123,13 @@ try {
   const outputs = new Map(Object.values(archives).map((name) => [name, join(stage, name)]));
   for (const name of ['package.json', 'pnpm-lock.yaml', 'pnpm-workspace.yaml'])
     outputs.set(name, join(stage, name));
-  const portable = offlineDistribution(stage, workspace.version, Object.values(archives), pnpm);
+  const portable = await offlineDistribution(
+    stage,
+    workspace.version,
+    Object.values(archives),
+    pnpm,
+    process.argv.includes('--compare-reports'),
+  );
   outputs.set(portable.filename, portable.file);
   outputs.set('README.md', join(root, 'documentation/release/INSTALL.md'));
   outputs.set('reachscope-explorer.html', join(root, 'apps/explorer/dist/index.html'));

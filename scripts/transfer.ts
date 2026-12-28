@@ -1,6 +1,5 @@
-import { strictEqual } from 'node:assert';
 import { createHash } from 'node:crypto';
-import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { analyzeFiles } from '../packages/core/dist/index.js';
 import { analyzeUsage, Session, compareApi } from '../packages/core/dist/v2/index.js';
 import { canonicalJson } from '../packages/shared/dist/index.js';
@@ -120,12 +119,4 @@ const evolution = changes.map(([name, after, expected]) => ({
   expected,
   actual: compareApi(base, after).map((c) => c.code),
 }));
-const output = JSON.stringify({ schemaVersion: 2, rows, base, evolution }, null, 2) + '\n';
-const name = 'results/v2/revised/independent.json';
-if (process.argv.includes('--verify'))
-  strictEqual(hash(output), hash(readFileSync('research/' + name, 'utf8')));
-else {
-  mkdirSync('artifacts/research/results/v2/revised', { recursive: true });
-  writeFileSync('artifacts/research/' + name, output);
-}
-console.log('Independent source anchors and API changes', hash(output));
+export const independent = { rows, base, evolution };

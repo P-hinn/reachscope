@@ -1,0 +1,315 @@
+--- a/apps/cli/src/semantic.ts
++++ b/apps/cli/src/semantic.ts
+@@ -1,7 +1,7 @@
+ import { lstatSync, readFileSync } from 'node:fs';
+ import { styleText } from 'node:util';
+ import type { Command } from 'commander';
+-import type { DetailedApiChange, Site } from '@reachscope/core/semantic';
++import type { compareApi, Site } from '@reachscope/core/semantic';
+ import { withEngine, type Engines } from './actions.js';
+ import { clean, semanticHtml } from '@reachscope/reporter';
+ import { staticCaveat, type Diagnostic } from '@reachscope/shared';
+@@ -37,7 +37,7 @@
+ function place(s: Pick<Site, 'file' | 'line' | 'column'>) {
+   return s.file + ':' + s.line + ':' + s.column;
+ }
+-function describe(value: DetailedApiChange['before']) {
++function describe(value: ReturnType<typeof compareApi>[number]['before']) {
+   if (!value) return '∅';
+   return value
+     .map((def) => {
+@@ -55,7 +55,7 @@
+     .join(' | ')
+     .replace(/\s+/g, ' ');
+ }
+-function comparison(change: DetailedApiChange) {
++function comparison(change: ReturnType<typeof compareApi>[number]) {
+   const pos = (p: { line: number; column: number } | null) => (p ? p.line + ':' + p.column : '∅');
+   const description = describe(change.before) + '  ⇒  ' + describe(change.after);
+   const links = change.typeEvidence?.map(({ reference, changed, before, after }) => {
+@@ -164,9 +164,7 @@
+         ) => {
+           const cfg = config();
+           cfg.progress('Comparing declaration surfaces');
+-          const changes = compareApi(declaration(opts.before), declaration(opts.after), {
+-            valueExports: true,
+-          });
++          const changes = compareApi(declaration(opts.before), declaration(opts.after));
+           const analysis = opts.package ? usageProject(dir, cfg) : undefined;
+           const mapped = analysis && opts.package ? review(opts.package, changes, analysis) : [];
+           const diagnostics = analysis?.diagnostics ?? [];
+--- a/packages/typescript-analyzer/src/v2/evolution.ts
++++ b/packages/typescript-analyzer/src/v2/evolution.ts
+@@ -5,8 +5,8 @@
+ import { createResolver } from '../resolve.js';
+ import { createProject, packageOf, point, type AnalyzeOptions, type FileSet } from '../project.js';
+
+-import type { ApiChange, DetailedApiChange } from './surface.js';
+-export { compareApi, type ApiChange, type DetailedApiChange } from './surface.js';
++import type { compareApi } from './surface.js';
++export { compareApi } from './surface.js';
+
+ /** Resolve an npm alias without losing the subpath of the imported entry. */
+ function entryPoint(site: Site): string {
+@@ -42,26 +42,9 @@
+   return { sites, unresolved };
+ }
+
+-type ReviewQuality = Exclude<Site['quality'], 'PROBABLE'>;
+-interface Assessment {
+-  sites: Site[];
+-  quality: ReviewQuality;
+-  action: string;
+-  basis?: 'TYPE_ONLY_EVIDENCE';
+-}
+-export function review<C extends DetailedApiChange>(
+-  packageName: string,
+-  changes: readonly C[],
+-  analysis: Analysis,
+-): (C & Assessment)[];
+ export function review(
+   packageName: string,
+-  changes: readonly ApiChange[],
+-  analysis: Analysis,
+-): (ApiChange & Assessment)[];
+-export function review(
+-  packageName: string,
+-  changes: readonly DetailedApiChange[],
++  changes: ReturnType<typeof compareApi>,
+   analysis: Analysis,
+ ) {
+   // A declaration file describes exactly one entry point. Index each site
+@@ -93,14 +76,14 @@
+       name = name.slice(0, dot);
+     }
+   });
+-  const evidence = new Map<string, { sites: Site[]; quality: ReviewQuality }>();
++  const evidence = new Map<string, { sites: Site[]; quality: Site['quality'] }>();
+   function find(symbol: string) {
+     const cached = evidence.get(symbol);
+     if (cached) return cached;
+     const indexes = hits.get(symbol) ?? [];
+     const ordered = common.length ? [...common, ...indexes].sort((a, b) => a - b) : indexes;
+     const sites = ordered.flatMap((i) => analysis.sites[i] ?? []);
+-    const quality: ReviewQuality = sites.some(
++    const quality: Site['quality'] = sites.some(
+       (s) =>
+         (s.symbol !== '*' || (symbol === 'export=' && s.state === 'STATIC_CALL_OBSERVED')) &&
+         s.quality === 'CONFIRMED_STATIC',
+@@ -117,14 +100,10 @@
+   }
+   return changes.map((change) => {
+     const { sites, quality } = find(change.symbol);
+-    const code =
+-      change.valueChange && !change.valueChange.shapeAlsoChanged
+-        ? change.valueChange.code
+-        : change.code;
+     // A type-only import can keep its binding when the value disappears.
+     // Keep the row and its sites. A separate type-shape change remains actionable.
+     const typeOnly =
+-      code === 'VALUE_EXPORT_REMOVED' &&
++      change.code === 'VALUE_EXPORT_REMOVED' &&
+       !unknown &&
+       sites.length > 0 &&
+       sites.every(
+@@ -132,9 +111,9 @@
+           site.kind === 'type' && site.quality === 'CONFIRMED_STATIC' && site.symbol !== '*',
+       );
+     const action =
+-      typeOnly || code === 'ADDED_EXPORT' || code === 'VALUE_EXPORT_ADDED'
++      typeOnly || change.code === 'ADDED_EXPORT' || change.code === 'VALUE_EXPORT_ADDED'
+         ? 'INFORMATION'
+-        : code === 'REMOVED_EXPORT' || code === 'VALUE_EXPORT_REMOVED'
++        : change.code === 'REMOVED_EXPORT' || change.code === 'VALUE_EXPORT_REMOVED'
+           ? 'REPLACE_OR_REMOVE'
+           : 'REVIEW_TYPES_AND_CALLERS';
+     return {
+--- a/packages/typescript-analyzer/src/v2/surface.ts
++++ b/packages/typescript-analyzer/src/v2/surface.ts
+@@ -161,52 +161,17 @@
+   return (node: ts.Node) => JSON.stringify(visit(node));
+ }
+
+-type ValueCode = 'VALUE_EXPORT_REMOVED' | 'VALUE_EXPORT_ADDED';
+ type ChangeCode =
+   | 'REMOVED_EXPORT'
+   | 'ADDED_EXPORT'
+-  | ValueCode
++  | 'VALUE_EXPORT_REMOVED'
++  | 'VALUE_EXPORT_ADDED'
+   | 'OVERLOADS_CHANGED'
+   | 'PARAMETERS_CHANGED'
+   | 'RETURN_CHANGED'
+   | 'GENERICS_CHANGED'
+   | 'SHAPE_CHANGED';
+-// Preserve the original discriminants and optional fields even when the
+-// internal compiler representation changes.
+-type Definition = { variable?: string; typeOnly?: boolean } & (
+-  | { shape: string; generics?: never; parameters?: never; returns?: never }
+-  | {
+-      shape?: never;
+-      generics: string[];
+-      parameters: { rest: boolean; optional: boolean; type: string; receiver?: boolean }[];
+-      returns: string;
+-    }
+-);
+-export interface DetailedApiChange {
+-  symbol: string;
+-  code: ChangeCode;
+-  before: Definition[] | null;
+-  after: Definition[] | null;
+-  typeEvidence?: TypeEvidence[];
+-  valueChange?: { code: ValueCode; shapeAlsoChanged: boolean };
+-}
+-export interface ApiChange extends DetailedApiChange {
+-  code: Exclude<ChangeCode, ValueCode>;
+-}
+-
+-/** Request separate rows for changes to runtime value availability. */
+-export function compareApi(
+-  before: string,
+-  after: string,
+-  options: { valueExports: boolean },
+-): DetailedApiChange[];
+-/** The two-argument API keeps its original codes, including SHAPE_CHANGED. */
+-export function compareApi(before: string, after: string): ApiChange[];
+-export function compareApi(
+-  before: string,
+-  after: string,
+-  options?: { valueExports: boolean },
+-): DetailedApiChange[] {
++export function compareApi(before: string, after: string) {
+   const previous = declarationModule(before);
+   const current = declarationModule(after);
+   const { entries: old, types: previousTypes } = surface(previous, current.exports);
+@@ -217,14 +182,10 @@
+       b = next.get(symbol);
+     const codes = new Set<ChangeCode>();
+     const indirect = new Map<ChangeCode, TypeEvidence[]>();
+-    let valueCode: ValueCode | undefined;
+     if (!a) codes.add('ADDED_EXPORT');
+     else if (!b) codes.add('REMOVED_EXPORT');
+     else {
+-      if (a.value !== b.value) {
+-        valueCode = b.value ? 'VALUE_EXPORT_ADDED' : 'VALUE_EXPORT_REMOVED';
+-        if (options?.valueExports) codes.add(valueCode);
+-      }
++      if (a.value !== b.value) codes.add(b.value ? 'VALUE_EXPORT_ADDED' : 'VALUE_EXPORT_REMOVED');
+       if (a.keys.length !== b.keys.length)
+         codes.add(
+           [...a.keys, ...b.keys].some((v) => 'shape' in v) ? 'SHAPE_CHANGED' : 'OVERLOADS_CHANGED',
+@@ -272,21 +233,12 @@
+         }
+       }
+     }
+-    const valueChange =
+-      valueCode && !options?.valueExports
+-        ? { code: valueCode, shapeAlsoChanged: codes.has('SHAPE_CHANGED') }
+-        : undefined;
+-    if (valueChange) codes.add('SHAPE_CHANGED');
+-    return [...codes].map((code) => {
+-      const typeEvidence = indirect.get(code);
+-      return {
+-        symbol,
+-        code,
+-        ...(typeEvidence ? { typeEvidence } : {}),
+-        ...(code === 'SHAPE_CHANGED' && valueChange ? { valueChange } : {}),
+-        before: a?.signatures ?? null,
+-        after: b?.signatures ?? null,
+-      };
+-    });
++    return [...codes].map((code) => ({
++      symbol,
++      code,
++      ...(indirect.has(code) ? { typeEvidence: indirect.get(code) } : {}),
++      before: a?.signatures ?? null,
++      after: b?.signatures ?? null,
++    }));
+   });
+ }
+--- a/scripts/consumer-trial.ts
++++ b/scripts/consumer-trial.ts
+@@ -81,7 +81,7 @@
+   const diagnosticsAfter = diagnostics(consumer, after);
+   const actual = diagnosticsAfter.length ? 'ERROR' : 'CLEAN';
+   const analysis = analyzeUsage({ 'example.ts': consumer });
+-  const changes = compareApi(before, after, { valueExports: true });
++  const changes = compareApi(before, after);
+   const tasks = review('palette', changes, analysis)
+     .filter((c) => c.action !== 'INFORMATION' && c.quality !== 'NOT_OBSERVED')
+     .map(({ symbol, code, quality }) => ({ symbol, code, quality }));
+--- a/scripts/research-tools.ts
++++ b/scripts/research-tools.ts
+@@ -2,12 +2,12 @@
+ import { createHash } from 'node:crypto';
+ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+ import { join } from 'node:path';
+-import { canonicalJson, z } from '../packages/shared/dist/index.js';
++import { canonicalJson } from '../packages/shared/dist/index.js';
+
+ export const hash = (raw: string) => createHash('sha256').update(raw).digest('hex');
+ export const read = (path: string) => readFileSync(path, 'utf8');
+ export const json = (path: string): unknown => JSON.parse(read(path));
+-export const outputDir = 'artifacts/research/results/v3.1';
++export const outputDir = 'artifacts/research/results/v3';
+
+ export function methodDigest(scripts: string[], extra: string[] = []) {
+   const sources = [
+@@ -33,41 +33,14 @@
+   return hash(canonicalJson(files.sort().map((p) => [p, hash(read(p))])));
+ }
+
+-const digest = z.string().regex(/^[a-f0-9]{64}$/);
+-const comparison = z.strictObject({
+-  revision: z.literal('3.1'),
+-  files: z.record(
+-    z.string().regex(/^[a-z-]+$/),
+-    z.strictObject({
+-      original: digest,
+-      method: digest,
+-      sha256: digest,
+-    }),
+-  ),
+-});
+-
+ export function recorder(method: string, verify: boolean) {
+-  const manifest = verify
+-    ? comparison.parse(json('research/results/v3.1/deterministic.json'))
+-    : undefined;
+-  if (!verify) mkdirSync(outputDir, { recursive: true });
++  const dir = verify ? 'research/results/v3' : outputDir;
++  if (!verify) mkdirSync(dir, { recursive: true });
+   return (name: string, value: object) => {
+     const data = JSON.stringify({ schemaVersion: 3, method, ...value }, null, 2) + '\n';
+-    if (manifest) {
+-      // Revision 3.1 preserves all 3.0 predictions. Pin both complete files
+-      // and compare their payloads without duplicating the archived rows.
+-      const expected = manifest.files[name];
+-      if (!expected) throw new Error('Missing archived result: ' + name);
+-      const original = read(join('research/results/v3', name + '.json'));
+-      strictEqual(hash(original), expected.original, name + ' changed in v3');
+-      strictEqual(method, expected.method, name + ' method changed');
+-      strictEqual(hash(data), expected.sha256, name + ' changed in v3.1');
+-      const prior = z
+-        .looseObject({ schemaVersion: z.literal(3), method: digest })
+-        .parse(JSON.parse(original));
+-      const restored = JSON.stringify({ ...prior, method }, null, 2) + '\n';
+-      strictEqual(hash(restored), expected.sha256, name + ' predictions differ between revisions');
+-    } else writeFileSync(join(outputDir, name + '.json'), data);
++    const file = join(dir, name + '.json');
++    if (verify) strictEqual(hash(data), hash(read(file)), name + ' differs from archive');
++    else writeFileSync(file, data);
+     console.log(name, hash(data));
+   };
+ }
+--- a/scripts/surface-trial.ts
++++ b/scripts/surface-trial.ts
+@@ -22,7 +22,7 @@
+   .parse(JSON.parse(raw.toString('utf8')));
+ strictEqual(samples.length, new Set(samples.map((row) => row.id)).size);
+ const rows = samples.map(({ id, group, before, after, expected }) => {
+-  const actual = compareApi(before, after, { valueExports: true })
++  const actual = compareApi(before, after)
+     .map((change) => (named ? change.symbol + ':' + change.code : change.code))
+     .sort();
+   const exact = JSON.stringify(expected) === JSON.stringify(actual);

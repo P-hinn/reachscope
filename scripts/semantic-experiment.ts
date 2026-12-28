@@ -1,41 +1,45 @@
 import { deepStrictEqual, strictEqual } from 'node:assert';
-import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
-import { evaluate, synthetic, loadCases, transfer } from '../packages/benchmark/dist/index.js';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { isDeepStrictEqual } from 'node:util';
+import {
+  evaluate,
+  synthetic,
+  loadCases,
+  transfer,
+  runBenchmark,
+} from '../packages/benchmark/dist/index.js';
 import { analyzeUsage } from '../packages/core/dist/v2/index.js';
 import { analyzeFiles } from '../packages/core/dist/index.js';
 import { canonicalJson, z } from '../packages/shared/dist/index.js';
-import { unmark, compareSites } from './locations.ts';
+import { unmark, compareSites, locationExperiment } from './locations.ts';
+import { independent } from './transfer.ts';
+import { controls as runtimeControls } from './controls.ts';
+import { methodDigest, recorder, hash, outputDir, json, read } from './research-tools.ts';
 
 const verify = process.argv.includes('--verify');
-const dir = (verify ? 'research' : 'artifacts/research') + '/results/v2/revised';
-if (!verify) mkdirSync(dir, { recursive: true });
-const hash = (raw: string) => createHash('sha256').update(raw).digest('hex');
-const read = (path: string) => readFileSync(path, 'utf8');
-const parts = [
-  'packages/core/src/v2',
-  'packages/typescript-analyzer/src/v2',
-  'packages/shared/src/v2',
-];
-const source = [
-  ...parts.flatMap((d) =>
-    readdirSync(d)
-      .sort()
-      .map((f) => d + '/' + f),
+const record = recorder(
+  methodDigest(['semantic-experiment', 'transfer', 'controls', 'locations']),
+  verify,
+);
+if (!verify) mkdirSync(outputDir + '/raw', { recursive: true });
+
+// Verify compatibility separately from replaying the old implementation.
+const stress = loadCases('challenge');
+const v1 = {
+  baseline: runBenchmark(undefined, undefined, true),
+  predictions: runBenchmark(),
+  'challenge-initial': runBenchmark(stress, undefined, true, 'challenge'),
+  challenge: runBenchmark(stress, undefined, false, 'challenge'),
+  runtime: { schemaVersion: 1, controls: runtimeControls() },
+};
+for (const [file, value] of Object.entries(v1))
+  deepStrictEqual(value, json('research/results/v1/' + file + '.json'), file);
+record('compatibility', {
+  v1: Object.fromEntries(
+    Object.entries(v1).map(([name, value]) => [name, hash(canonicalJson(value))]),
   ),
-  'packages/benchmark/src/validation.ts',
-  'packages/benchmark/src/transfer.ts',
-  'scripts/semantic-experiment.ts',
-];
-const method = hash(canonicalJson(source.map((p) => [p, read(p)])));
-function record(name: string, value: object) {
-  const data = JSON.stringify({ schemaVersion: 2, method, ...value }, null, 2) + '\n';
-  const file = join(dir, name + '.json');
-  if (verify) strictEqual(hash(data), hash(read(file)), name + ' differs from archive');
-  else writeFileSync(file, data);
-  console.log(name, hash(data));
-}
+});
+
 const seen = new Set<string>();
 for (const split of ['development', 'regression', 'validation', 'transfer', 'challenge'] as const) {
   const data =
@@ -52,8 +56,26 @@ for (const split of ['development', 'regression', 'validation', 'transfer', 'cha
     seen.add(key);
   }
   const result = evaluate(data);
-  record(split, result);
   strictEqual(result.count, result.equal);
+  const old = z
+    .object({
+      sha256: z.string(),
+      rows: z.array(z.looseObject({ id: z.string(), expected: z.string() })),
+    })
+    .parse(json('research/results/v2/revised/' + split + '.json'));
+  strictEqual(result.sha256, old.sha256);
+  const { rows, ...summary } = result;
+  deepStrictEqual(
+    rows.map(({ id, expected }) => [id, expected]),
+    old.rows.map(({ id, expected }) => [id, expected]),
+  );
+  // Preserve all predictions by hashing the complete table and recording every
+  // changed row against the versioned v2 table. Raw copies stay in artifacts.
+  const changed = rows.filter((row, i) => !isDeepStrictEqual(row, old.rows[i]));
+  const rowsSha256 = hash(canonicalJson(rows));
+  if (!verify)
+    writeFileSync(outputDir + '/raw/' + split + '.json', JSON.stringify(result, null, 2) + '\n');
+  record(split, { ...summary, rowsSha256, changed });
 }
 const fixtures = z
   .array(z.object({ id: z.string(), files: z.record(z.string(), z.string()) }))
@@ -80,7 +102,16 @@ const locations = fixtures.map(({ id, files }) => {
     ),
   };
 });
-record('locations', { locations });
+const historical = locationExperiment();
+const missing = locations.reduce((n, r) => n + r.missing.length, 0);
+const tp = locations.reduce((n, r) => n + r.expected.length, 0) - missing;
+const fp = locations.reduce((n, r) => n + r.extra.length, 0);
+record('locations', {
+  C: historical.metrics,
+  cRowsSha256: hash(canonicalJson(historical.cases)),
+  D: { tp, fp, fn: missing, recall: tp / (tp + missing) },
+  locations,
+});
 const controls: [string, string, string, number, number][] = [
   ['eslint@10.17.0', 'eslint/lib/eslint/eslint-helpers.js', 'is-glob', 196, 9],
   ['eslint@10.17.0', 'eslint/lib/eslint/eslint-helpers.js', 'glob-parent', 611, 39],
@@ -116,3 +147,8 @@ const observations = controls.map(([project, path, packageName, line, column]) =
   };
 });
 record('sources', { observations });
+
+for (const row of independent.rows) strictEqual(row.equal, true);
+for (const change of independent.evolution)
+  deepStrictEqual(change.actual, change.expected, change.name);
+record('independent', independent);

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "method": "fc5b9d6d20a1acfbeea27230623663b757f3de50d85f8d4576710c1f6cc730c6",
+  "reference": {
+    "steps": 3893,
+    "equal": 2770,
+    "inputSha256": "ffe0ed4848e99281406d4b74824beef188fa96e838a415a35de967d1415e9840",
+    "outcomeSha256": "931db95faa0f2b490e006162169d98812e5e447f1c1d5a9083edf7161daeefa5",
+    "groups": {
+      "substitution": {
+        "steps": 2397,
+        "equal": 2245,
+        "reused": 2162,
+        "witnesses": [
+          "./a.js · 0 · a.js.ts",
+          "./a.js · 0 · a.js/index.ts",
+          "./a.js · 1 · a.js.ts",
+          "./a.js · 1 · a.js/index.ts",
+          "./a.ts · 0 · a.tsx",
+          "./a.ts · 0 · a.js",
+          "./a.ts · 0 · a.jsx",
+          "./a.ts · 1 · a.tsx"
+        ]
+      },
+      "loaders": {
+        "steps": 96,
+        "equal": 74,
+        "reused": 40,
+        "witnesses": [
+          "const key='./a';import /* hi */(key).then(m=>m.render()) · {\"name\":\"self\",\"main\":\"a.ts\"} · one",
+          "const key='./a';import /* hi */(key).then(m=>m.render()) · {\"name\":\"self\",\"main\":\"a.ts\"} · two",
+          "const key='./a';import /* hi */(key).then(m=>m.render()) · {\"name\":\"self\",\"main\":\"./a.ts\",\"dependencies\":{\"ink\":\"1.0.0\"}} · one",
+          "const key='./a';import /* hi */(key).then(m=>m.render()) · {\"name\":\"self\",\"main\":\"./a.ts\",\"dependencies\":{\"ink\":\"1.0.0\"}} · two",
+          "const key='./a';import /* hi */(key).then(m=>m.render()) ·  · one",
+          "const key='./a';import /* hi */(key).then(m=>m.render()) ·  · two",
+          "const key='./a';import//hi\n(key).then(m=>m.render()) · {\"name\":\"self\",\"main\":\"a.ts\"} · one",
+          "const key='./a';import//hi\n(key).then(m=>m.render()) · {\"name\":\"self\",\"main\":\"a.ts\"} · two"
+        ]
+      },
+      "edits": {
+        "steps": 1400,
+        "equal": 451,
+        "reused": 1346,
+        "witnesses": [
+          "7 · tools/index.ts",
+          "8 · e.ts",
+          "9 · z.ts",
+          "25 · z.ts",
+          "26 · f.ts",
+          "27 · tools/index.ts",
+          "28 · index2.ts",
+          "36 · index2.ts"
+        ]
+      }
+    }
+  },
+  "current": {
+    "steps": 3893,
+    "equal": 3893,
+    "inputSha256": "ffe0ed4848e99281406d4b74824beef188fa96e838a415a35de967d1415e9840",
+    "outcomeSha256": "95f50298a176f5707037556828903def0148c064340c7c8bb0b86a9589a24664",
+    "groups": {
+      "substitution": {
+        "steps": 2397,
+        "equal": 2397,
+        "reused": 2071,
+        "witnesses": []
+      },
+      "loaders": {
+        "steps": 96,
+        "equal": 96,
+        "reused": 20,
+        "witnesses": []
+      },
+      "edits": {
+        "steps": 1400,
+        "equal": 1400,
+        "reused": 1346,
+        "witnesses": []
+      }
+    }
+  }
+}

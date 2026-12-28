@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process';
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { chromium, type Page } from 'playwright';
-import axe from 'axe-core';
+import { accessibility, fit } from './browser-checks.ts';
 
 const destination = new URL('../artifacts/explorer-check/', import.meta.url);
 mkdirSync(destination, { recursive: true });
@@ -44,45 +44,19 @@ function monitor(page: Page) {
   });
   page.setDefaultTimeout(5000);
 }
-async function accessibility(page: Page, name: string) {
-  const issues = await page.evaluate(async () => {
-    const api = (window as Window & typeof globalThis & { axe: typeof axe }).axe;
-    const result = await api.run(document, {
-      runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] },
-    });
-    return result.violations.map(
-      (v) =>
-        v.id +
-        ' ' +
-        v.nodes
-          .slice(0, 2)
-          .map((n) => n.target + ' ' + n.failureSummary)
-          .join(' | '),
-    );
-  });
-  for (const issue of issues) violations.add(name + ' ' + issue);
-}
-async function fit(page: Page, route: string) {
-  const overflow = await page.evaluate(
-    () => document.documentElement.scrollWidth - window.innerWidth,
-  );
-  assert.ok(overflow <= 1, route + ' overflows viewport by ' + overflow + 'px');
-}
 async function visit(page: Page, route: string) {
   await page.goto(file.href + '#' + route);
   await page.locator('main h1').waitFor();
   await page.waitForFunction((path) => location.hash === '#' + path, route);
-  await page.evaluate(() => document.fonts.ready);
   await fit(page, route);
 }
 try {
   const page = await browser.newPage({ offline: true, viewport: { width: 1366, height: 900 } });
   monitor(page);
   await visit(page, 'dashboard');
-  await page.evaluate(axe.source);
-  await accessibility(page, 'dark dashboard');
+  await accessibility(page, 'dark dashboard', violations);
   await page.getByRole('button', { name: 'Switch to light mode' }).click();
-  await accessibility(page, 'light dashboard');
+  await accessibility(page, 'light dashboard', violations);
   await page.getByLabel('Project', { exact: true }).selectOption({ label: 'TypeScript example' });
   await page.getByText('Static API usage and advisory context for TypeScript example.').waitFor();
   await page.getByLabel('Package activity').selectOption('calls');
@@ -98,8 +72,7 @@ try {
   await page.locator('.inspector').waitFor({ state: 'detached' });
   for (const route of screens.slice(1)) {
     await visit(page, route);
-    await page.evaluate(axe.source);
-    await accessibility(page, route);
+    await accessibility(page, route, violations);
   }
   await visit(page, 'benchmarks');
   await page.getByLabel('Benchmark suite').selectOption({ label: 'Challenge · Initial' });

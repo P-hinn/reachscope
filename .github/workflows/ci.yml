@@ -31,6 +31,7 @@ jobs:
       - run: pnpm build
       - run: pnpm research:verify
       - run: pnpm research:v2:verify
+      - run: pnpm research:v3:verify
       - run: pnpm release:verify --prepare-metadata
       - name: Check generated data
         run: |
@@ -41,3 +42,5 @@ jobs:
         run: pnpm exec playwright install --with-deps chromium
       - if: runner.os == 'Linux'
         run: pnpm test:explorer
+      - if: runner.os == 'Linux'
+        run: pnpm test:docs
